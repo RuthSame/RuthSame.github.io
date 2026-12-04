@@ -8,6 +8,9 @@ on:
       - 'layouts/shortcodes/prosody.html'
       - 'static/prosody/**'
       - '.github/workflows/prosody-preview.yml'
+  pull_request:
+    branches:
+      - main
   workflow_dispatch:
 
 permissions:
