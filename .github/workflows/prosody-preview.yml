@@ -1,0 +1,144 @@
+name: Prosody viewer preview (build only)
+
+on:
+  push:
+    branches:
+      - feature/prosody-visualizer-v1
+    paths:
+      - 'layouts/shortcodes/prosody.html'
+      - 'static/prosody/**'
+      - '.github/workflows/prosody-preview.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: prosody-preview-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-browser-check:
+    runs-on: ubuntu-latest
+    env:
+      HUGO_VERSION: 0.169.0
+      DART_SASS_VERSION: 1.106.1
+    steps:
+      - name: Install Hugo Extended
+        run: |
+          wget -O "${{ runner.temp }}/hugo.deb" "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.deb"
+          sudo dpkg -i "${{ runner.temp }}/hugo.deb"
+
+      - name: Install Dart Sass
+        run: |
+          curl -fsSL "https://github.com/sass/dart-sass/releases/download/${DART_SASS_VERSION}/dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz" -o "${{ runner.temp }}/dart-sass.tar.gz"
+          tar -xzf "${{ runner.temp }}/dart-sass.tar.gz" -C "${{ runner.temp }}"
+          echo "${{ runner.temp }}/dart-sass" >> "$GITHUB_PATH"
+
+      - name: Checkout with theme submodules
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+          submodules: recursive
+
+      - name: Install Node and Playwright
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install Chromium
+        run: |
+          npm install --no-save --no-package-lock playwright
+          npx playwright install --with-deps chromium
+
+      - name: Create temporary shortcode fixture
+        run: |
+          mkdir -p content/post static/prosody/data
+          cat > content/post/prosody-ci-preview.md <<'EOF'
+          +++
+          title = "Prosody viewer CI fixture"
+          date = 2026-12-04T00:00:00+08:00
+          draft = false
+          url = "/__prosody_ci_preview/"
+          +++
+
+          {{< prosody "__ci_fixture" >}}
+          EOF
+          cat > static/prosody/data/__ci_fixture.json <<'EOF'
+          {
+            "title": "声律组件浏览器测试",
+            "sourceNote": "仅用于自动化视觉测试。",
+            "lines": [
+              {
+                "text": "春风。",
+                "marks": [
+                  { "index": 0, "tone": "平", "pingze": "平" },
+                  { "index": 1, "tone": "入", "pingze": "仄", "isRhyme": true, "rhymeGroup": "A" }
+                ]
+              }
+            ]
+          }
+          EOF
+          trap 'rm -f content/post/prosody-ci-preview.md static/prosody/data/__ci_fixture.json' EXIT
+
+      - name: Build Hugo site
+        env:
+          HUGO_CACHEDIR: ${{ runner.temp }}/hugo_cache
+          HUGO_ENVIRONMENT: production
+        run: |
+          hugo --minify --baseURL "http://127.0.0.1:4173/"
+
+      - name: Start local preview server
+        run: |
+          python3 -m http.server 4173 --directory public > "${{ runner.temp }}/prosody-http.log" 2>&1 &
+          echo $! > "${{ runner.temp }}/prosody-http.pid"
+          for i in {1..30}; do
+            if curl -fsS http://127.0.0.1:4173/__prosody_ci_preview/ >/dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat "${{ runner.temp }}/prosody-http.log"
+          exit 1
+
+      - name: Test rendering and capture screenshots
+        run: |
+          mkdir -p artifacts/prosody-preview
+          node <<'EOF'
+          const { chromium } = require('playwright');
+          (async () => {
+            const browser = await chromium.launch({ headless: true });
+            const page = await browser.newPage({ viewport: { width: 1280, height: 900 }, deviceScaleFactor: 1 });
+            const errors = [];
+            page.on('pageerror', error => errors.push(error.message));
+            const response = await page.goto('http://127.0.0.1:4173/__prosody_ci_preview/', { waitUntil: 'networkidle' });
+            if (!response || !response.ok()) throw new Error('Preview page did not load');
+            await page.locator('.prosody-char').first().waitFor();
+            if (await page.locator('.prosody-char').count() !== 2) throw new Error('Expected two rendered character cells');
+            if (!(await page.locator('.prosody-char').nth(0).evaluate(el => el.classList.contains('tone-ping')))) throw new Error('Ping tone class missing');
+            if (!(await page.locator('.prosody-char').nth(1).evaluate(el => el.classList.contains('tone-ze') && el.classList.contains('is-rhyme')))) throw new Error('Ze/rhyme classes missing');
+            await page.screenshot({ path: 'artifacts/prosody-preview/light-desktop.png', fullPage: true });
+
+            await page.locator('[data-prosody-mode="pingze"]').click();
+            if (await page.locator('.prosody-viewer').getAttribute('data-mode') !== 'pingze') throw new Error('Pingze mode did not activate');
+            await page.locator('[data-prosody-mode="rhyme"]').click();
+            if (await page.locator('.prosody-viewer').getAttribute('data-mode') !== 'rhyme') throw new Error('Rhyme mode did not activate');
+            await page.locator('[data-prosody-mode="all"]').click();
+
+            await page.locator('html').evaluate(el => el.setAttribute('data-theme', 'dark'));
+            await page.screenshot({ path: 'artifacts/prosody-preview/dark-desktop.png', fullPage: true });
+
+            await page.setViewportSize({ width: 390, height: 844 });
+            await page.screenshot({ path: 'artifacts/prosody-preview/light-mobile.png', fullPage: true });
+            if (errors.length) throw new Error('Browser errors: ' + errors.join('; '));
+            await browser.close();
+            console.log('Prosody viewer browser checks passed.');
+          })().catch(error => { console.error(error); process.exit(1); });
+          EOF
+
+      - name: Upload preview screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: prosody-viewer-browser-preview
+          path: artifacts/prosody-preview/
+          if-no-files-found: warn
+          retention-days: 14
