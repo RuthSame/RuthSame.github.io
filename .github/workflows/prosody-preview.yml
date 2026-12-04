@@ -82,7 +82,6 @@ jobs:
             ]
           }
           EOF
-          trap 'rm -f content/post/prosody-ci-preview.md static/prosody/data/__ci_fixture.json' EXIT
 
       - name: Build Hugo site
         env:
@@ -145,3 +144,8 @@ jobs:
           path: artifacts/prosody-preview/
           if-no-files-found: warn
           retention-days: 14
+
+      - name: Remove temporary fixture
+        if: always()
+        run: |
+          rm -f content/post/prosody-ci-preview.md static/prosody/data/__ci_fixture.json
