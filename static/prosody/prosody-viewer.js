@@ -1,0 +1,110 @@
+(() => {
+  "use strict";
+
+  const HAN = /\p{Script=Han}/u;
+
+  function make(tag, className, text) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+
+  function describeMark(mark) {
+    if (!mark) return "";
+    const parts = [];
+    if (mark.tone) parts.push("中古声调：" + mark.tone);
+    if (mark.pingze) parts.push("平仄：" + mark.pingze);
+    if (mark.isRhyme === true) parts.push("韵脚");
+    if (mark.rhymeGroup) parts.push("韵部：" + mark.rhymeGroup);
+    if (mark.reading) parts.push("读音：" + mark.reading);
+    if (mark.source) parts.push("依据：" + mark.source);
+    if (mark.certainty) parts.push("标注状态：" + mark.certainty);
+    return parts.join("；");
+  }
+
+  function renderLine(line, index) {
+    const row = make("div", "prosody-line");
+    row.setAttribute("role", "group");
+    row.setAttribute("aria-label", "第 " + (index + 1) + " 行");
+    const marks = Array.isArray(line.marks) ? line.marks : [];
+    const markByIndex = new Map(marks.map((mark) => [mark.index, mark]));
+
+    Array.from(line.text || "").forEach((char, charIndex) => {
+      if (!HAN.test(char)) {
+        row.append(make("span", "prosody-punctuation", char));
+        return;
+      }
+      const mark = markByIndex.get(charIndex) || null;
+      const cell = make("span", "prosody-char", char);
+      cell.setAttribute("data-char-index", String(charIndex));
+      if (mark && mark.pingze === "平") cell.classList.add("tone-ping");
+      if (mark && mark.pingze === "仄") cell.classList.add("tone-ze");
+      if (mark && mark.isRhyme === true) cell.classList.add("is-rhyme");
+      if (mark && mark.rhymeGroup) {
+        cell.dataset.rhymeGroup = mark.rhymeGroup;
+        cell.append(make("small", "prosody-rhyme-group", mark.rhymeGroup));
+      }
+      const description = describeMark(mark);
+      cell.title = description || "此字尚未标注";
+      cell.setAttribute("aria-label", char + (description ? "，" + description : "，尚未标注"));
+      row.append(cell);
+    });
+    return row;
+  }
+
+  function setMode(viewer, mode) {
+    viewer.dataset.mode = mode;
+    viewer.querySelectorAll("[data-prosody-mode]").forEach((button) => {
+      const active = button.dataset.prosodyMode === mode;
+      button.classList.toggle("is-active", active);
+      button.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+  }
+
+  async function init(viewer) {
+    const content = viewer.querySelector(".prosody-content");
+    try {
+      const response = await fetch(viewer.dataset.prosodySrc, { credentials: "same-origin" });
+      if (!response.ok) throw new Error("HTTP " + response.status);
+      const data = await response.json();
+      const heading = make("h3", "prosody-title", data.title || "声律标注");
+      content.replaceChildren(heading);
+
+      if (data.sourceNote) content.append(make("p", "prosody-source-note", data.sourceNote));
+      const poem = make("div", "prosody-poem");
+      (Array.isArray(data.lines) ? data.lines : []).forEach((line, index) => {
+        poem.append(renderLine(line, index));
+      });
+      content.append(poem);
+
+      const hasMarks = (data.lines || []).some((line) => Array.isArray(line.marks) && line.marks.length > 0);
+      if (!hasMarks) {
+        content.append(make("p", "prosody-unannotated", "文字已载入；中古声调、平仄与韵脚尚待逐字校定。"));
+      } else if (data.annotationStatus) {
+        content.append(make("p", "prosody-status", data.annotationStatus));
+      }
+
+      viewer.querySelectorAll("[data-prosody-mode]").forEach((button) => {
+        button.addEventListener("click", () => setMode(viewer, button.dataset.prosodyMode));
+      });
+      setMode(viewer, viewer.dataset.mode || "all");
+    } catch (error) {
+      content.replaceChildren(make("p", "prosody-error", "声律数据载入失败，请检查数据文件路径与 JSON 格式。"));
+      console.error("[prosody-viewer]", error);
+    }
+  }
+
+  function start() {
+    document.querySelectorAll(".prosody-viewer:not([data-prosody-ready])").forEach((viewer) => {
+      viewer.dataset.prosodyReady = "true";
+      init(viewer);
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", start, { once: true });
+  } else {
+    start();
+  }
+})();
