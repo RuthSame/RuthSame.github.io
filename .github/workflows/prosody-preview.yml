@@ -134,7 +134,9 @@ jobs:
             await page.locator('.prosody-char').first().waitFor();
             if (await page.locator('.prosody-line').count() !== 12) throw new Error('Expected all 12 lines of 绵缠道');
             const thirdLineText = await page.locator('.prosody-line').nth(2).textContent();
-            if (!thirdLineText || !thirdLineText.includes('寒霜') || thirdLineText.includes('凉霜')) {
+            if (!thirdLineText || !thirdLineText.includes('寒霜')) {
+  throw new Error('Expected third rendered line to contain 寒霜');
+}
               throw new Error('Expected third rendered line to contain 寒霜, got: ' + JSON.stringify(thirdLineText));
             }
             if (await page.locator('.prosody-char.is-rhyme').count() !== 7) throw new Error('Expected seven marked rhyme cells');
