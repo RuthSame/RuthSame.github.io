@@ -2,6 +2,7 @@
 title: 集合论
 description: 第一章
 math: true
+mermaid: true
 categories:
   - 逻辑学
 
