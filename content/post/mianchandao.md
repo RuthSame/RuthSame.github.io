@@ -2,7 +2,7 @@
 ---
 title: "绵缠道"
 date: 2026-12-08T00:00:00+08:00
-description: "《绵缠道》词作及平仄标注。"
+description: "《绵缠道》词作及格律标注。"
 ---
 
 {{< prosody "mianchandao" >}}
