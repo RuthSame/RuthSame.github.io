@@ -86,12 +86,18 @@
     });
   }
   async function init(viewer) {
-    const source = viewer.querySelector(".prosody-source");
+  const content = viewer.querySelector(".prosody-content");
+  const source = viewer.querySelector(".prosody-source");
 
-const sourceParagraphs = source
-  ? Array.from(source.querySelectorAll("p"))
-      .filter(p => p.textContent.trim())
-  : [];
+  const sourceParagraphs = source
+    ? Array.from(source.querySelectorAll("p"))
+        .filter(p => p.textContent.trim())
+    : [];
+
+  if (!content) {
+    console.error("[prosody-viewer] .prosody-content not found");
+    return;
+  }
     try {
       const response = await fetch(viewer.dataset.prosodySrc, { credentials: "same-origin" });
       if (!response.ok) throw new Error("HTTP " + response.status);
