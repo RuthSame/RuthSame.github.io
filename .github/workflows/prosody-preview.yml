@@ -35,13 +35,13 @@ jobs:
           echo "${{ runner.temp }}/dart-sass" >> "$GITHUB_PATH"
 
       - name: Checkout with theme submodules
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: ${{ github.ref }}
           submodules: recursive
 
       - name: Install Node and Playwright
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: 22
 
@@ -134,7 +134,7 @@ jobs:
 
       - name: Upload preview screenshots
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: prosody-viewer-browser-preview
           path: artifacts/prosody-preview/
