@@ -16,10 +16,6 @@ on:
 permissions:
   contents: read
 
-concurrency:
-  group: prosody-preview-${{ github.ref }}
-  cancel-in-progress: true
-
 jobs:
   build-and-browser-check:
     runs-on: ubuntu-latest
