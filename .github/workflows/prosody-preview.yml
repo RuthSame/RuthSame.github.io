@@ -61,7 +61,7 @@ jobs:
           url = "/__prosody_ci_preview/"
           +++
 
-          {{< prosody "__ci_fixture" >}}
+          {{< prosody "__ci_fixture" />}}
           EOF
           cat > static/prosody/data/__ci_fixture.json <<'EOF'
           {
