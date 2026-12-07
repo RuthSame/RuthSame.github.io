@@ -20,13 +20,18 @@
     return parts.join("；");
   }
   function renderLine(line, index, sourceParagraph) {
-  const text = sourceParagraph
-    ? sourceParagraph.textContent.trim()
-    : (line.text || "");
+  // JSON is the single source of truth for character text and annotation indices.
+  // Markdown is used only to preserve author emphasis when its paragraph matches exactly.
+  const text = line.text || "";
+  const matchingSourceParagraph =
+    sourceParagraph && sourceParagraph.textContent.trim() === text
+      ? sourceParagraph
+      : null;
 
   const emphasizedIndices = new Set();
 
-  if (sourceParagraph) {
+  if (matchingSourceParagraph) {
+    sourceParagraph = matchingSourceParagraph;
     const rawText = sourceParagraph.textContent;
     const leadingWhitespace = rawText.length - rawText.trimStart().length;
 
