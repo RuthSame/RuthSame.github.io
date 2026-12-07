@@ -10,6 +10,9 @@
     <button type="button" data-prosody-mode="pingze" aria-pressed="false">平仄</button>
     <button type="button" data-prosody-mode="rhyme" aria-pressed="false">韵脚</button>
   </div>
+   <div class="prosody-source" hidden>
+    {{ .Inner | markdownify }}
+  </div>
   <div class="prosody-content" aria-live="polite">
     <p class="prosody-loading">正在载入声律标注……</p>
   </div>
