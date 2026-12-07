@@ -9,6 +9,8 @@
   --pv-ze-bg: #ffead7;
   --pv-ze-fg: #743900;
   --pv-rhyme: #16834a;
+  --pv-special-bg: #eee5ff;
+  --pv-special-fg: #54258a;
   color: var(--pv-text);
   margin: 1.5rem 0;
   min-width: 0;
@@ -106,6 +108,10 @@
   background: var(--pv-ze-bg);
   color: var(--pv-ze-fg);
 }
+.prosody-char.is-special {
+  background: var(--pv-special-bg);
+  color: var(--pv-special-fg);
+}
 .prosody-char.is-rhyme {
   border-color: var(--pv-rhyme);
   border-width: 2px;
@@ -149,6 +155,7 @@
 .prosody-legend-ping { background: var(--pv-ping-bg); }
 .prosody-legend-ze { background: var(--pv-ze-bg); }
 .prosody-legend-rhyme { border: 2px solid var(--pv-rhyme); }
+.prosody-legend-special { background: var(--pv-special-bg); }
 
 .prosody-viewer[data-mode="pingze"] .prosody-char.is-rhyme,
 .prosody-viewer[data-mode="rhyme"] .prosody-char {
@@ -169,6 +176,8 @@
   --pv-ze-bg: #57351e;
   --pv-ze-fg: #ffe8d2;
   --pv-rhyme: #62d995;
+  --pv-special-bg: #493467;
+  --pv-special-fg: #f0e4ff;
   --pv-cell: #252a32;
   --pv-text: var(--text-color, #e6e8eb);
   --pv-muted: var(--text-color-secondary, #aab0b8);
