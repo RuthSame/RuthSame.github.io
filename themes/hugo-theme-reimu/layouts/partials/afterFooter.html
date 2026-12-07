@@ -120,7 +120,7 @@
         };
       </script>
     {{- end -}}
-    {{- if and (.Store.Get "hasMermaid") .Params.mermaid -}}
+    {{- if .Params.mermaid -}}
       {{- partial "helpers/cdnJs.html" (dict "name" "mermaid" "ctx" . "pjax" true) -}}
       {{- partial "helpers/cdnJs.html" (dict "name" "dompurify" "ctx" . "pjax" true) -}}
       {{- if $params.mermaid.zoom -}}
