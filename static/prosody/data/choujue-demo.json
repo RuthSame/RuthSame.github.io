@@ -1,6 +1,6 @@
 {
   "title": "愁绝｜中古平仄逐字标注",
-  "sourceNote": "蓝色：平声；橙色：上、去、入声（仄声）；紫色：特殊字（之、兮、复、况、者、矣），紫色仅覆盖显示颜色，底层平仄仍保留。平仄以中古声调类别为准，参考平水韵字表；多音字按文义择读。",
+  "sourceNote": "蓝色：平声；橙色：上、去、入声（仄声）；紫色：特殊字（之、兮、复、况、者、矣、而、托、对），紫色仅覆盖显示颜色，底层平仄仍保留。平仄以中古声调类别为准，参考平水韵字表；多音字按文义择读。",
   "annotationStatus": "本轮已逐字核对 375 个字符；其中 43 个兼有平、仄读音者按上下文择读。0 个字因字表未收或读音仍需专门核验，暂不强行着色。此处采用平水韵分类作为中古平仄的检索参照，不等同于对作者实际口音的复原。",
   "lines": [
     {
@@ -509,7 +509,8 @@
           "tone": "上/去/入声",
           "traditionalPingze": "仄",
           "note": "今读 tuō；中古入声，传统平仄归仄。；中古入声，传统平仄归仄。",
-          "certainty": "平水韵字表单类归部"
+          "certainty": "平水韵字表单类归部",
+          "special": true
         },
         {
           "index": 1,
@@ -572,7 +573,8 @@
           "pingze": "仄",
           "certainty": "平水韵字表单类归部",
           "tone": "上/去/入声",
-          "traditionalPingze": "仄"
+          "traditionalPingze": "仄",
+          "special": true
         },
         {
           "index": 1,
@@ -679,7 +681,8 @@
           "pingze": "平",
           "certainty": "平水韵字表单类归部",
           "tone": "平声",
-          "traditionalPingze": "平"
+          "traditionalPingze": "平",
+          "special": true
         },
         {
           "index": 6,
@@ -757,7 +760,8 @@
           "pingze": "平",
           "certainty": "平水韵字表单类归部",
           "tone": "平声",
-          "traditionalPingze": "平"
+          "traditionalPingze": "平",
+          "special": true
         },
         {
           "index": 6,
@@ -2970,15 +2974,16 @@
       ]
     },
     {
-      "text": "锄丰狱兮剑合；",
+      "text": "斸丰狱兮剑合；",
       "marks": [
         {
           "index": 0,
-          "reading": "",
-          "pingze": "平",
-          "certainty": "平水韵字表单类归部",
-          "tone": "平声",
-          "traditionalPingze": "平"
+          "reading": "zhú",
+          "pingze": "仄",
+          "certainty": "据字书音类别注",
+          "tone": "入声",
+          "traditionalPingze": "仄",
+          "note": "斸：中古入声，传统平仄归仄。"
         },
         {
           "index": 1,
@@ -3363,7 +3368,8 @@
           "pingze": "平",
           "certainty": "平水韵字表单类归部",
           "tone": "平声",
-          "traditionalPingze": "平"
+          "traditionalPingze": "平",
+          "special": true
         },
         {
           "index": 1,
