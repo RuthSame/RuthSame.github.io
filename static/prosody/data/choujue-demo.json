@@ -1,8 +1,62 @@
 {
-  "title": "愁绝｜普通话平仄笺注示例",
-  "sourceNote": "本示例以普通话声调标示今音平仄：阴平、阳平为平，上声、去声为仄。紫色为特殊字（兮），颜色优先显示特殊类别；悬停单字可查看中古声调与传统平仄。",
-  "annotationStatus": "今音标注与中古音说明分层呈现；本页仅示范两句，不代表全篇已经完成校勘。",
+  "title": "愁绝｜全文普通话平仄笺注预览",
+  "sourceNote": "全文排版预览。紫色标出结构特殊字（之、兮、复、况）。普通话逐字平仄尚未逐字核定，暂不以未经核验的读音自动着色；悬停“托”“劄”可见今古音差异示例。",
+  "annotationStatus": "这是全文视觉校样，不是最终声调校勘稿。普通话多音字、异读及古今音变需逐字核定后再补全蓝橙色标注。",
   "lines": [
+    {
+      "text": "愁绝到骨者，"
+    },
+    {
+      "text": "衰病别离矣。"
+    },
+    {
+      "text": "林间露落，"
+    },
+    {
+      "text": "水际风来。"
+    },
+    {
+      "text": "犹夕照之初返，",
+      "marks": [
+        {
+          "index": 3,
+          "special": true
+        }
+      ]
+    },
+    {
+      "text": "或暮云之始归。",
+      "marks": [
+        {
+          "index": 3,
+          "special": true
+        }
+      ]
+    },
+    {
+      "text": "出阆苑兮向客梦，",
+      "marks": [
+        {
+          "index": 3,
+          "special": true
+        }
+      ]
+    },
+    {
+      "text": "望秦淮兮传离思。",
+      "marks": [
+        {
+          "index": 3,
+          "special": true
+        }
+      ]
+    },
+    {
+      "text": "是以居人目断，"
+    },
+    {
+      "text": "孤怀凄恻。"
+    },
     {
       "text": "托北雁兮劄沉沉，",
       "marks": [
@@ -15,25 +69,7 @@
           "note": "今读 tuō；中古入声，传统平仄归仄。"
         },
         {
-          "index": 1,
-          "mandarinTone": "上声（三声）",
-          "pingze": "仄",
-          "tone": "入",
-          "traditionalPingze": "仄"
-        },
-        {
-          "index": 2,
-          "mandarinTone": "去声（四声）",
-          "pingze": "仄",
-          "tone": "去",
-          "traditionalPingze": "仄"
-        },
-        {
           "index": 3,
-          "mandarinTone": "阴平（一声）",
-          "pingze": "平",
-          "tone": "平",
-          "traditionalPingze": "平",
           "special": true
         },
         {
@@ -43,20 +79,6 @@
           "tone": "入",
           "traditionalPingze": "仄",
           "note": "此处按札记义读 zhá；中古入声，传统平仄归仄。"
-        },
-        {
-          "index": 5,
-          "mandarinTone": "阳平（二声）",
-          "pingze": "平",
-          "tone": "平",
-          "traditionalPingze": "平"
-        },
-        {
-          "index": 6,
-          "mandarinTone": "阳平（二声）",
-          "pingze": "平",
-          "tone": "平",
-          "traditionalPingze": "平"
         }
       ]
     },
@@ -64,56 +86,331 @@
       "text": "对南枝兮语历历。",
       "marks": [
         {
-          "index": 0,
-          "mandarinTone": "去声（四声）",
-          "pingze": "仄",
-          "tone": "去",
-          "traditionalPingze": "仄"
-        },
-        {
-          "index": 1,
-          "mandarinTone": "阳平（二声）",
-          "pingze": "平",
-          "tone": "平",
-          "traditionalPingze": "平"
-        },
-        {
-          "index": 2,
-          "mandarinTone": "阴平（一声）",
-          "pingze": "平",
-          "tone": "平",
-          "traditionalPingze": "平"
-        },
-        {
           "index": 3,
-          "mandarinTone": "阴平（一声）",
-          "pingze": "平",
-          "tone": "平",
-          "traditionalPingze": "平",
           "special": true
-        },
-        {
-          "index": 4,
-          "mandarinTone": "上声（三声）",
-          "pingze": "仄",
-          "tone": "上",
-          "traditionalPingze": "仄"
-        },
-        {
-          "index": 5,
-          "mandarinTone": "去声（四声）",
-          "pingze": "仄",
-          "tone": "入",
-          "traditionalPingze": "仄"
-        },
-        {
-          "index": 6,
-          "mandarinTone": "去声（四声）",
-          "pingze": "仄",
-          "tone": "入",
-          "traditionalPingze": "仄"
         }
       ]
+    },
+    {
+      "text": "况江流屈曲而舟凝滞，",
+      "marks": [
+        {
+          "index": 0,
+          "special": true
+        }
+      ]
+    },
+    {
+      "text": "复驿路逶迟而步倦疲。",
+      "marks": [
+        {
+          "index": 0,
+          "special": true
+        }
+      ]
+    },
+    {
+      "text": "是以情虽一绪，"
+    },
+    {
+      "text": "事乃平生。"
+    },
+    {
+      "text": "至若物色清森，"
+    },
+    {
+      "text": "春光未成，"
+    },
+    {
+      "text": "愁颜寂历，"
+    },
+    {
+      "text": "别恨无定。"
+    },
+    {
+      "text": "留余寒兮料峭，",
+      "marks": [
+        {
+          "index": 3,
+          "special": true
+        }
+      ]
+    },
+    {
+      "text": "夜冷朝慳；"
+    },
+    {
+      "text": "遂雨意兮缠绵，",
+      "marks": [
+        {
+          "index": 3,
+          "special": true
+        }
+      ]
+    },
+    {
+      "text": "连江带浦。"
+    },
+    {
+      "text": "独怜身在，"
+    },
+    {
+      "text": "愀然犹似；"
+    },
+    {
+      "text": "自笑梦归，"
+    },
+    {
+      "text": "恍若有亡。"
+    },
+    {
+      "text": "泥封音书兮遣珠玉，",
+      "marks": [
+        {
+          "index": 4,
+          "special": true
+        }
+      ]
+    },
+    {
+      "text": "目送瓦垄兮随车尘。",
+      "marks": [
+        {
+          "index": 4,
+          "special": true
+        }
+      ]
+    },
+    {
+      "text": "地割山梁，"
+    },
+    {
+      "text": "几分树色；"
+    },
+    {
+      "text": "天近海曲，"
+    },
+    {
+      "text": "频寄波声。"
+    },
+    {
+      "text": "乃有孤哀写韵，"
+    },
+    {
+      "text": "内外操觚。"
+    },
+    {
+      "text": "忆昔笙歌，"
+    },
+    {
+      "text": "成驷马之仰秣；",
+      "marks": [
+        {
+          "index": 3,
+          "special": true
+        }
+      ]
+    },
+    {
+      "text": "当此涕泗，"
+    },
+    {
+      "text": "教寒钟之长鸣。",
+      "marks": [
+        {
+          "index": 3,
+          "special": true
+        }
+      ]
+    },
+    {
+      "text": "酬遗裔兮薇蕨，",
+      "marks": [
+        {
+          "index": 3,
+          "special": true
+        }
+      ]
+    },
+    {
+      "text": "满斝流霞；"
+    },
+    {
+      "text": "飨英灵兮俎豆，",
+      "marks": [
+        {
+          "index": 3,
+          "special": true
+        }
+      ]
+    },
+    {
+      "text": "登盘脍炙。"
+    },
+    {
+      "text": "适御李于曩日，"
+    },
+    {
+      "text": "攀花邂逅；"
+    },
+    {
+      "text": "思班荆以即今，"
+    },
+    {
+      "text": "藉草慇懃。"
+    },
+    {
+      "text": "空投笔兮请缨，",
+      "marks": [
+        {
+          "index": 3,
+          "special": true
+        }
+      ]
+    },
+    {
+      "text": "未折柳兮投石；",
+      "marks": [
+        {
+          "index": 3,
+          "special": true
+        }
+      ]
+    },
+    {
+      "text": "愧弃鱼兮堕泪，",
+      "marks": [
+        {
+          "index": 3,
+          "special": true
+        }
+      ]
+    },
+    {
+      "text": "嗟含恨兮吞声。",
+      "marks": [
+        {
+          "index": 3,
+          "special": true
+        }
+      ]
+    },
+    {
+      "text": "见辞醴兮楚筵，",
+      "marks": [
+        {
+          "index": 3,
+          "special": true
+        }
+      ]
+    },
+    {
+      "text": "空有魏阙；"
+    },
+    {
+      "text": "逢上书兮梁狱，",
+      "marks": [
+        {
+          "index": 3,
+          "special": true
+        }
+      ]
+    },
+    {
+      "text": "奈无秦庭。"
+    },
+    {
+      "text": "至重山兮微露寒，",
+      "marks": [
+        {
+          "index": 3,
+          "special": true
+        }
+      ]
+    },
+    {
+      "text": "出皦月兮晚风烈。",
+      "marks": [
+        {
+          "index": 3,
+          "special": true
+        }
+      ]
+    },
+    {
+      "text": "过闾阎兮扑地，",
+      "marks": [
+        {
+          "index": 3,
+          "special": true
+        }
+      ]
+    },
+    {
+      "text": "临草木兮入帘。",
+      "marks": [
+        {
+          "index": 3,
+          "special": true
+        }
+      ]
+    },
+    {
+      "text": "泛梗形同，"
+    },
+    {
+      "text": "锄丰狱兮剑合；",
+      "marks": [
+        {
+          "index": 3,
+          "special": true
+        }
+      ]
+    },
+    {
+      "text": "乘桴事毕，"
+    },
+    {
+      "text": "掩土苴兮鸾分。",
+      "marks": [
+        {
+          "index": 3,
+          "special": true
+        }
+      ]
+    },
+    {
+      "text": "敢以款段乘春之状，",
+      "marks": [
+        {
+          "index": 6,
+          "special": true
+        }
+      ]
+    },
+    {
+      "text": "效范张鸡黍之约，",
+      "marks": [
+        {
+          "index": 5,
+          "special": true
+        }
+      ]
+    },
+    {
+      "text": "摹烹葵剪韭之情，",
+      "marks": [
+        {
+          "index": 5,
+          "special": true
+        }
+      ]
+    },
+    {
+      "text": "可书名愁绝，"
+    },
+    {
+      "text": "而记作别离乎？"
     }
   ]
 }
