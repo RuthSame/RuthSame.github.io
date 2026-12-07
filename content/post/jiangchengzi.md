@@ -1,7 +1,7 @@
 ---
 title: "江城子"
 date: 2026-12-08T00:00:00+08:00
-description: "《江城子》词作及平仄标注。"
+description: "《江城子》词作及格律标注。"
 ---
 
 {{< prosody "jiangchengzi" >}}
