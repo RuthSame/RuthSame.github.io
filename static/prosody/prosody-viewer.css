@@ -190,3 +190,13 @@
   }
   .prosody-line { column-gap: .12rem; }
 }
+
+/* Structural labels for author-supplied 读 / 句 / 韵 markers */
+.prosody-structure-marker {
+  align-self: center;
+  color: var(--pv-muted);
+  font-size: .72rem;
+  line-height: 1;
+  white-space: nowrap;
+}
+.prosody-line-ending { margin-left: .12rem; }
