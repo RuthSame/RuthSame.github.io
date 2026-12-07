@@ -84,7 +84,7 @@ jobs:
           HUGO_CACHEDIR: ${{ runner.temp }}/hugo_cache
           HUGO_ENVIRONMENT: production
         run: |
-          hugo --minify --baseURL "http://127.0.0.1:4173/"
+          hugo --buildFuture --minify --baseURL "http://127.0.0.1:4173/"
 
       - name: Start local preview server
         run: |
