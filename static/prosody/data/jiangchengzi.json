@@ -1,17 +1,323 @@
 {
   "title": "江城子",
-  "sourceNote": "词文按现有文本录入。中古声调、平仄、韵脚与韵部暂未标注；请勿将未标注状态理解为平仄中性或无韵。",
-  "annotationStatus": "待逐字核定：中古四声、平仄归类、韵脚位置及韵部。",
+  "sourceNote": "平仄与句读依据作者提供的标注录入；「中」表示平仄不拘，暂不着色。「读」为句中豆，「句」与「韵」按原标记区分；绿色边框标出韵脚。此处未补录中古四声及韵部。",
+  "annotationStatus": "本页平仄标注依据作者提供的标注录入；未补录中古四声及韵部，不作推断。",
   "lines": [
-    { "text": "东风吹醒燕成双。", "marks": [] },
-    { "text": "霁新凉，碎萍香。", "marks": [] },
-    { "text": "几树桃夭，兀自点红妆。", "marks": [] },
-    { "text": "正是时年春好处，", "marks": [] },
-    { "text": "花影乱，满庭芳。", "marks": [] },
-    { "text": "行人歌短雁声长，", "marks": [] },
-    { "text": "绕回廊，转柔肠。", "marks": [] },
-    { "text": "欲遣相思，和泪作词章。", "marks": [] },
-    { "text": "且趁年华寻好梦，", "marks": [] },
-    { "text": "身外事，付寻常。", "marks": [] }
+    {
+      "text": "东风吹醒燕成双。",
+      "ending": "韵",
+      "marks": [
+        {
+          "index": 1,
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "pingze": "仄"
+        },
+        {
+          "index": 4,
+          "pingze": "仄"
+        },
+        {
+          "index": 5,
+          "pingze": "平"
+        },
+        {
+          "index": 6,
+          "pingze": "平",
+          "isRhyme": true
+        }
+      ]
+    },
+    {
+      "text": "霁新凉，",
+      "ending": "韵",
+      "marks": [
+        {
+          "index": 0,
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "pingze": "平",
+          "isRhyme": true
+        }
+      ]
+    },
+    {
+      "text": "碎萍香。",
+      "ending": "韵",
+      "marks": [
+        {
+          "index": 0,
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "pingze": "平",
+          "isRhyme": true
+        }
+      ]
+    },
+    {
+      "text": "几树桃夭，兀自点红妆。",
+      "ending": "韵",
+      "readAfter": [
+        3
+      ],
+      "marks": [
+        {
+          "index": 1,
+          "pingze": "仄"
+        },
+        {
+          "index": 3,
+          "pingze": "平"
+        },
+        {
+          "index": 5,
+          "pingze": "仄"
+        },
+        {
+          "index": 6,
+          "pingze": "仄"
+        },
+        {
+          "index": 7,
+          "pingze": "平"
+        },
+        {
+          "index": 8,
+          "pingze": "平",
+          "isRhyme": true
+        }
+      ]
+    },
+    {
+      "text": "正是时年春好处，",
+      "ending": "句",
+      "marks": [
+        {
+          "index": 1,
+          "pingze": "仄"
+        },
+        {
+          "index": 3,
+          "pingze": "平"
+        },
+        {
+          "index": 4,
+          "pingze": "平"
+        },
+        {
+          "index": 5,
+          "pingze": "仄"
+        },
+        {
+          "index": 6,
+          "pingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "花影乱，",
+      "ending": "句",
+      "marks": [
+        {
+          "index": 0,
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "pingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "满庭芳。",
+      "ending": "韵",
+      "marks": [
+        {
+          "index": 0,
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "pingze": "平",
+          "isRhyme": true
+        }
+      ]
+    },
+    {
+      "text": "行人歌短雁声长，",
+      "ending": "韵",
+      "marks": [
+        {
+          "index": 1,
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "pingze": "仄"
+        },
+        {
+          "index": 4,
+          "pingze": "仄"
+        },
+        {
+          "index": 5,
+          "pingze": "平"
+        },
+        {
+          "index": 6,
+          "pingze": "平",
+          "isRhyme": true
+        }
+      ]
+    },
+    {
+      "text": "绕回廊，",
+      "ending": "韵",
+      "marks": [
+        {
+          "index": 0,
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "pingze": "平",
+          "isRhyme": true
+        }
+      ]
+    },
+    {
+      "text": "转柔肠。",
+      "ending": "韵",
+      "marks": [
+        {
+          "index": 0,
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "pingze": "平",
+          "isRhyme": true
+        }
+      ]
+    },
+    {
+      "text": "欲遣相思，和泪作词章。",
+      "ending": "韵",
+      "readAfter": [
+        3
+      ],
+      "marks": [
+        {
+          "index": 1,
+          "pingze": "仄"
+        },
+        {
+          "index": 3,
+          "pingze": "平"
+        },
+        {
+          "index": 5,
+          "pingze": "仄"
+        },
+        {
+          "index": 6,
+          "pingze": "仄"
+        },
+        {
+          "index": 7,
+          "pingze": "平"
+        },
+        {
+          "index": 8,
+          "pingze": "平",
+          "isRhyme": true
+        }
+      ]
+    },
+    {
+      "text": "且趁年华寻好梦，",
+      "ending": "句",
+      "marks": [
+        {
+          "index": 1,
+          "pingze": "仄"
+        },
+        {
+          "index": 3,
+          "pingze": "平"
+        },
+        {
+          "index": 4,
+          "pingze": "平"
+        },
+        {
+          "index": 5,
+          "pingze": "仄"
+        },
+        {
+          "index": 6,
+          "pingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "身外事，",
+      "ending": "句",
+      "marks": [
+        {
+          "index": 0,
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "pingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "付寻常。",
+      "ending": "韵",
+      "marks": [
+        {
+          "index": 0,
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "pingze": "平",
+          "isRhyme": true
+        }
+      ]
+    }
   ]
 }
