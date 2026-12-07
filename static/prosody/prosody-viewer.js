@@ -1,15 +1,12 @@
 (() => {
   "use strict";
-
   const HAN = /\p{Script=Han}/u;
-
   function make(tag, className, text) {
     const node = document.createElement(tag);
     if (className) node.className = className;
     if (text !== undefined) node.textContent = text;
     return node;
   }
-
   function describeMark(mark) {
     if (!mark) return "";
     const parts = [];
@@ -22,17 +19,17 @@
     if (mark.certainty) parts.push("标注状态：" + mark.certainty);
     return parts.join("；");
   }
-
   function renderLine(line, index) {
     const row = make("div", "prosody-line");
     row.setAttribute("role", "group");
     row.setAttribute("aria-label", "第 " + (index + 1) + " 行");
     const marks = Array.isArray(line.marks) ? line.marks : [];
     const markByIndex = new Map(marks.map((mark) => [mark.index, mark]));
-
+    const readAfter = new Set(Array.isArray(line.readAfter) ? line.readAfter : []);
     Array.from(line.text || "").forEach((char, charIndex) => {
       if (!HAN.test(char)) {
         row.append(make("span", "prosody-punctuation", char));
+        if (readAfter.has(charIndex)) row.append(make("small", "prosody-structure-marker", "读"));
         return;
       }
       const mark = markByIndex.get(charIndex) || null;
@@ -50,9 +47,9 @@
       cell.setAttribute("aria-label", char + (description ? "，" + description : "，尚未标注"));
       row.append(cell);
     });
+    if (line.ending) row.append(make("small", "prosody-structure-marker prosody-line-ending", line.ending));
     return row;
   }
-
   function setMode(viewer, mode) {
     viewer.dataset.mode = mode;
     viewer.querySelectorAll("[data-prosody-mode]").forEach((button) => {
@@ -61,7 +58,6 @@
       button.setAttribute("aria-pressed", active ? "true" : "false");
     });
   }
-
   async function init(viewer) {
     const content = viewer.querySelector(".prosody-content");
     try {
@@ -70,21 +66,16 @@
       const data = await response.json();
       const heading = make("h3", "prosody-title", data.title || "声律标注");
       content.replaceChildren(heading);
-
       if (data.sourceNote) content.append(make("p", "prosody-source-note", data.sourceNote));
       const poem = make("div", "prosody-poem");
-      (Array.isArray(data.lines) ? data.lines : []).forEach((line, index) => {
-        poem.append(renderLine(line, index));
-      });
+      (Array.isArray(data.lines) ? data.lines : []).forEach((line, index) => poem.append(renderLine(line, index)));
       content.append(poem);
-
       const hasMarks = (data.lines || []).some((line) => Array.isArray(line.marks) && line.marks.length > 0);
       if (!hasMarks) {
         content.append(make("p", "prosody-unannotated", "文字已载入；中古声调、平仄与韵脚尚待逐字校定。"));
       } else if (data.annotationStatus) {
         content.append(make("p", "prosody-status", data.annotationStatus));
       }
-
       viewer.querySelectorAll("[data-prosody-mode]").forEach((button) => {
         button.addEventListener("click", () => setMode(viewer, button.dataset.prosodyMode));
       });
@@ -94,17 +85,12 @@
       console.error("[prosody-viewer]", error);
     }
   }
-
   function start() {
     document.querySelectorAll(".prosody-viewer:not([data-prosody-ready])").forEach((viewer) => {
       viewer.dataset.prosodyReady = "true";
       init(viewer);
     });
   }
-
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", start, { once: true });
-  } else {
-    start();
-  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start, { once: true });
+  else start();
 })();
