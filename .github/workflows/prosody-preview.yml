@@ -126,6 +126,23 @@ jobs:
 
             await page.setViewportSize({ width: 390, height: 844 });
             await page.screenshot({ path: 'artifacts/prosody-preview/light-mobile.png', fullPage: true });
+
+            // Capture the real poem, not only the isolated CI fixture.
+            await page.setViewportSize({ width: 1280, height: 1000 });
+            const poemResponse = await page.goto('http://127.0.0.1:4173/post/mianchandao/', { waitUntil: 'networkidle' });
+            if (!poemResponse || !poemResponse.ok()) throw new Error('Mianchandao page did not load');
+            await page.locator('.prosody-char').first().waitFor();
+            if (await page.locator('.prosody-line').count() !== 12) throw new Error('Expected all 12 lines of 绵缠道');
+            const poemText = await page.locator('.prosody-poem').innerText();
+            if (!poemText.includes('寒霜')) throw new Error('Expected author-confirmed wording 寒霜');
+            if (await page.locator('.prosody-char.is-rhyme').count() !== 6) throw new Error('Expected six marked rhyme cells');
+            await page.screenshot({ path: 'artifacts/prosody-preview/mianchandao-light-desktop.png', fullPage: true });
+
+            await page.locator('html').evaluate(el => el.setAttribute('data-theme', 'dark'));
+            await page.screenshot({ path: 'artifacts/prosody-preview/mianchandao-dark-desktop.png', fullPage: true });
+            await page.setViewportSize({ width: 390, height: 844 });
+            await page.screenshot({ path: 'artifacts/prosody-preview/mianchandao-light-mobile.png', fullPage: true });
+
             if (errors.length) throw new Error('Browser errors: ' + errors.join('; '));
             await browser.close();
             console.log('Prosody viewer browser checks passed.');
