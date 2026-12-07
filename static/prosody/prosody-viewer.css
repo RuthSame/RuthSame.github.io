@@ -200,3 +200,6 @@
   white-space: nowrap;
 }
 .prosody-line-ending { margin-left: .12rem; }
+.prosody-char.prosody-emphasis {
+  font-weight: 700;
+}
