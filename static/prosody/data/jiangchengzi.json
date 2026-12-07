@@ -1,14 +1,22 @@
 {
   "title": "江城子",
-  "sourceNote": "平仄与句读依据作者提供的标注录入；「中」表示平仄不拘，暂不着色。「读」为句中豆，「句」与「韵」按原标记区分；绿色边框标出韵脚。",
-  "annotationStatus": "本页平仄标注依据作者提供的标注录入；暂时只标注中古平仄而非中古四声，韵部为词林正韵第二部平声江韵。",
+  "sourceNote": "逐字标注中古平仄；韵脚标记与平仄独立。",
+  "annotationStatus": "逐字标注中古平仄；暂不标注中古四声。韵部与押韵关系按作者校定。",
   "lines": [
     {
       "text": "东风吹醒燕成双。",
       "ending": "韵",
       "marks": [
         {
+          "index": 0,
+          "pingze": "平"
+        },
+        {
           "index": 1,
+          "pingze": "平"
+        },
+        {
+          "index": 2,
           "pingze": "平"
         },
         {
@@ -76,8 +84,16 @@
       ],
       "marks": [
         {
+          "index": 0,
+          "pingze": "仄"
+        },
+        {
           "index": 1,
           "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "pingze": "平"
         },
         {
           "index": 3,
@@ -93,12 +109,16 @@
         },
         {
           "index": 7,
-          "pingze": "平"
+          "pingze": "仄"
         },
         {
           "index": 8,
           "pingze": "平",
           "isRhyme": true
+        },
+        {
+          "index": 9,
+          "pingze": "平"
         }
       ]
     },
@@ -107,8 +127,16 @@
       "ending": "句",
       "marks": [
         {
+          "index": 0,
+          "pingze": "仄"
+        },
+        {
           "index": 1,
           "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "pingze": "平"
         },
         {
           "index": 3,
@@ -135,6 +163,10 @@
         {
           "index": 0,
           "pingze": "平"
+        },
+        {
+          "index": 1,
+          "pingze": "仄"
         },
         {
           "index": 2,
@@ -166,7 +198,15 @@
       "ending": "韵",
       "marks": [
         {
+          "index": 0,
+          "pingze": "平"
+        },
+        {
           "index": 1,
+          "pingze": "平"
+        },
+        {
+          "index": 2,
           "pingze": "平"
         },
         {
@@ -234,8 +274,16 @@
       ],
       "marks": [
         {
+          "index": 0,
+          "pingze": "仄"
+        },
+        {
           "index": 1,
           "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "pingze": "平"
         },
         {
           "index": 3,
@@ -243,7 +291,7 @@
         },
         {
           "index": 5,
-          "pingze": "仄"
+          "pingze": "平"
         },
         {
           "index": 6,
@@ -251,12 +299,16 @@
         },
         {
           "index": 7,
-          "pingze": "平"
+          "pingze": "仄"
         },
         {
           "index": 8,
           "pingze": "平",
           "isRhyme": true
+        },
+        {
+          "index": 9,
+          "pingze": "平"
         }
       ]
     },
@@ -265,8 +317,16 @@
       "ending": "句",
       "marks": [
         {
+          "index": 0,
+          "pingze": "仄"
+        },
+        {
           "index": 1,
           "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "pingze": "平"
         },
         {
           "index": 3,
@@ -293,6 +353,10 @@
         {
           "index": 0,
           "pingze": "平"
+        },
+        {
+          "index": 1,
+          "pingze": "仄"
         },
         {
           "index": 2,
