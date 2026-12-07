@@ -137,7 +137,7 @@ jobs:
             if (!thirdLineText || !thirdLineText.includes('寒霜') || thirdLineText.includes('凉霜')) {
               throw new Error('Expected third rendered line to contain 寒霜, got: ' + JSON.stringify(thirdLineText));
             }
-            if (await page.locator('.prosody-char.is-rhyme').count() !== 6) throw new Error('Expected six marked rhyme cells');
+            if (await page.locator('.prosody-char.is-rhyme').count() !== 7) throw new Error('Expected seven marked rhyme cells');
             await page.screenshot({ path: 'artifacts/prosody-preview/mianchandao-light-desktop.png', fullPage: true });
 
             await page.locator('html').evaluate(el => el.setAttribute('data-theme', 'dark'));
