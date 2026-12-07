@@ -1,0 +1,119 @@
+{
+  "title": "愁绝｜普通话平仄笺注示例",
+  "sourceNote": "本示例以普通话声调标示今音平仄：阴平、阳平为平，上声、去声为仄。紫色为特殊字（兮），颜色优先显示特殊类别；悬停单字可查看中古声调与传统平仄。",
+  "annotationStatus": "今音标注与中古音说明分层呈现；本页仅示范两句，不代表全篇已经完成校勘。",
+  "lines": [
+    {
+      "text": "托北雁兮劄沉沉，",
+      "marks": [
+        {
+          "index": 0,
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平",
+          "tone": "入",
+          "traditionalPingze": "仄",
+          "note": "今读 tuō；中古入声，传统平仄归仄。"
+        },
+        {
+          "index": 1,
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄",
+          "tone": "入",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄",
+          "tone": "去",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 3,
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平",
+          "tone": "平",
+          "traditionalPingze": "平",
+          "special": true
+        },
+        {
+          "index": 4,
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平",
+          "tone": "入",
+          "traditionalPingze": "仄",
+          "note": "此处按札记义读 zhá；中古入声，传统平仄归仄。"
+        },
+        {
+          "index": 5,
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平",
+          "tone": "平",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 6,
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平",
+          "tone": "平",
+          "traditionalPingze": "平"
+        }
+      ]
+    },
+    {
+      "text": "对南枝兮语历历。",
+      "marks": [
+        {
+          "index": 0,
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄",
+          "tone": "去",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平",
+          "tone": "平",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 2,
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平",
+          "tone": "平",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平",
+          "tone": "平",
+          "traditionalPingze": "平",
+          "special": true
+        },
+        {
+          "index": 4,
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄",
+          "tone": "上",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 5,
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄",
+          "tone": "入",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 6,
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄",
+          "tone": "入",
+          "traditionalPingze": "仄"
+        }
+      ]
+    }
+  ]
+}
