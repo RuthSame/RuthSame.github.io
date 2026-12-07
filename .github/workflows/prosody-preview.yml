@@ -133,8 +133,10 @@ jobs:
             if (!poemResponse || !poemResponse.ok()) throw new Error('Mianchandao page did not load');
             await page.locator('.prosody-char').first().waitFor();
             if (await page.locator('.prosody-line').count() !== 12) throw new Error('Expected all 12 lines of 绵缠道');
-            const poemText = await page.locator('.prosody-poem').innerText();
-            if (!poemText.includes('寒霜')) throw new Error('Expected author-confirmed wording 寒霜');
+            const thirdLineText = await page.locator('.prosody-line').nth(2).textContent();
+            if (!thirdLineText || !thirdLineText.includes('寒霜') || thirdLineText.includes('凉霜')) {
+              throw new Error('Expected third rendered line to contain 寒霜, got: ' + JSON.stringify(thirdLineText));
+            }
             if (await page.locator('.prosody-char.is-rhyme').count() !== 6) throw new Error('Expected six marked rhyme cells');
             await page.screenshot({ path: 'artifacts/prosody-preview/mianchandao-light-desktop.png', fullPage: true });
 
