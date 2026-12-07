@@ -10,9 +10,7 @@
   function describeMark(mark) {
     if (!mark) return "";
     const parts = [];
-    if (mark.mandarinTone) parts.push("普通话声调：" + mark.mandarinTone);
     if (mark.pingze) parts.push("中古平仄：" + mark.pingze);
-    if (mark.mandarinPingze) parts.push("普通话平仄（仅供参考）：" + mark.mandarinPingze);
     if (mark.tone) parts.push("中古声调：" + mark.tone);
     if (mark.traditionalPingze) parts.push("传统平仄：" + mark.traditionalPingze);
     if (mark.note) parts.push("音韵说明：" + mark.note);
