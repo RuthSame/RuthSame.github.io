@@ -10,8 +10,11 @@
   function describeMark(mark) {
     if (!mark) return "";
     const parts = [];
+    if (mark.mandarinTone) parts.push("普通话声调：" + mark.mandarinTone);
+    if (mark.pingze) parts.push("今音平仄：" + mark.pingze);
     if (mark.tone) parts.push("中古声调：" + mark.tone);
-    if (mark.pingze) parts.push("平仄：" + mark.pingze);
+    if (mark.traditionalPingze) parts.push("传统平仄：" + mark.traditionalPingze);
+    if (mark.note) parts.push("音韵说明：" + mark.note);
     if (mark.isRhyme === true) parts.push("韵脚");
     if (mark.rhymeGroup) parts.push("韵部：" + mark.rhymeGroup);
     if (mark.reading) parts.push("读音：" + mark.reading);
@@ -64,6 +67,7 @@
       cell.setAttribute("data-char-index", String(charIndex));
       if (mark && mark.pingze === "平") cell.classList.add("tone-ping");
       if (mark && mark.pingze === "仄") cell.classList.add("tone-ze");
+      if (mark && mark.special === true) cell.classList.add("is-special");
       if (mark && mark.isRhyme === true) cell.classList.add("is-rhyme");
       if (mark && mark.rhymeGroup) {
         cell.dataset.rhymeGroup = mark.rhymeGroup;
