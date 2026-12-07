@@ -1,26 +1,175 @@
 {
-  "title": "愁绝｜全文普通话平仄笺注预览",
-  "sourceNote": "全文排版预览。紫色标出结构特殊字（之、兮、复、况）。普通话逐字平仄尚未逐字核定，暂不以未经核验的读音自动着色；悬停“托”“劄”可见今古音差异示例。",
-  "annotationStatus": "这是全文视觉校样，不是最终声调校勘稿。普通话多音字、异读及古今音变需逐字核定后再补全蓝橙色标注。",
+  "title": "愁绝｜全文普通话平仄逐字标注",
+  "sourceNote": "蓝色：普通话阴平、阳平；橙色：普通话上声、去声。紫色：结构特殊字（之、兮、复、况），颜色覆盖声调色，但底层仍保留今音平仄。悬停单字可查看读音与声调。",
+  "annotationStatus": "本版按诗句语境逐字标注普通话声调；“托”“劄”另附中古入声与传统平仄说明。普通话声调不等同于中古声调或传统平仄。",
   "lines": [
     {
-      "text": "愁绝到骨者，"
+      "text": "愁绝到骨者，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        }
+      ]
     },
     {
-      "text": "衰病别离矣。"
+      "text": "衰病别离矣。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        }
+      ]
     },
     {
-      "text": "林间露落，"
+      "text": "林间露落，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        }
+      ]
     },
     {
-      "text": "水际风来。"
+      "text": "水际风来。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        }
+      ]
     },
     {
       "text": "犹夕照之初返，",
       "marks": [
         {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
           "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平",
           "special": true
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
         }
       ]
     },
@@ -28,8 +177,41 @@
       "text": "或暮云之始归。",
       "marks": [
         {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
           "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平",
           "special": true
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
         }
       ]
     },
@@ -37,8 +219,47 @@
       "text": "出阆苑兮向客梦，",
       "marks": [
         {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
           "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平",
           "special": true
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 6,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
         }
       ]
     },
@@ -46,22 +267,126 @@
       "text": "望秦淮兮传离思。",
       "marks": [
         {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
           "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平",
           "special": true
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 6,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
         }
       ]
     },
     {
-      "text": "是以居人目断，"
+      "text": "是以居人目断，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        }
+      ]
     },
     {
-      "text": "孤怀凄恻。"
+      "text": "孤怀凄恻。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        }
+      ]
     },
     {
       "text": "托北雁兮劄沉沉，",
       "marks": [
         {
           "index": 0,
+          "reading": "tuō",
           "mandarinTone": "阴平（一声）",
           "pingze": "平",
           "tone": "入",
@@ -69,16 +394,44 @@
           "note": "今读 tuō；中古入声，传统平仄归仄。"
         },
         {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
           "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平",
           "special": true
         },
         {
           "index": 4,
+          "reading": "zhá",
           "mandarinTone": "阳平（二声）",
           "pingze": "平",
           "tone": "入",
           "traditionalPingze": "仄",
           "note": "此处按札记义读 zhá；中古入声，传统平仄归仄。"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 6,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
         }
       ]
     },
@@ -86,8 +439,47 @@
       "text": "对南枝兮语历历。",
       "marks": [
         {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
           "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平",
           "special": true
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 6,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
         }
       ]
     },
@@ -96,7 +488,58 @@
       "marks": [
         {
           "index": 0,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄",
           "special": true
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 6,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 7,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 8,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
         }
       ]
     },
@@ -105,70 +548,568 @@
       "marks": [
         {
           "index": 0,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄",
           "special": true
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 6,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 7,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 8,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
         }
       ]
     },
     {
-      "text": "是以情虽一绪，"
+      "text": "是以情虽一绪，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        }
+      ]
     },
     {
-      "text": "事乃平生。"
+      "text": "事乃平生。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        }
+      ]
     },
     {
-      "text": "至若物色清森，"
+      "text": "至若物色清森，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        }
+      ]
     },
     {
-      "text": "春光未成，"
+      "text": "春光未成，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        }
+      ]
     },
     {
-      "text": "愁颜寂历，"
+      "text": "愁颜寂历，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        }
+      ]
     },
     {
-      "text": "别恨无定。"
+      "text": "别恨无定。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        }
+      ]
     },
     {
       "text": "留余寒兮料峭，",
       "marks": [
         {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
           "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平",
           "special": true
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
         }
       ]
     },
     {
-      "text": "夜冷朝慳；"
+      "text": "夜冷朝慳；",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        }
+      ]
     },
     {
       "text": "遂雨意兮缠绵，",
       "marks": [
         {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
           "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平",
           "special": true
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
         }
       ]
     },
     {
-      "text": "连江带浦。"
+      "text": "连江带浦。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        }
+      ]
     },
     {
-      "text": "独怜身在，"
+      "text": "独怜身在，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        }
+      ]
     },
     {
-      "text": "愀然犹似；"
+      "text": "愀然犹似；",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        }
+      ]
     },
     {
-      "text": "自笑梦归，"
+      "text": "自笑梦归，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        }
+      ]
     },
     {
-      "text": "恍若有亡。"
+      "text": "恍若有亡。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        }
+      ]
     },
     {
       "text": "泥封音书兮遣珠玉，",
       "marks": [
         {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
           "index": 4,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平",
           "special": true
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 6,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 7,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
         }
       ]
     },
@@ -176,50 +1117,381 @@
       "text": "目送瓦垄兮随车尘。",
       "marks": [
         {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
           "index": 4,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平",
           "special": true
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 6,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 7,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
         }
       ]
     },
     {
-      "text": "地割山梁，"
+      "text": "地割山梁，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        }
+      ]
     },
     {
-      "text": "几分树色；"
+      "text": "几分树色；",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        }
+      ]
     },
     {
-      "text": "天近海曲，"
+      "text": "天近海曲，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        }
+      ]
     },
     {
-      "text": "频寄波声。"
+      "text": "频寄波声。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        }
+      ]
     },
     {
-      "text": "乃有孤哀写韵，"
+      "text": "乃有孤哀写韵，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        }
+      ]
     },
     {
-      "text": "内外操觚。"
+      "text": "内外操觚。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        }
+      ]
     },
     {
-      "text": "忆昔笙歌，"
+      "text": "忆昔笙歌，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        }
+      ]
     },
     {
       "text": "成驷马之仰秣；",
       "marks": [
         {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
           "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平",
           "special": true
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
         }
       ]
     },
     {
-      "text": "当此涕泗，"
+      "text": "当此涕泗，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        }
+      ]
     },
     {
       "text": "教寒钟之长鸣。",
       "marks": [
         {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
           "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平",
           "special": true
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
         }
       ]
     },
@@ -227,44 +1499,323 @@
       "text": "酬遗裔兮薇蕨，",
       "marks": [
         {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
           "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平",
           "special": true
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
         }
       ]
     },
     {
-      "text": "满斝流霞；"
+      "text": "满斝流霞；",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        }
+      ]
     },
     {
       "text": "飨英灵兮俎豆，",
       "marks": [
         {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
           "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平",
           "special": true
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
         }
       ]
     },
     {
-      "text": "登盘脍炙。"
+      "text": "登盘脍炙。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        }
+      ]
     },
     {
-      "text": "适御李于曩日，"
+      "text": "适御李于曩日，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        }
+      ]
     },
     {
-      "text": "攀花邂逅；"
+      "text": "攀花邂逅；",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        }
+      ]
     },
     {
-      "text": "思班荆以即今，"
+      "text": "思班荆以即今，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        }
+      ]
     },
     {
-      "text": "藉草慇懃。"
+      "text": "藉草慇懃。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        }
+      ]
     },
     {
       "text": "空投笔兮请缨，",
       "marks": [
         {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
           "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平",
           "special": true
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
         }
       ]
     },
@@ -272,8 +1823,41 @@
       "text": "未折柳兮投石；",
       "marks": [
         {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
           "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平",
           "special": true
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
         }
       ]
     },
@@ -281,8 +1865,41 @@
       "text": "愧弃鱼兮堕泪，",
       "marks": [
         {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
           "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平",
           "special": true
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
         }
       ]
     },
@@ -290,8 +1907,41 @@
       "text": "嗟含恨兮吞声。",
       "marks": [
         {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
           "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平",
           "special": true
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
         }
       ]
     },
@@ -299,32 +1949,189 @@
       "text": "见辞醴兮楚筵，",
       "marks": [
         {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
           "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平",
           "special": true
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
         }
       ]
     },
     {
-      "text": "空有魏阙；"
+      "text": "空有魏阙；",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        }
+      ]
     },
     {
       "text": "逢上书兮梁狱，",
       "marks": [
         {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
           "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平",
           "special": true
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
         }
       ]
     },
     {
-      "text": "奈无秦庭。"
+      "text": "奈无秦庭。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        }
+      ]
     },
     {
       "text": "至重山兮微露寒，",
       "marks": [
         {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
           "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平",
           "special": true
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 6,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
         }
       ]
     },
@@ -332,8 +2139,47 @@
       "text": "出皦月兮晚风烈。",
       "marks": [
         {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
           "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平",
           "special": true
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 6,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
         }
       ]
     },
@@ -341,8 +2187,41 @@
       "text": "过闾阎兮扑地，",
       "marks": [
         {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
           "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平",
           "special": true
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
         }
       ]
     },
@@ -350,32 +2229,183 @@
       "text": "临草木兮入帘。",
       "marks": [
         {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
           "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平",
           "special": true
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
         }
       ]
     },
     {
-      "text": "泛梗形同，"
+      "text": "泛梗形同，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        }
+      ]
     },
     {
       "text": "锄丰狱兮剑合；",
       "marks": [
         {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
           "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平",
           "special": true
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
         }
       ]
     },
     {
-      "text": "乘桴事毕，"
+      "text": "乘桴事毕，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        }
+      ]
     },
     {
       "text": "掩土苴兮鸾分。",
       "marks": [
         {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
           "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平",
           "special": true
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
         }
       ]
     },
@@ -383,8 +2413,53 @@
       "text": "敢以款段乘春之状，",
       "marks": [
         {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
           "index": 6,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平",
           "special": true
+        },
+        {
+          "index": 7,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
         }
       ]
     },
@@ -392,8 +2467,47 @@
       "text": "效范张鸡黍之约，",
       "marks": [
         {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
           "index": 5,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平",
           "special": true
+        },
+        {
+          "index": 6,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
         }
       ]
     },
@@ -401,16 +2515,125 @@
       "text": "摹烹葵剪韭之情，",
       "marks": [
         {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
           "index": 5,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平",
           "special": true
+        },
+        {
+          "index": 6,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
         }
       ]
     },
     {
-      "text": "可书名愁绝，"
+      "text": "可书名愁绝，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "上声（三声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        }
+      ]
     },
     {
-      "text": "而记作别离乎？"
+      "text": "而记作别离乎？",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "mandarinTone": "去声（四声）",
+          "pingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "mandarinTone": "阳平（二声）",
+          "pingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "mandarinTone": "阴平（一声）",
+          "pingze": "平"
+        }
+      ]
     }
   ]
 }
