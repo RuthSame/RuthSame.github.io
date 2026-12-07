@@ -113,12 +113,12 @@
         },
         {
           "index": 8,
-          "pingze": "平",
-          "isRhyme": true
+          "pingze": "平"
         },
         {
           "index": 9,
-          "pingze": "平"
+          "pingze": "平",
+          "isRhyme": true
         }
       ]
     },
@@ -303,12 +303,12 @@
         },
         {
           "index": 8,
-          "pingze": "平",
-          "isRhyme": true
+          "pingze": "平"
         },
         {
           "index": 9,
-          "pingze": "平"
+          "pingze": "平",
+          "isRhyme": true
         }
       ]
     },
