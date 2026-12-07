@@ -1,0 +1,24 @@
+{{- $id := .Get 0 | default "jiangchengzi" -}}
+{{- if not (.Page.Store.Get "prosody-assets-loaded") -}}
+<link rel="stylesheet" href="{{ "prosody/prosody-viewer.css" | relURL }}">
+<script defer src="{{ "prosody/prosody-viewer.js" | relURL }}"></script>
+{{- .Page.Store.Set "prosody-assets-loaded" true -}}
+{{- end -}}
+<div class="prosody-viewer" data-prosody-src="{{ printf "prosody/data/%s.json" $id | relURL }}" data-mode="all">
+  <div class="prosody-toolbar" role="group" aria-label="诗词声律显示模式">
+    <button type="button" class="is-active" data-prosody-mode="all" aria-pressed="true">全部</button>
+    <button type="button" data-prosody-mode="pingze" aria-pressed="false">平仄</button>
+    <button type="button" data-prosody-mode="rhyme" aria-pressed="false">韵脚</button>
+  </div>
+   <div class="prosody-source" hidden>
+    {{ .Inner | markdownify }}
+  </div>
+  <div class="prosody-content" aria-live="polite">
+    <p class="prosody-loading">正在载入声律标注……</p>
+  </div>
+  <p class="prosody-legend" aria-label="标记说明">
+    <span><i class="prosody-legend-ping"></i>平</span>
+    <span><i class="prosody-legend-ze"></i>仄</span>
+    <span><i class="prosody-legend-rhyme"></i>韵脚</span>
+  </p>
+</div>

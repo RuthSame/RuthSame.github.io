@@ -1,0 +1,205 @@
+/* RuthSame prosody viewer — compact, character-by-character annotation */
+.prosody-viewer {
+  --pv-text: var(--text-color, var(--color-text, #34383f));
+  --pv-muted: var(--text-color-secondary, #737982);
+  --pv-border: var(--border-color, #d9dde3);
+  --pv-cell: var(--card-background, var(--background-color, #fff));
+  --pv-ping-bg: #dcecff;
+  --pv-ping-fg: #173f70;
+  --pv-ze-bg: #ffead7;
+  --pv-ze-fg: #743900;
+  --pv-rhyme: #16834a;
+  color: var(--pv-text);
+  margin: 1.5rem 0;
+  min-width: 0;
+}
+.prosody-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+  margin-bottom: .9rem;
+}
+.prosody-toolbar button {
+  appearance: none;
+  border: 1px solid var(--pv-border);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--pv-text);
+  cursor: pointer;
+  font: inherit;
+  font-size: .88rem;
+  line-height: 1.5;
+  padding: .28rem .85rem;
+}
+.prosody-toolbar button:hover,
+.prosody-toolbar button:focus-visible {
+  border-color: var(--pv-rhyme);
+  outline-offset: 2px;
+}
+.prosody-toolbar button.is-active {
+  background: var(--pv-text);
+  border-color: var(--pv-text);
+  color: var(--pv-cell);
+}
+.prosody-content {
+  border: 1px solid var(--pv-border);
+  border-radius: 10px;
+  padding: clamp(.85rem, 3vw, 1.25rem);
+  overflow-wrap: anywhere;
+}
+.prosody-title {
+  color: var(--pv-text);
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin: 0 0 .55rem;
+}
+.prosody-source-note,
+.prosody-unannotated,
+.prosody-status,
+.prosody-loading,
+.prosody-error {
+  color: var(--pv-muted);
+  font-size: .86rem;
+  line-height: 1.65;
+  margin: .35rem 0 .8rem;
+}
+.prosody-error { color: #b42318; }
+.prosody-poem {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .65rem;
+  max-width: 100%;
+}
+.prosody-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: .16rem;
+  row-gap: .35rem;
+  max-width: 100%;
+  min-width: 0;
+  line-height: 1;
+}
+.prosody-char {
+  position: relative;
+  display: inline-flex;
+  flex: 0 0 2.15em;
+  width: 2.15em;
+  height: 2.35em;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  background: var(--pv-cell);
+  color: var(--pv-text);
+  font-family: inherit;
+  font-size: 1.05rem;
+  line-height: 1;
+  box-sizing: border-box;
+}
+.prosody-char.tone-ping {
+  background: var(--pv-ping-bg);
+  color: var(--pv-ping-fg);
+}
+.prosody-char.tone-ze {
+  background: var(--pv-ze-bg);
+  color: var(--pv-ze-fg);
+}
+.prosody-char.is-rhyme {
+  border-color: var(--pv-rhyme);
+  border-width: 2px;
+}
+.prosody-rhyme-group {
+  position: absolute;
+  right: 2px;
+  bottom: 1px;
+  font-size: .55rem;
+  font-weight: 700;
+  line-height: 1;
+  opacity: .85;
+}
+.prosody-punctuation {
+  align-self: center;
+  color: var(--pv-text);
+  font-size: 1rem;
+  line-height: 2.35em;
+  margin: 0 .02em;
+}
+.prosody-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .9rem;
+  color: var(--pv-muted);
+  font-size: .78rem;
+  margin: .7rem 0 0;
+}
+.prosody-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: .32rem;
+}
+.prosody-legend i {
+  display: inline-block;
+  width: .85rem;
+  height: .85rem;
+  border-radius: 3px;
+  box-sizing: border-box;
+}
+.prosody-legend-ping { background: var(--pv-ping-bg); }
+.prosody-legend-ze { background: var(--pv-ze-bg); }
+.prosody-legend-rhyme { border: 2px solid var(--pv-rhyme); }
+
+.prosody-viewer[data-mode="pingze"] .prosody-char.is-rhyme,
+.prosody-viewer[data-mode="rhyme"] .prosody-char {
+  border-color: transparent;
+}
+.prosody-viewer[data-mode="rhyme"] .prosody-char {
+  background: var(--pv-cell);
+  color: var(--pv-text);
+}
+.prosody-viewer[data-mode="rhyme"] .prosody-char.is-rhyme {
+  border-color: var(--pv-rhyme);
+}
+.prosody-viewer[data-mode="rhyme"] .prosody-rhyme-group { display: inline; }
+
+[data-theme="dark"] .prosody-viewer {
+  --pv-ping-bg: #193d61;
+  --pv-ping-fg: #e1efff;
+  --pv-ze-bg: #57351e;
+  --pv-ze-fg: #ffe8d2;
+  --pv-rhyme: #62d995;
+  --pv-cell: #252a32;
+  --pv-text: var(--text-color, #e6e8eb);
+  --pv-muted: var(--text-color-secondary, #aab0b8);
+  --pv-border: var(--border-color, #454c56);
+}
+[data-theme="dark"] .prosody-toolbar button.is-active {
+  background: #e6e8eb;
+  border-color: #e6e8eb;
+  color: #20242a;
+}
+[data-theme="dark"] .prosody-error { color: #ff9b91; }
+
+@media (max-width: 480px) {
+  .prosody-char {
+    flex-basis: 2em;
+    width: 2em;
+    height: 2.2em;
+    font-size: 1rem;
+  }
+  .prosody-line { column-gap: .12rem; }
+}
+
+/* Structural labels for author-supplied 读 / 句 / 韵 markers */
+.prosody-structure-marker {
+  align-self: center;
+  color: var(--pv-muted);
+  font-size: .72rem;
+  line-height: 1;
+  white-space: nowrap;
+}
+.prosody-line-ending { margin-left: .12rem; }
+.prosody-char.prosody-emphasis {
+  font-weight: 700;
+}

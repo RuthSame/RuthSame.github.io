@@ -1,0 +1,319 @@
+{
+  "title": "绵缠道",
+  "sourceNote": "平仄与句读依据作者提供的标注录入；「中」表示平仄不拘，暂不着色。「读」为句中豆，「句」与「韵」按原标记区分；绿色边框标出韵脚。此处未补录中古四声及韵部。",
+  "annotationStatus": "本页平仄标注为作者校定稿；未提供的中古四声、韵部信息不作推断。",
+  "lines": [
+    {
+      "text": "细雨初晴，",
+      "ending": "句",
+      "marks": [
+        {
+          "index": 0,
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "pingze": "平"
+        }
+      ]
+    },
+    {
+      "text": "小院骤凉寒透。",
+      "ending": "韵",
+      "marks": [
+        {
+          "index": 0,
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "pingze": "仄"
+        },
+        {
+          "index": 3,
+          "pingze": "平"
+        },
+        {
+          "index": 4,
+          "pingze": "平"
+        },
+        {
+          "index": 5,
+          "pingze": "仄",
+          "isRhyme": true
+        }
+      ]
+    },
+    {
+      "text": "望层林、寒霜初就。",
+      "ending": "韵",
+      "readAfter": [
+        3
+      ],
+      "marks": [
+        {
+          "index": 0,
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "pingze": "平"
+        },
+        {
+          "index": 5,
+          "pingze": "平"
+        },
+        {
+          "index": 6,
+          "pingze": "平"
+        },
+        {
+          "index": 7,
+          "pingze": "仄",
+          "isRhyme": true
+        }
+      ]
+    },
+    {
+      "text": "断鸿声里寒衣瘦。",
+      "ending": "韵",
+      "marks": [
+        {
+          "index": 1,
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "pingze": "仄"
+        },
+        {
+          "index": 4,
+          "pingze": "平"
+        },
+        {
+          "index": 5,
+          "pingze": "平"
+        },
+        {
+          "index": 6,
+          "pingze": "仄",
+          "isRhyme": true
+        }
+      ]
+    },
+    {
+      "text": "算到如今，",
+      "ending": "句",
+      "marks": [
+        {
+          "index": 0,
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "pingze": "平"
+        }
+      ]
+    },
+    {
+      "text": "苦恨缘悭久。",
+      "ending": "韵",
+      "marks": [
+        {
+          "index": 0,
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "pingze": "平"
+        },
+        {
+          "index": 4,
+          "pingze": "仄",
+          "isRhyme": true
+        }
+      ]
+    },
+    {
+      "text": "看江波自流，",
+      "ending": "句",
+      "marks": [
+        {
+          "index": 0,
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "pingze": "仄"
+        },
+        {
+          "index": 4,
+          "pingze": "平"
+        }
+      ]
+    },
+    {
+      "text": "旧窗空守。",
+      "ending": "韵",
+      "marks": [
+        {
+          "index": 0,
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "pingze": "仄",
+          "isRhyme": true
+        }
+      ]
+    },
+    {
+      "text": "望天涯、断云深皱。",
+      "ending": "韵",
+      "readAfter": [
+        3
+      ],
+      "marks": [
+        {
+          "index": 0,
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "pingze": "平"
+        },
+        {
+          "index": 2,
+          "pingze": "平"
+        },
+        {
+          "index": 4,
+          "pingze": "仄"
+        },
+        {
+          "index": 5,
+          "pingze": "平"
+        },
+        {
+          "index": 6,
+          "pingze": "平"
+        },
+        {
+          "index": 7,
+          "pingze": "仄",
+          "isRhyme": true
+        }
+      ]
+    },
+    {
+      "text": "却又逢、冷落黄昏雨，",
+      "ending": "句",
+      "readAfter": [
+        3
+      ],
+      "marks": [
+        {
+          "index": 0,
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "pingze": "平"
+        },
+        {
+          "index": 5,
+          "pingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "破檐残漏，",
+      "ending": "句",
+      "marks": [
+        {
+          "index": 1,
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "pingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "错莫阶前柳。",
+      "ending": "韵",
+      "marks": [
+        {
+          "index": 0,
+          "pingze": "仄"
+        },
+        {
+          "index": 1,
+          "pingze": "仄"
+        },
+        {
+          "index": 2,
+          "pingze": "平"
+        },
+        {
+          "index": 3,
+          "pingze": "平"
+        },
+        {
+          "index": 4,
+          "pingze": "仄",
+          "isRhyme": true
+        }
+      ]
+    }
+  ]
+}
