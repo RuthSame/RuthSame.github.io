@@ -59,6 +59,9 @@
     {
       "text": "望层林、寒霜初就。",
       "ending": "韵",
+      "readAfter": [
+        3
+      ],
       "marks": [
         {
           "index": 0,
@@ -211,6 +214,9 @@
     {
       "text": "望天涯、断云深皱。",
       "ending": "韵",
+      "readAfter": [
+        3
+      ],
       "marks": [
         {
           "index": 0,
@@ -246,6 +252,9 @@
     {
       "text": "却又逢、冷落黄昏雨，",
       "ending": "句",
+      "readAfter": [
+        3
+      ],
       "marks": [
         {
           "index": 0,
