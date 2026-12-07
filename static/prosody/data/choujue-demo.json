@@ -1,7 +1,7 @@
 {
-  "title": "愁绝｜全文普通话平仄逐字标注",
-  "sourceNote": "蓝色：普通话阴平、阳平；橙色：普通话上声、去声。紫色：结构特殊字（之、兮、复、况），颜色覆盖声调色，但底层仍保留今音平仄。悬停单字可查看读音与声调。",
-  "annotationStatus": "本版按诗句语境逐字标注普通话声调；“托”“劄”另附中古入声与传统平仄说明。普通话声调不等同于中古声调或传统平仄。",
+  "title": "愁绝｜中古平仄逐字校注",
+  "sourceNote": "蓝色：中古平声；橙色：中古上、去、入三声（仄声）；紫色：结构特殊字（之、兮、复、况、者、矣），紫色覆盖平仄底色，但底层中古声调仍保留。普通话读音另作辅助信息，不直接决定平仄。",
+  "annotationStatus": "本版正在由普通话四声标注转为中古声调标注。已将原今音平仄另存为 mandarinPingze；未经中古音系逐字核定的字暂不着色，避免把普通话声调误当中古平仄。已核定的入声字标为仄；其余仍需逐字校勘。",
   "lines": [
     {
       "text": "愁绝到骨者，",
@@ -10,31 +10,48 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": "仄",
+          "mandarinPingze": "平",
+          "tone": "入",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "已核定：入声"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": "仄",
+          "mandarinPingze": "仄",
+          "tone": "入",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "已核定：入声"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "special": true,
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -45,31 +62,45 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": "仄",
+          "mandarinPingze": "平",
+          "tone": "入",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "已核定：入声"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "special": true,
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -80,25 +111,36 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": "仄",
+          "mandarinPingze": "仄",
+          "tone": "入",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "已核定：入声"
         }
       ]
     },
@@ -109,25 +151,33 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -138,38 +188,53 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": "仄",
+          "mandarinPingze": "平",
+          "tone": "入",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "已核定：入声"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平",
-          "special": true
+          "pingze": null,
+          "special": true,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -180,38 +245,50 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平",
-          "special": true
+          "pingze": null,
+          "special": true,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -222,44 +299,64 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": "仄",
+          "mandarinPingze": "平",
+          "tone": "入",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "已核定：入声"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平",
-          "special": true
+          "pingze": null,
+          "special": true,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": "仄",
+          "mandarinPingze": "仄",
+          "tone": "入",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "已核定：入声"
         },
         {
           "index": 6,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -270,44 +367,58 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平",
-          "special": true
+          "pingze": null,
+          "special": true,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 6,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -318,37 +429,52 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": "仄",
+          "mandarinPingze": "仄",
+          "tone": "入",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "已核定：入声"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -359,25 +485,33 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -388,50 +522,64 @@
           "index": 0,
           "reading": "tuō",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平",
+          "pingze": "仄",
           "tone": "入",
           "traditionalPingze": "仄",
-          "note": "今读 tuō；中古入声，传统平仄归仄。"
+          "note": "今读 tuō；中古入声，传统平仄归仄。；中古入声，传统平仄归仄。",
+          "mandarinPingze": "平",
+          "certainty": "已核定：入声"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平",
-          "special": true
+          "pingze": null,
+          "special": true,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "zhá",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平",
+          "pingze": "仄",
           "tone": "入",
           "traditionalPingze": "仄",
-          "note": "此处按札记义读 zhá；中古入声，传统平仄归仄。"
+          "note": "此处按札记义读 zhá；中古入声，传统平仄归仄。；中古入声，传统平仄归仄。",
+          "mandarinPingze": "平",
+          "certainty": "已核定：入声"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 6,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -442,44 +590,64 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平",
-          "special": true
+          "pingze": null,
+          "special": true,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": "仄",
+          "mandarinPingze": "仄",
+          "tone": "入",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "已核定：入声"
         },
         {
           "index": 6,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": "仄",
+          "mandarinPingze": "仄",
+          "tone": "入",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "已核定：入声"
         }
       ]
     },
@@ -490,56 +658,80 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄",
-          "special": true
+          "pingze": null,
+          "special": true,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": "仄",
+          "mandarinPingze": "平",
+          "tone": "入",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "已核定：入声"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": "仄",
+          "mandarinPingze": "平",
+          "tone": "入",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "已核定：入声"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 6,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 7,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 8,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -550,56 +742,74 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄",
-          "special": true
+          "pingze": null,
+          "special": true,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 6,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 7,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 8,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -610,37 +820,49 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -651,25 +873,33 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -680,37 +910,55 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": "仄",
+          "mandarinPingze": "仄",
+          "tone": "入",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "已核定：入声"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": "仄",
+          "mandarinPingze": "仄",
+          "tone": "入",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "已核定：入声"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -721,25 +969,33 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -750,25 +1006,39 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": "仄",
+          "mandarinPingze": "仄",
+          "tone": "入",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "已核定：入声"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": "仄",
+          "mandarinPingze": "仄",
+          "tone": "入",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "已核定：入声"
         }
       ]
     },
@@ -779,25 +1049,36 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": "仄",
+          "mandarinPingze": "平",
+          "tone": "入",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "已核定：入声"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -808,38 +1089,50 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平",
-          "special": true
+          "pingze": null,
+          "special": true,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -850,25 +1143,33 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -879,38 +1180,50 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平",
-          "special": true
+          "pingze": null,
+          "special": true,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -921,25 +1234,33 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -950,25 +1271,36 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": "仄",
+          "mandarinPingze": "平",
+          "tone": "入",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "已核定：入声"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -979,25 +1311,33 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -1008,25 +1348,33 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -1037,25 +1385,33 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -1066,50 +1422,66 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平",
-          "special": true
+          "pingze": null,
+          "special": true,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 6,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 7,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -1120,50 +1492,69 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": "仄",
+          "mandarinPingze": "仄",
+          "tone": "入",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "已核定：入声"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平",
-          "special": true
+          "pingze": null,
+          "special": true,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 6,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 7,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -1174,25 +1565,36 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": "仄",
+          "mandarinPingze": "平",
+          "tone": "入",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "已核定：入声"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -1203,25 +1605,36 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": "仄",
+          "mandarinPingze": "仄",
+          "tone": "入",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "已核定：入声"
         }
       ]
     },
@@ -1232,25 +1645,36 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": "仄",
+          "mandarinPingze": "平",
+          "tone": "入",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "已核定：入声"
         }
       ]
     },
@@ -1261,25 +1685,33 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -1290,37 +1722,49 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -1331,25 +1775,33 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -1360,25 +1812,33 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -1389,38 +1849,50 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平",
-          "special": true
+          "pingze": null,
+          "special": true,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -1431,25 +1903,33 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -1460,38 +1940,50 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平",
-          "special": true
+          "pingze": null,
+          "special": true,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -1502,38 +1994,50 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平",
-          "special": true
+          "pingze": null,
+          "special": true,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -1544,25 +2048,33 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -1573,38 +2085,50 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平",
-          "special": true
+          "pingze": null,
+          "special": true,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -1615,25 +2139,33 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -1644,37 +2176,49 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -1685,25 +2229,33 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -1714,37 +2266,49 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -1755,25 +2319,33 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -1784,38 +2356,50 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平",
-          "special": true
+          "pingze": null,
+          "special": true,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -1826,38 +2410,50 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平",
-          "special": true
+          "pingze": null,
+          "special": true,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -1868,38 +2464,50 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平",
-          "special": true
+          "pingze": null,
+          "special": true,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -1910,38 +2518,50 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平",
-          "special": true
+          "pingze": null,
+          "special": true,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -1952,38 +2572,50 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平",
-          "special": true
+          "pingze": null,
+          "special": true,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -1994,25 +2626,33 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -2023,38 +2663,50 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平",
-          "special": true
+          "pingze": null,
+          "special": true,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -2065,25 +2717,33 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -2094,44 +2754,58 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平",
-          "special": true
+          "pingze": null,
+          "special": true,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 6,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -2142,44 +2816,61 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": "仄",
+          "mandarinPingze": "平",
+          "tone": "入",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "已核定：入声"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平",
-          "special": true
+          "pingze": null,
+          "special": true,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 6,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -2190,38 +2881,50 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平",
-          "special": true
+          "pingze": null,
+          "special": true,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -2232,38 +2935,50 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平",
-          "special": true
+          "pingze": null,
+          "special": true,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -2274,25 +2989,33 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -2303,38 +3026,50 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平",
-          "special": true
+          "pingze": null,
+          "special": true,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -2345,25 +3080,33 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -2374,38 +3117,50 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平",
-          "special": true
+          "pingze": null,
+          "special": true,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -2416,50 +3171,66 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 6,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平",
-          "special": true
+          "pingze": null,
+          "special": true,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 7,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -2470,44 +3241,58 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平",
-          "special": true
+          "pingze": null,
+          "special": true,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 6,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -2518,44 +3303,58 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平",
-          "special": true
+          "pingze": null,
+          "special": true,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 6,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     },
@@ -2566,31 +3365,44 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "上声（三声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": "仄",
+          "mandarinPingze": "平",
+          "tone": "入",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "已核定：入声"
         }
       ]
     },
@@ -2601,37 +3413,52 @@
           "index": 0,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 1,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 2,
           "reading": "",
           "mandarinTone": "去声（四声）",
-          "pingze": "仄"
+          "pingze": null,
+          "mandarinPingze": "仄",
+          "certainty": "中古声调待校"
         },
         {
           "index": 3,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": "仄",
+          "mandarinPingze": "平",
+          "tone": "入",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "已核定：入声"
         },
         {
           "index": 4,
           "reading": "",
           "mandarinTone": "阳平（二声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         },
         {
           "index": 5,
           "reading": "",
           "mandarinTone": "阴平（一声）",
-          "pingze": "平"
+          "pingze": null,
+          "mandarinPingze": "平",
+          "certainty": "中古声调待校"
         }
       ]
     }
