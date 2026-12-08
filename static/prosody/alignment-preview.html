@@ -34,7 +34,7 @@ h1{font-size:1.35rem}.intro{color:#68717d;line-height:1.75}
    const line=lines[i], marks=new Map((line.marks||[]).map(m=>[m.index,m]));
    return Array.from(line.text).map((ch,index)=>({ch,index,mark:marks.get(index)||{}})).filter(x=>!punctuation.test(x.ch));
   }
-  function addText(items,row,start){
+  function addText(grid,items,row,start){
    let col=start;
    for(const item of items){
     if(punctuation.test(item.ch)) continue;
@@ -59,7 +59,7 @@ h1{font-size:1.35rem}.intro{color:#68717d;line-height:1.75}
    const grid=document.createElement('div');grid.className='pair';grid.style.setProperty('--cols',maxCol);
    for(const [row,parts] of [[1,spec.top],[2,spec.bottom]]){
     for(const part of parts){
-     const items=lineChars(part.i);addText(items,row,part.start);
+     const items=lineChars(part.i);addText(grid,items,row,part.start);
      const raw=lines[part.i].text;const punc=Array.from(raw).filter(ch=>punctuation.test(ch)).join('');
      if(punc)addPunc(punc,row,part.start+items.length);
     }
