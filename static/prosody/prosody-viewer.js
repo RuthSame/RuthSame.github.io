@@ -19,32 +19,10 @@
     if (mark.certainty) parts.push("标注状态：" + mark.certainty);
     return parts.join("；");
   }
-  function renderLine(line, index, sourceParagraph) {
-  const text = sourceParagraph
-    ? sourceParagraph.textContent.trim()
-    : (line.text || "");
-
-  const emphasizedIndices = new Set();
-
-  if (sourceParagraph) {
-    const rawText = sourceParagraph.textContent;
-    const leadingWhitespace = rawText.length - rawText.trimStart().length;
-
-    sourceParagraph.querySelectorAll("strong, b").forEach((element) => {
-      const range = document.createRange();
-      range.selectNodeContents(sourceParagraph);
-      range.setEndBefore(element);
-
-      const start = range.toString().length - leadingWhitespace;
-      const length = Array.from(element.textContent).length;
-
-      for (let i = 0; i < length; i++) {
-        emphasizedIndices.add(start + i);
-      }
-    });
-  }
-
-  const row = make("div", "prosody-line");
+  function renderLine(line, index) {
+    // JSON is the single source of truth for character text and annotation indices.
+    const text = line.text || "";
+    const row = make("div", "prosody-line");
     row.setAttribute("role", "group");
     row.setAttribute("aria-label", "第 " + (index + 1) + " 行");
     const marks = Array.isArray(line.marks) ? line.marks : [];
@@ -58,9 +36,6 @@
       }
       const mark = markByIndex.get(charIndex) || null;
       const cell = make("span", "prosody-char", char);
-      if (emphasizedIndices.has(charIndex)) {
-  cell.classList.add("prosody-emphasis");
-}
       cell.setAttribute("data-char-index", String(charIndex));
       if (mark && mark.pingze === "平") cell.classList.add("tone-ping");
       if (mark && mark.pingze === "仄") cell.classList.add("tone-ze");
@@ -87,13 +62,6 @@
   }
   async function init(viewer) {
   const content = viewer.querySelector(".prosody-content");
-  const source = viewer.querySelector(".prosody-source");
-
-  const sourceParagraphs = source
-    ? Array.from(source.querySelectorAll("p"))
-        .filter(p => p.textContent.trim())
-    : [];
-
   if (!content) {
     console.error("[prosody-viewer] .prosody-content not found");
     return;
@@ -108,8 +76,7 @@
       const poem = make("div", "prosody-poem");
 
 (Array.isArray(data.lines) ? data.lines : []).forEach((line, index) => {
-  const sourceParagraph = sourceParagraphs[index] || null;
-  poem.append(renderLine(line, index, sourceParagraph));
+  poem.append(renderLine(line, index));
 });
 
 content.append(poem);
