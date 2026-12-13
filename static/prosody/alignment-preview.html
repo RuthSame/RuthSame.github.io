@@ -61,7 +61,7 @@ h1{font-size:1.35rem}.intro{color:#68717d;line-height:1.75}
     for(const part of parts){
      const items=lineChars(part.i);addText(grid,items,row,part.start);
      const raw=lines[part.i].text;const punc=Array.from(raw).filter(ch=>punctuation.test(ch)).join('');
-     if(punc)addPunc(grid,punc,row,part.start+items.length);
+     if(punc)addPunc(grid,punc,row,part.start+items.length+1);
     }
    }
    section.appendChild(grid);app.appendChild(section);
