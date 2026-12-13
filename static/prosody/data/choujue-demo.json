@@ -2972,16 +2972,15 @@
       ]
     },
     {
-      "text": "斸丰狱兮剑合；",
+      "text": "锄丰狱兮剑合；",
       "marks": [
         {
           "index": 0,
-          "reading": "zhú",
-          "pingze": "仄",
-          "certainty": "据字书音类别注",
-          "tone": "入声",
-          "traditionalPingze": "仄",
-          "note": "斸：中古入声，传统平仄归仄。"
+          "reading": "chú",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
         },
         {
           "index": 1,
