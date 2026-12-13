@@ -1,0 +1,3416 @@
+{
+  "title": "愁绝｜中古平仄逐字标注",
+  "sourceNote": "蓝色：平声；橙色：上、去、入声（仄声）；紫色：特殊字（之、兮、复、况、者、矣、而、尤），紫色仅覆盖显示颜色，底层平仄仍保留。平仄以中古声调类别为准，参考平水韵字表；多音字按文义择读。",
+  "annotationStatus": "本轮已逐字核对 375 个字符；其中 43 个兼有平、仄读音者按上下文择读。0 个字因字表未收或读音仍需专门核验，暂不强行着色。此处采用平水韵分类作为中古平仄的检索参照，不等同于对作者实际口音的复原。",
+  "lines": [
+    {
+      "text": "愁绝到骨者，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "平水韵字表单类归部"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "仄",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "平水韵字表单类归部"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "仄",
+          "special": true,
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "衰病别离矣。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "平水韵字表单类归部"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境择读",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "仄",
+          "special": true,
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "林间露落，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境择读",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "仄",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "平水韵字表单类归部"
+        }
+      ]
+    },
+    {
+      "text": "水际风来。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        }
+      ]
+    },
+    {
+      "text": "犹夕照之初返，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境择读",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "平水韵字表单类归部"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "special": true,
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "或暮云之始归。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "special": true,
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        }
+      ]
+    },
+    {
+      "text": "出阆苑兮向客梦，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "平水韵字表单类归部"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "据语境择读",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "special": true,
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "仄",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "平水韵字表单类归部"
+        },
+        {
+          "index": 6,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "据语境择读",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "望秦淮兮传离思。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "据语境择读",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "special": true,
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境择读",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境择读",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 6,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "据语境择读",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "是以居人目断，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "仄",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "平水韵字表单类归部"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "孤怀凄恻。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "托北雁兮劄沉沉，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "tuō",
+          "pingze": "仄",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄",
+          "note": "今读 tuō；中古入声，传统平仄归仄。；中古入声，传统平仄归仄。",
+          "certainty": "平水韵字表单类归部"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "special": true,
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "zhá",
+          "pingze": "仄",
+          "tone": "待核仄声",
+          "traditionalPingze": "仄",
+          "note": "此处按札记义读 zhá；中古入声，传统平仄归仄。；中古入声，传统平仄归仄。",
+          "certainty": "据语境补注"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境补注",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 6,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境补注",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        }
+      ]
+    },
+    {
+      "text": "对南枝兮语历历。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "special": true,
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "仄",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "平水韵字表单类归部"
+        },
+        {
+          "index": 6,
+          "reading": "",
+          "pingze": "仄",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "平水韵字表单类归部"
+        }
+      ]
+    },
+    {
+      "text": "况江流屈曲而舟凝滞，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "special": true,
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "仄",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "平水韵字表单类归部"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "仄",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "平水韵字表单类归部"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平",
+          "special": true
+        },
+        {
+          "index": 6,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 7,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境择读",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 8,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "复驿路逶迟而步倦疲。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "special": true,
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境择读",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平",
+          "special": true
+        },
+        {
+          "index": 6,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 7,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 8,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        }
+      ]
+    },
+    {
+      "text": "是以情虽一绪，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "事乃平生。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        }
+      ]
+    },
+    {
+      "text": "至若物色清森，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "平水韵字表单类归部"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "仄",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "平水韵字表单类归部"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境择读",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        }
+      ]
+    },
+    {
+      "text": "春光未成，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        }
+      ]
+    },
+    {
+      "text": "愁颜寂历，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "平水韵字表单类归部"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "仄",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "平水韵字表单类归部"
+        }
+      ]
+    },
+    {
+      "text": "别恨无定。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "平水韵字表单类归部"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "留余寒兮料峭，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境择读",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "special": true,
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "据语境择读",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "夜冷朝慳；",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境补注",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        }
+      ]
+    },
+    {
+      "text": "遂雨意兮缠绵，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "special": true,
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境择读",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        }
+      ]
+    },
+    {
+      "text": "连江带浦。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "独怜身在，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "平水韵字表单类归部"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "愀然犹似；",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "据语境择读",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境择读",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "自笑梦归，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "据语境择读",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        }
+      ]
+    },
+    {
+      "text": "恍若有亡。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        }
+      ]
+    },
+    {
+      "text": "泥封音书兮遣珠玉，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境择读",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境择读",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "平",
+          "special": true,
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 6,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 7,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "目送瓦垄兮随车尘。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "平水韵字表单类归部"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "平",
+          "special": true,
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 6,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 7,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        }
+      ]
+    },
+    {
+      "text": "地割山梁，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "平水韵字表单类归部"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        }
+      ]
+    },
+    {
+      "text": "几分树色；",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "据语境择读",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境择读",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "仄",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "平水韵字表单类归部"
+        }
+      ]
+    },
+    {
+      "text": "天近海曲，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "仄",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "平水韵字表单类归部"
+        }
+      ]
+    },
+    {
+      "text": "频寄波声。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        }
+      ]
+    },
+    {
+      "text": "乃有孤哀写韵，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "内外操觚。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境择读",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        }
+      ]
+    },
+    {
+      "text": "忆昔笙歌，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        }
+      ]
+    },
+    {
+      "text": "成驷马之仰秣；",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "special": true,
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "当此涕泗，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境择读",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "教寒钟之长鸣。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "据语境择读",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "special": true,
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境择读",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        }
+      ]
+    },
+    {
+      "text": "酬遗裔兮薇蕨，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境择读",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "special": true,
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "满斝流霞；",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        }
+      ]
+    },
+    {
+      "text": "飨英灵兮俎豆，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "special": true,
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "登盘脍炙。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "适御李于曩日，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "攀花邂逅；",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境择读",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "思班荆以即今，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "据语境择读",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        }
+      ]
+    },
+    {
+      "text": "藉草慇懃。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境补注",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境补注",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        }
+      ]
+    },
+    {
+      "text": "空投笔兮请缨，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境择读",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "special": true,
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        }
+      ]
+    },
+    {
+      "text": "未折柳兮投石；",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "据语境择读",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "special": true,
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "愧弃鱼兮堕泪，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "special": true,
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "据语境择读",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "嗟含恨兮吞声。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "special": true,
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        }
+      ]
+    },
+    {
+      "text": "见辞醴兮楚筵，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "special": true,
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        }
+      ]
+    },
+    {
+      "text": "空有魏阙；",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境择读",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "逢上书兮梁狱，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "special": true,
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "奈无秦庭。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境择读",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        }
+      ]
+    },
+    {
+      "text": "至重山兮微露寒，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境择读",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "special": true,
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 6,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        }
+      ]
+    },
+    {
+      "text": "出皦月兮晚风烈。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "平水韵字表单类归部"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "special": true,
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 6,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "过闾阎兮扑地，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "据语境择读",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "special": true,
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "临草木兮入帘。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境择读",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "special": true,
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        }
+      ]
+    },
+    {
+      "text": "泛梗形同，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        }
+      ]
+    },
+    {
+      "text": "斸丰狱兮剑合；",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "zhú",
+          "pingze": "仄",
+          "certainty": "据字书音类别注",
+          "tone": "入声",
+          "traditionalPingze": "仄",
+          "note": "斸：中古入声，传统平仄归仄。"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "special": true,
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "乘桴事毕，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境择读",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "掩土苴兮鸾分。",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "据语境择读",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "special": true,
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境择读",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        }
+      ]
+    },
+    {
+      "text": "敢以款段乘春之状，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境择读",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 6,
+          "reading": "",
+          "pingze": "平",
+          "special": true,
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 7,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "效范张鸡黍之约，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境择读",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "平",
+          "special": true,
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 6,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        }
+      ]
+    },
+    {
+      "text": "摹烹葵剪韭之情，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "平",
+          "special": true,
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 6,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        }
+      ]
+    },
+    {
+      "text": "可书名愁绝，",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "仄",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "平水韵字表单类归部"
+        }
+      ]
+    },
+    {
+      "text": "而记作别离乎？",
+      "marks": [
+        {
+          "index": 0,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平",
+          "special": true
+        },
+        {
+          "index": 1,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 2,
+          "reading": "",
+          "pingze": "仄",
+          "certainty": "平水韵字表单类归部",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄"
+        },
+        {
+          "index": 3,
+          "reading": "",
+          "pingze": "仄",
+          "tone": "上/去/入声",
+          "traditionalPingze": "仄",
+          "note": "中古入声，传统平仄归仄。",
+          "certainty": "平水韵字表单类归部"
+        },
+        {
+          "index": 4,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "据语境择读",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        },
+        {
+          "index": 5,
+          "reading": "",
+          "pingze": "平",
+          "certainty": "平水韵字表单类归部",
+          "tone": "平声",
+          "traditionalPingze": "平"
+        }
+      ]
+    }
+  ]
+}
