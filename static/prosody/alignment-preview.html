@@ -9,14 +9,14 @@ h1{font-size:1.35rem}.intro{color:#68717d;line-height:1.75}
 .legend{display:flex;gap:1rem;flex-wrap:wrap;font-size:.86rem;margin:1rem 0}
 .key{display:inline-flex;align-items:center;gap:.35rem}.swatch{width:1rem;height:1rem;border-radius:3px}
 .preview{border:1px solid #d9dde3;border-radius:12px;padding:1rem;overflow-x:auto}
-.couplet{margin:1.4rem 0 1.8rem;padding:1rem .8rem;border-bottom:1px solid #e4e7eb;min-width:max-content}
-.couplet:last-child{border-bottom:0}
-.label{font-size:.82rem;color:#737b86;margin-bottom:.7rem}
-.pair{display:coupletGrid;coupletGrid-template-columns:repeat(var(--cols),var(--cell));column-gap:var(--gap);row-gap:.38rem;align-items:center;width:max-content}
-.char{coupletGrid-row:var(--r);coupletGrid-column:var(--c);width:var(--cell);height:2.55rem;display:flex;align-items:center;justify-content:center;border-radius:6px;background:#fff;font-size:1.12rem;position:relative}
+.entry{margin:0;padding:.55rem .8rem;border-bottom:1px solid #edf0f3;min-width:max-content}
+.entry:last-child{border-bottom:0}
+.label{font-size:.82rem;color:#737b86;margin-bottom:.55rem}
+.pair{display:grid;grid-template-columns:repeat(var(--cols),var(--cell));column-gap:var(--gap);row-gap:.38rem;align-items:center;width:max-content}
+.char{grid-row:var(--r);grid-column:var(--c);width:var(--cell);height:2.55rem;display:flex;align-items:center;justify-content:center;border-radius:6px;background:#fff;font-size:1.12rem;position:relative}
 .ping{background:#dcecff;color:#173f70}.ze{background:#ffead7;color:#743900}.special{background:#eee5ff;color:#54258a}
 .rhyme{outline:2px solid #16834a;outline-offset:-2px}
-.punc{coupletGrid-row:var(--r);coupletGrid-column:var(--c);justify-self:end;z-index:2;transform:translateX(.38rem);font-size:1.05rem;pointer-events:none}
+.punc{grid-row:var(--r);grid-column:var(--c);justify-self:start;z-index:2;transform:translateX(-.12rem);font-size:1.05rem;pointer-events:none}
 @media(max-width:600px){body{margin:1rem auto;padding:0 .7rem}:root{--cell:2.1rem}.char{height:2.25rem;font-size:1rem}}
 </style></head><body>
 <h1>《愁绝》骈句整联对齐预览</h1>
@@ -27,45 +27,55 @@ h1{font-size:1.35rem}.intro{color:#68717d;line-height:1.75}
 (async()=>{
  const app=document.getElementById('app');
  try{
-  const data=await (await fetch('./data/choujue-demo.json')).json();
-  const lines=data.lines;
+  const response=await fetch('./data/choujue-demo.json');
+  if(!response.ok) throw new Error('HTTP '+response.status);
+  const data=await response.json(), lines=data.lines||[];
   const punctuation=/[，。；、！？：]/;
-  function lineChars(i){
+  const paired=new Map([
+   [14,{label:'是以情虽一绪，／事乃平生。',top:[{i:14,start:0}],bottom:[{i:15,start:2}],end:15}],
+   [16,{label:'至若物色清森，春光未成；／愁颜寂历，别恨无定。',top:[{i:16,start:0},{i:17,start:6}],bottom:[{i:18,start:2},{i:19,start:6}],end:19}],
+   [20,{label:'留余寒兮料峭，夜冷朝慳；／遂雨意兮缠绵，连江带浦。',top:[{i:20,start:0},{i:21,start:6}],bottom:[{i:22,start:0},{i:23,start:6}],end:23}]
+  ]);
+  function chars(i){
    const line=lines[i], marks=new Map((line.marks||[]).map(m=>[m.index,m]));
-   return Array.from(line.text).map((ch,index)=>({ch,index,mark:marks.get(index)||{}})).filter(x=>!punctuation.test(x.ch));
+   return Array.from(line.text).map((ch,index)=>({ch,index,mark:marks.get(index)||{}}));
   }
-  function addText(coupletGrid,items,row,start){
+  function makeChar(ch,mark){
+   const el=document.createElement('span');
+   el.className='char '+[mark.pingze==='平'?'ping':mark.pingze==='仄'?'ze':'',mark.special?'special':'',mark.isRhyme===true?'rhyme':''].filter(Boolean).join(' ');
+   el.title=[mark.tone,mark.note,mark.certainty,mark.rhymeGroup?'韵部：'+mark.rhymeGroup:''].filter(Boolean).join('；');
+   el.textContent=ch;return el;
+  }
+  function addLine(grid,i,row,start){
    let col=start;
-   for(const item of items){
-    if(punctuation.test(item.ch)) continue;
-    const m=item.mark, cls=[m.pingze==='平'?'ping':m.pingze==='仄'?'ze':'',m.special?'special':'',m.rhyme?'rhyme':''].filter(Boolean).join(' ');
-    const cell=document.createElement('span');cell.className='char '+cls;cell.style.setProperty('--r',row);cell.style.setProperty('--c',col+1);cell.title=m.tone||'';cell.textContent=item.ch;coupletGrid.appendChild(cell);col++;
+   for(const item of chars(i)){
+    if(punctuation.test(item.ch)){
+     const p=document.createElement('span');p.className='punc';p.style.setProperty('--r',row);p.style.setProperty('--c',col+1);p.textContent=item.ch;grid.appendChild(p);
+    }else{
+     const cell=makeChar(item.ch,item.mark);cell.style.setProperty('--r',row);cell.style.setProperty('--c',col+1);grid.appendChild(cell);col++;
+    }
    }
    return col;
   }
-  function addPunc(coupletGrid,ch,row,col){
-   if(!ch)return;const p=document.createElement('span');p.className='punc';p.style.setProperty('--r',row);p.style.setProperty('--c',Math.max(1,col));p.textContent=ch;coupletGrid.appendChild(p);
-  }
-  const specs=[
-   {label:'是以情虽一绪，／事乃平生。',top:[{i:14,start:0}],bottom:[{i:15,start:2}]},
-   {label:'至若物色清森，春光未成；／愁颜寂历，别恨无定。',top:[{i:16,start:0},{i:17,start:6}],bottom:[{i:18,start:2},{i:19,start:6}]},
-   {label:'留余寒兮料峭，夜冷朝慳；／遂雨意兮缠绵，连江带浦。',top:[{i:20,start:0},{i:21,start:6}],bottom:[{i:22,start:0},{i:23,start:6}]}
-  ];
-  app.replaceChildren();
-  for(const spec of specs){
-   const section=document.createElement('section');section.className='couplet';
+  function renderPair(spec){
+   const section=document.createElement('section');section.className='entry';
    const label=document.createElement('div');label.className='label';label.textContent=spec.label;section.appendChild(label);
-   const maxCol=Math.max(...[...spec.top,...spec.bottom].map(s=>s.start+lineChars(s.i).length))+1;
-   const coupletGrid=document.createElement('div');coupletGrid.className='pair';coupletGrid.style.setProperty('--cols',maxCol);
-   for(const [row,parts] of [[1,spec.top],[2,spec.bottom]]){
-    for(const part of parts){
-     const items=lineChars(part.i);addText(coupletGrid,items,row,part.start);
-     const raw=lines[part.i].text;const punc=Array.from(raw).filter(ch=>punctuation.test(ch)).join('');
-     if(punc)addPunc(coupletGrid,punc,row,part.start+items.length+1);
-    }
-   }
-   section.appendChild(coupletGrid);app.appendChild(section);
+   const maxCol=Math.max(...[...spec.top,...spec.bottom].map(s=>s.start+chars(s.i).filter(x=>!punctuation.test(x.ch)).length));
+   const grid=document.createElement('div');grid.className='pair';grid.style.setProperty('--cols',maxCol+1);
+   for(const [row,parts] of [[1,spec.top],[2,spec.bottom]]) for(const part of parts) addLine(grid,part.i,row,part.start);
+   section.appendChild(grid);return section;
   }
- }catch(e){app.textContent='标注数据载入失败：'+e.message}
+  function renderSingle(i){
+   const section=document.createElement('section');section.className='entry';
+   const grid=document.createElement('div');grid.className='pair';grid.style.setProperty('--cols',Math.max(1,chars(i).filter(x=>!punctuation.test(x.ch)).length+1));
+   addLine(grid,i,1,0);section.appendChild(grid);return section;
+  }
+  app.replaceChildren();
+  for(let i=0;i<lines.length;i++){
+   if(paired.has(i)){const spec=paired.get(i);app.appendChild(renderPair(spec));i=spec.end;}
+   else app.appendChild(renderSingle(i));
+  }
+  const status=document.createElement('p');status.className='label';status.textContent='全文共 '+lines.length+' 行；标注依据与状态可将鼠标悬停在单字上查看。';app.appendChild(status);
+ }catch(e){app.textContent='标注数据载入失败：'+e.message;console.error(e)}
 })();
 </script></body></html>
