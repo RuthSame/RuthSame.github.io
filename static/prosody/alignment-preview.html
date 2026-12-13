@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>《愁绝》骈句整联对齐预览</title>
+<style>
+:root{--cell:2.45rem;--gap:.12rem}
+*{box-sizing:border-box}
+body{max-width:1100px;margin:2rem auto;padding:0 1.2rem;font-family:system-ui,"Noto Serif CJK SC",serif;color:#303640}
+h1{font-size:1.35rem}.intro{color:#68717d;line-height:1.75}
+.legend{display:flex;gap:1rem;flex-wrap:wrap;font-size:.86rem;margin:1rem 0}
+.key{display:inline-flex;align-items:center;gap:.35rem}.swatch{width:1rem;height:1rem;border-radius:3px}
+.preview{border:1px solid #d9dde3;border-radius:12px;padding:1rem;overflow-x:auto}
+.entry{margin:0;padding:.55rem .8rem;border-bottom:1px solid #edf0f3;min-width:max-content}
+.entry:last-child{border-bottom:0}
+.label{font-size:.82rem;color:#737b86;margin-bottom:.55rem}
+.pair{display:grid;grid-template-columns:repeat(var(--cols),var(--cell));column-gap:var(--gap);row-gap:.38rem;align-items:center;width:max-content}
+.char{grid-row:var(--r);grid-column:var(--c);width:var(--cell);height:2.55rem;display:flex;align-items:center;justify-content:center;border-radius:6px;background:#fff;font-size:1.12rem;position:relative}
+.ping{background:#dcecff;color:#173f70}.ze{background:#ffead7;color:#743900}.special{background:#eee5ff;color:#54258a}
+.rhyme{outline:2px solid #16834a;outline-offset:-2px}
+.punc{grid-row:var(--r);grid-column:var(--c);justify-self:start;z-index:2;transform:translateX(-.12rem);font-size:1.05rem;pointer-events:none}
+@media(max-width:600px){body{margin:1rem auto;padding:0 .7rem}:root{--cell:2.1rem}.char{height:2.25rem;font-size:1rem}}
+</style></head><body>
+<h1>《愁绝》骈句整联对齐预览</h1>
+<p class="intro">每一联作为一个整体横向展开：上句、下句共用同一套字符列，逐字对齐比较。标点不占字符列；「是以」「至若」等领起语保留原位，但不参与下句匹配。颜色直接读取 JSON 中的中古平仄标注。</p>
+<div class="legend"><span class="key"><i class="swatch" style="background:#dcecff"></i>平声</span><span class="key"><i class="swatch" style="background:#ffead7"></i>仄声（上、去、入）</span><span class="key"><i class="swatch" style="background:#eee5ff"></i>特殊字（覆盖显示色）</span><span class="key"><i class="swatch" style="background:white;border:2px solid #16834a"></i>韵脚</span></div>
+<div id="app" class="preview">正在载入标注数据……</div>
+<script>
+(async()=>{
+ const app=document.getElementById('app');
+ try{
+  const response=await fetch('./data/choujue-demo.json');
+  if(!response.ok) throw new Error('HTTP '+response.status);
+  const data=await response.json(), lines=data.lines||[];
+  const punctuation=/[，。；、！？：]/;
+  const paired=new Map([
+   [0,{top:[{i:0,start:0}],bottom:[{i:1,start:0}],end:1}],
+   [2,{top:[{i:2,start:0}],bottom:[{i:3,start:0}],end:3}],
+   [4,{top:[{i:4,start:0}],bottom:[{i:5,start:0}],end:5}],
+   [6,{top:[{i:6,start:0}],bottom:[{i:7,start:0}],end:7}],
+   [8,{top:[{i:8,start:0}],bottom:[{i:9,start:2}],end:9}],
+   [10,{top:[{i:10,start:0}],bottom:[{i:11,start:0}],end:11}],
+   [12,{top:[{i:12,start:0}],bottom:[{i:13,start:0}],end:13}],
+   [14,{top:[{i:14,start:0}],bottom:[{i:15,start:2}],end:15}],
+   [16,{top:[{i:16,start:0},{i:17,start:6}],bottom:[{i:18,start:2},{i:19,start:6}],end:19}],
+   [20,{top:[{i:20,start:0},{i:21,start:6}],bottom:[{i:22,start:0},{i:23,start:6}],end:23}],
+   [24,{top:[{i:24,start:0}],bottom:[{i:25,start:0}],end:25}],
+   [26,{top:[{i:26,start:0}],bottom:[{i:27,start:0}],end:27}],
+   [28,{top:[{i:28,start:0}],bottom:[{i:29,start:0}],end:29}],
+   [30,{top:[{i:30,start:0},{i:31,start:5}],bottom:[{i:32,start:0},{i:33,start:5}],end:33}],
+   [34,{top:[{i:34,start:0}],bottom:[{i:35,start:2}],end:35}],
+   [36,{top:[{i:36,start:0},{i:37,start:4}],bottom:[{i:38,start:0},{i:39,start:4}],end:39}],
+   [40,{top:[{i:40,start:0},{i:41,start:7}],bottom:[{i:42,start:0},{i:43,start:7}],end:43}],
+   [44,{top:[{i:44,start:0},{i:45,start:7}],bottom:[{i:46,start:0},{i:47,start:7}],end:47}],
+   [48,{top:[{i:48,start:0}],bottom:[{i:49,start:0}],end:49}],
+   [50,{top:[{i:50,start:0}],bottom:[{i:51,start:0}],end:51}],
+   [52,{top:[{i:52,start:0},{i:53,start:6}],bottom:[{i:54,start:0},{i:55,start:6}],end:55}],
+   [56,{top:[{i:56,start:0}],bottom:[{i:57,start:0}],end:57}],
+   [58,{top:[{i:58,start:0}],bottom:[{i:59,start:0}],end:59}],
+   [60,{top:[{i:60,start:0},{i:61,start:4}],bottom:[{i:62,start:0},{i:63,start:4}],end:63}],
+   [64,{rows:[[{i:64,start:0}],[{i:65,start:1}],[{i:66,start:1}]],end:66}]
+  ]);
+  function chars(i){
+   const line=lines[i], marks=new Map((line.marks||[]).map(m=>[m.index,m]));
+   return Array.from(line.text).map((ch,index)=>({ch,index,mark:marks.get(index)||{}}));
+  }
+  function makeChar(ch,mark){
+   const el=document.createElement('span');
+   el.className='char '+[mark.pingze==='平'?'ping':mark.pingze==='仄'?'ze':'',mark.special?'special':'',mark.isRhyme===true?'rhyme':''].filter(Boolean).join(' ');
+   el.title=[mark.tone,mark.note,mark.certainty,mark.rhymeGroup?'韵部：'+mark.rhymeGroup:''].filter(Boolean).join('；');
+   el.textContent=ch;return el;
+  }
+  function addLine(grid,i,row,start){
+   let col=start;
+   for(const item of chars(i)){
+    if(punctuation.test(item.ch)){
+     const p=document.createElement('span');p.className='punc';p.style.setProperty('--r',row);p.style.setProperty('--c',col+1);p.textContent=item.ch;grid.appendChild(p);
+    }else{
+     const cell=makeChar(item.ch,item.mark);cell.style.setProperty('--r',row);cell.style.setProperty('--c',col+1);grid.appendChild(cell);col++;
+    }
+   }
+   return col;
+  }
+  function renderPair(spec){
+   const section=document.createElement('section');section.className='entry';
+   const rows=spec.rows||[spec.top,spec.bottom];
+   const maxCol=Math.max(...rows.flat().map(part=>part.start+chars(part.i).filter(x=>!punctuation.test(x.ch)).length));
+   const grid=document.createElement('div');grid.className='pair';grid.style.setProperty('--cols',maxCol+1);
+   rows.forEach((parts,index)=>{for(const part of parts)addLine(grid,part.i,index+1,part.start);});
+   section.appendChild(grid);return section;
+  }
+  function renderSingle(i){
+   const section=document.createElement('section');section.className='entry';
+   const grid=document.createElement('div');grid.className='pair';grid.style.setProperty('--cols',Math.max(1,chars(i).filter(x=>!punctuation.test(x.ch)).length+1));
+   addLine(grid,i,1,0);section.appendChild(grid);return section;
+  }
+  app.replaceChildren();
+  for(let i=0;i<lines.length;i++){
+   if(paired.has(i)){const spec=paired.get(i);app.appendChild(renderPair(spec));i=spec.end;}
+   else app.appendChild(renderSingle(i));
+  }
+  const status=document.createElement('p');status.className='label';status.textContent='全文共 '+lines.length+' 行；标注依据与状态可将鼠标悬停在单字上查看。';app.appendChild(status);
+ }catch(e){app.textContent='标注数据载入失败：'+e.message;console.error(e)}
+})();
+</script></body></html>
