@@ -54,7 +54,7 @@ h1{font-size:1.35rem}.intro{color:#68717d;line-height:1.75}
    [2,{top:[{i:2,start:0}],bottom:[{i:3,start:0}],end:3}],
    [4,{top:[{i:4,start:0}],bottom:[{i:5,start:0}],end:5}],
    [6,{top:[{i:6,start:0}],bottom:[{i:7,start:0}],end:7}],
-   [8,{top:[{i:8,start:0}],bottom:[{i:9,start:0}],end:9}],
+   [8,{top:[{i:8,start:0}],bottom:[{i:9,start:2}],end:9}],
    [10,{top:[{i:10,start:0}],bottom:[{i:11,start:0}],end:11}],
    [12,{top:[{i:12,start:0}],bottom:[{i:13,start:0}],end:13}],
    [14,{top:[{i:14,start:0}],bottom:[{i:15,start:2}],end:15}],
@@ -67,18 +67,15 @@ h1{font-size:1.35rem}.intro{color:#68717d;line-height:1.75}
    [32,{top:[{i:32,start:0}],bottom:[{i:33,start:0}],end:33}],
    [34,{top:[{i:34,start:0}],bottom:[{i:35,start:2}],end:35}],
    [36,{top:[{i:36,start:0},{i:37,start:4}],bottom:[{i:38,start:0},{i:39,start:4}],end:39}],
-   [40,{top:[{i:40,start:0}],bottom:[{i:41,start:0}],end:41}],
-   [42,{top:[{i:42,start:0}],bottom:[{i:43,start:0}],end:43}],
-   [44,{top:[{i:44,start:0}],bottom:[{i:45,start:0}],end:45}],
-   [46,{top:[{i:46,start:0}],bottom:[{i:47,start:0}],end:47}],
+   [40,{top:[{i:40,start:0},{i:41,start:7}],bottom:[{i:42,start:0},{i:43,start:7}],end:43}],
+   [44,{top:[{i:44,start:0},{i:45,start:6}],bottom:[{i:46,start:0},{i:47,start:6}],end:47}],
    [48,{top:[{i:48,start:0}],bottom:[{i:49,start:0}],end:49}],
    [50,{top:[{i:50,start:0}],bottom:[{i:51,start:0}],end:51}],
-   [52,{top:[{i:52,start:0}],bottom:[{i:53,start:0}],end:53}],
-   [54,{top:[{i:54,start:0}],bottom:[{i:55,start:0}],end:55}],
+   [52,{top:[{i:52,start:0},{i:53,start:6}],bottom:[{i:54,start:0},{i:55,start:6}],end:55}],
    [56,{top:[{i:56,start:0}],bottom:[{i:57,start:0}],end:57}],
    [58,{top:[{i:58,start:0}],bottom:[{i:59,start:0}],end:59}],
-   [60,{top:[{i:60,start:0}],bottom:[{i:61,start:0}],end:61}],
-   [62,{top:[{i:62,start:0}],bottom:[{i:63,start:0}],end:63}]
+   [60,{top:[{i:60,start:0},{i:61,start:4}],bottom:[{i:62,start:0},{i:63,start:4}],end:63}],
+   [64,{rows:[[{i:64,start:0}],[{i:65,start:0}],[{i:66,start:0}]],end:66}]
   ]);
   function chars(i){
    const line=lines[i], marks=new Map((line.marks||[]).map(m=>[m.index,m]));
@@ -103,9 +100,10 @@ h1{font-size:1.35rem}.intro{color:#68717d;line-height:1.75}
   }
   function renderPair(spec){
    const section=document.createElement('section');section.className='entry';
-   const maxCol=Math.max(...[...spec.top,...spec.bottom].map(s=>s.start+chars(s.i).filter(x=>!punctuation.test(x.ch)).length));
+   const rows=spec.rows||[spec.top,spec.bottom];
+   const maxCol=Math.max(...rows.flat().map(part=>part.start+chars(part.i).filter(x=>!punctuation.test(x.ch)).length));
    const grid=document.createElement('div');grid.className='pair';grid.style.setProperty('--cols',maxCol+1);
-   for(const [row,parts] of [[1,spec.top],[2,spec.bottom]]) for(const part of parts) addLine(grid,part.i,row,part.start);
+   rows.forEach((parts,index)=>{for(const part of parts)addLine(grid,part.i,index+1,part.start);});
    section.appendChild(grid);return section;
   }
   function renderSingle(i){
