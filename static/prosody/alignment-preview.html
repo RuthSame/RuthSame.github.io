@@ -17,29 +17,11 @@ h1{font-size:1.35rem}.intro{color:#68717d;line-height:1.75}
 .ping{background:#dcecff;color:#173f70}.ze{background:#ffead7;color:#743900}.special{background:#eee5ff;color:#54258a}
 .rhyme{outline:2px solid #16834a;outline-offset:-2px}
 .punc{grid-row:var(--r);grid-column:var(--c);justify-self:start;z-index:2;transform:translateX(-.12rem);font-size:1.05rem;pointer-events:none}
-.word-note{display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:center;margin:1.1rem 0 1.4rem;padding:1rem 1.15rem;border:1px solid #ead8c6;border-radius:12px;background:linear-gradient(110deg,#fff8f1,#fff)}
-.word-glyph{display:grid;place-items:center;width:4.2rem;height:4.2rem;border-radius:10px;background:#ffead7;color:#743900;font-size:2.6rem;font-family:serif}
-.word-note h2{font-size:1rem;margin:0 0 .35rem}.word-note p{margin:.25rem 0;color:#58616d;line-height:1.7;font-size:.92rem}
-.word-flow{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap;margin-top:.6rem}
-.flow-chip{padding:.32rem .6rem;border-radius:7px;background:#f1f3f5;font-size:.82rem}
-.flow-chip.old{background:#ffead7;color:#743900}.flow-arrow{color:#8b929b}
-@media(max-width:600px){.word-note{grid-template-columns:1fr}.word-glyph{width:3.4rem;height:3.4rem;font-size:2.1rem}}
 @media(max-width:600px){body{margin:1rem auto;padding:0 .7rem}:root{--cell:2.1rem}.char{height:2.25rem;font-size:1rem}}
 </style></head><body>
 <h1>《愁绝》骈句整联对齐预览</h1>
 <p class="intro">每一联作为一个整体横向展开：上句、下句共用同一套字符列，逐字对齐比较。标点不占字符列；「是以」「至若」等领起语保留原位，但不参与下句匹配。颜色直接读取 JSON 中的中古平仄标注。</p>
 <div class="legend"><span class="key"><i class="swatch" style="background:#dcecff"></i>平声</span><span class="key"><i class="swatch" style="background:#ffead7"></i>仄声（上、去、入）</span><span class="key"><i class="swatch" style="background:#eee5ff"></i>特殊字（覆盖显示色）</span><span class="key"><i class="swatch" style="background:white;border:2px solid #16834a"></i>韵脚</span></div>
-<section class="word-note" aria-labelledby="chu-title">
- <div class="word-glyph" aria-hidden="true">出</div>
- <div>
-  <h2 id="chu-title">「出阆苑」的「出」为什么标仄？</h2>
-  <p><strong>中古音属入声，传统平仄归仄。</strong>「出」在平水韵归入声四质；判断古典诗文平仄时，按中古声调类别处理。</p>
-  <div class="word-flow" aria-label="古今读音与平仄判断">
-   <span class="flow-chip old">中古：入声</span><span class="flow-arrow">→</span><span class="flow-chip old">传统：仄声</span><span class="flow-arrow">｜</span><span class="flow-chip">普通话：chū（一声）</span>
-  </div>
-  <p>普通话今天读第一声，不会把中古入声改判为平声。古今声调类别不能直接画等号。</p>
- </div>
-</section>
 <div id="app" class="preview">正在载入标注数据……</div>
 <script>
 (async()=>{
@@ -63,8 +45,7 @@ h1{font-size:1.35rem}.intro{color:#68717d;line-height:1.75}
    [24,{top:[{i:24,start:0}],bottom:[{i:25,start:0}],end:25}],
    [26,{top:[{i:26,start:0}],bottom:[{i:27,start:0}],end:27}],
    [28,{top:[{i:28,start:0}],bottom:[{i:29,start:0}],end:29}],
-   [30,{top:[{i:30,start:0}],bottom:[{i:31,start:0}],end:31}],
-   [32,{top:[{i:32,start:0}],bottom:[{i:33,start:0}],end:33}],
+   [30,{top:[{i:30,start:0},{i:32,start:0}],bottom:[{i:31,start:0},{i:33,start:0}],end:33}],
    [34,{top:[{i:34,start:0}],bottom:[{i:35,start:2}],end:35}],
    [36,{top:[{i:36,start:0},{i:37,start:4}],bottom:[{i:38,start:0},{i:39,start:4}],end:39}],
    [40,{top:[{i:40,start:0},{i:41,start:7}],bottom:[{i:42,start:0},{i:43,start:7}],end:43}],
