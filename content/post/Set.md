@@ -142,7 +142,7 @@ lastmod: 2026-11-07
     换言之，对任意集合 $A$ 及任意对象 $x$，命题 “ $x\in A$ ” 的真假是确定的。
 
 2. **互异性**（Distinctness）  
-    是指一个集合中任意两个对象是不相等的。
+    是指一个集合中任意两个对象是不相等的，也即集合中相同的元素只被计为一个元素。
 
    例子与反例：
 - 所有自然数组成的整体是一个集合。
@@ -216,7 +216,7 @@ $\lbrace\  x \mid x \text{ 具有性质 } P \ \rbrace \quad \text{或} \quad \lb
 这些并非严格定义，而只是描述性说明。同样，
 
 > “集合是具有某种性质的、确定的、互异的对象组成的全体”  
-> 也是一种语言性描述，而非形式定义。
+> 也是一种语言性描述，而非形式定义，下面本项目会说明：现代公理化集合论并不通过无限制的“概括原则”来定义集合，而通过公理规定集合及属于关系的性质。
 
 一、概括原则（Comprehension Principle）
 
@@ -385,9 +385,15 @@ $A = B \ \ \Longleftrightarrow\ \  \forall x \ (x \in A \ \Longleftrightarrow\  
 
 $\exists E \, \forall x\, (x \notin E)$
 
-也可以写成：
+根据空集公理，存在一个不含任何元素的集合。由外延公理，这样的集合是唯一的，我们将它记作 $\varnothing$，称为空集。
 
-$\varnothing = \lbrace x \mid x \neq x \rbrace$
+如果 $A$ 是一个已经存在的集合，那么根据分离公理，可以从 $A$ 中筛选出满足 $x\neq x$ 的元素，得到：
+
+$$  
+\lbrace x\in A\mid x\neq x\rbrace=\varnothing.  
+$$
+
+这说明，任何集合中都不存在满足 $x\neq x$ 的元素。
 
 其中 $\varnothing$ 是**空集**符号，就是指这个不含任何元素的集合。
 
@@ -419,7 +425,7 @@ $B \subset A$。
 2. 若对任意集合 $X$ 都有 $A\subseteq X$，则 $A=\varnothing$ （空集是唯一的“最小集合”）。
 3. $A \subseteq A$ （自反性）。
 4. 若 $C \subseteq B$ 且 $B \subseteq A$，则 $C \subseteq A$ （传递性）。
-5. 若 $B \subseteq A$ 且 $A \subseteq B$，则 $A = B$ （自反性）。
+5. 若 $B \subseteq A$ 且 $A \subseteq B$，则 $A = B$ （反对称性）。
 
 至于这些性质到底到底意味着什么，我们会在以后的章节中细究。
 
@@ -594,7 +600,7 @@ $B \subset A$。
 **证明** 仅证结合律以示范，其余留作习题。
 根据外延公理，需证 $A \cap ( B \cap C ) \subseteq ( A \cap B ) \cap C$ 且 $( A \cap  B ) \cap C  \subseteq A \cap ( B \cap C )$。    
 先证 $A \cap ( B \cap C ) \subseteq ( A \cap B ) \cap C$。考虑任意 $x \in A \cap (B \cap C)$，根据交集的定义得， $x \in A \text { 且 } x \in B \cap C$，进而得 $x \in A \text { 且 } (x \in B \text { 且 } x \in C)$，由合取引入和合取消除[^3]可得 $(x \in A \text { 且 } x \in B) \text { 且 } x \in C$。故 $A \cap ( B \cap C ) \subseteq ( A \cap B ) \cap C$。    
-显然， $A \cap ( B \cap C ) \subseteq ( A \cap B ) \cap C$ 的证明过程与前面的证明相仿，略去。
+再证 $(A\cap B)\cap C\subseteq A\cap(B\cap C)$。考虑任意 $x\in(A\cap B)\cap C$，则 $x\in A\cap B$ 且 $x\in C$，所以 $x\in A$ 且 $x\in B\cap C$，从而 $x\in A\cap(B\cap C)$。故 $(A\cap B)\cap C\subseteq A\cap(B\cap C)$。
 综上可得 $A \cap ( B \cap C ) = ( A \cap B ) \cap C$。    
  ∎    
 由结合律，我们通常把 $A \cap ( B \cap C )$ 和 $( A \cap B ) \cap C$ 写作 $A \cap B \cap C$。
@@ -692,7 +698,7 @@ $x \in (A \cap B) \cup (A \cap C)$，则根据交集和并集的定义得 $(x \i
 #### **2.1.12 集合的差**
 
 设 A, B 为两个集合，则由分离公理知  
-${, x \in A \mid x \notin B ,}$ 也是集合。它是由所有属于 $A$ 但不属于 $B$ 的元素组成的集合，称其为 $A$ 与 $B$ 的差集，记作 $A \setminus B$。  
+$\lbrace x\in A\mid x\notin B\rbrace$ 也是集合。它是由所有属于 $A$ 但不属于 $B$ 的元素组成的集合，称其为 $A$ 与 $B$ 的差集，记作 $A \setminus B$。  
 从而  
 $x \in A \setminus B$ 当且仅当 $(x \in A$ 且 $x \notin B)$。
 
@@ -871,6 +877,7 @@ $\mathcal P(\varnothing)=\lbrace\varnothing\rbrace,\mathcal P(\lbrace\varnothing
 等号右边已经由分离公理保证是集合，因此左边也是集合。    
  ■    
 
+💡**注意** ： **右侧的集合存在性是由后面的证明保证的，而不是由集合描述式本身保证的。**   
 由此可知， $\lbrace x\mid \forall y\in A,\ x\in y\rbrace$ 是集合。我们称其为 A 的**广义交**（intersection），记作 $\bigcap A$，于是 $x\in\bigcap A$ 当且仅当 $\forall y\in A,\ x\in y$。
 
 **注记 2.1.2**
@@ -1021,8 +1028,8 @@ $\mathcal P(\varnothing)=\lbrace\varnothing\rbrace,\mathcal P(\lbrace\varnothing
 因此，集合 $X$ 在关系 $R$ 下的像，就是所有能够由 $X$ 中某个元素沿着关系 $R$ 到达的元素组成的集合。    
 
 **定义 2.2.3**（关系的定义域与值域）设 $R$ 为一个关系。    
-(1) $R$ 的定义域，记作 $\mathrm{dom}(R)$，定义为 $\mathrm{dom}(R) = \lbrace x\mid \exists y,\ xRy\rbrace$。    
-(2) $R$ 的值域，记作 $\mathrm{ran}(R)$，定义为 $\mathrm{ran}(R) = \lbrace y\mid \exists x,\ xRy\rbrace$。    
+(1) $R$ 的定义域，记作 $\mathrm{dom}(R)$，定义为 $\mathrm{dom}(R)=  \lbrace x\in\bigcup\bigcup R  \mid  \exists y\in\bigcup\bigcup R,\ xRy\rbrace$。    
+(2) $R$ 的值域，记作 $\mathrm{ran}(R)$，定义为 $\mathrm{ran}(R)=  \lbrace y\in\bigcup\bigcup R  \mid  \exists x\in\bigcup\bigcup R,\ xRy\rbrace$。    
 
 例如，设 $R= \lbrace (2,1),(1,2),(1,3),(2,3), (4,3),(4,1),(1,5), (5,1),(0,2),(5,0),(3,4) \rbrace$，则 $\mathrm{dom}(R) = \lbrace 2,1,4,5,0,3\rbrace\quad\mathrm{ran}(R) = \lbrace 1,2,3,5,0,4\rbrace$。    
 
@@ -1103,8 +1110,8 @@ $R_1$​ 和 $R_2$​ 的复合关系，记作 $R_2\cdot R_1$。
 前者称为**像（image）**，后者称为**原像（preimage）**。     
 
 **定义 2.2.7**
-设 $R$ 为二元关系， $X$ 为集合。定义 $R[X] = \lbrace \ y\mid \exists x\in X,\ xRy\ \rbrace$，称为**集合 $X$ 在关系 $R$ 下的像（image）**。也就是说， $y\in R[X]$ 当且仅当存在 $x\in X$ 使得 $xRy$。    
-为了叙述方便，我们约定 $R[x] = \lbrace \ y\mid xRy\ \rbrace$，即 **单元素集合** $\lbrace x\rbrace$ 在关系 $R$ 下的像。换句话说， $R[x]=R[\lbrace x\rbrace ]$。它表示所有与元素 $x$ 具有关系 $R$ 的元素组成的集合。    
+设 $R$ 为二元关系， $X$ 为集合。定义 $R[X]=  \lbrace y\in\bigcup\bigcup R  \mid  \exists x\in X,\ xRy\rbrace$，称为**集合 $X$ 在关系 $R$ 下的像（image）**。也就是说， $y\in R[X]$ 当且仅当存在 $x\in X$ 使得 $xRy$。    
+为了叙述方便，我们约定 $R[x]=  \lbrace y\in\bigcup\bigcup R\mid xRy\rbrace$，即 **单元素集合** $\lbrace x\rbrace$ 在关系 $R$ 下的像。换句话说， $R[x]=R[\lbrace x\rbrace ]$。它表示所有与元素 $x$ 具有关系 $R$ 的元素组成的集合。    
 例如，若 $R=\lbrace (1,2),(1,3),(2,4)\rbrace$，则 $R[1]=\lbrace 2,3\rbrace , R[2]=\lbrace 4\rbrace , R[3]=\varnothing$。    
 
 💡**注意**    
@@ -1157,7 +1164,7 @@ $R_1$​ 和 $R_2$​ 的复合关系，记作 $R_2\cdot R_1$。
 设 $R_1,R_2$ 为两个关系， $A$ 为集合，证明 $(R_2\cdot R_1)[A] = R_2[R_1[A]]$。    
 
 **定义 2.2.8**     
-设 $R$ 为二元关系， $Y$ 为集合。定义 $R^{-1}[Y] = \lbrace \ x\mid \exists y\in Y,\ xRy \rbrace$。称为**集合 $Y$ 在关系 $R$ 下的原像（preimage）**。也就是说， $x\in R^{-1}[Y]$ 当且仅当存在 $y\in Y$ 使得 $xRy$。    
+设 $R$ 为二元关系， $Y$ 为集合。定义 $R^-1[Y]=  \lbrace x\in\bigcup\bigcup R  \mid  \exists y\in Y,\ xRy\rbrace$。称为**集合 $Y$ 在关系 $R$ 下的原像（preimage）**。也就是说， $x\in R^{-1}[Y]$ 当且仅当存在 $y\in Y$ 使得 $xRy$。    
 
 💡**注意**    
 直观地说，求集合 $Y$ 在关系 $R$ 下的原像，就是反过来寻找：对于集合 $Y$ 中的每一个元素，找出所有能够通过关系 $R$ 到达它的元素。    
@@ -1330,7 +1337,7 @@ $\boxed{ R[\mathrm{dom}(R)] = \mathrm{ran}(R), R^{-1}[\mathrm{ran}(R)] = \mathrm
 (3) **传递性** 对于任意 $x,y,z\in A$，如果 $xRy \text{ 且 } yRz$，则 $xRz$。    
 
 为了更好的解释偏序关系，我们先约定一种说法。    
-> 若元素 $x$ 与元素 $y$ 满足偏序关系 $xRy$，且 $x\neq y$，我们称 $x$ 在偏序关系上**偏序于** $y$，记作 $\preceq$。    
+> 若元素 $x$ 与元素 $y$ 满足偏序关系 $xRy$，我们记作 $x\preceq y$。若进一步有 $x\neq y$，则记作 $x\prec y$，称 $x$ 严格偏序于 $y$。    
 
 
 💡**注意**    
@@ -2147,36 +2154,6 @@ $X^n = \underbrace{X\times X\times\cdots\times X}_{n\text{ 个}}$
 
 #### **2.2.12 二元关系的常见结构***
 
-
-
-[^1]: 相等，由集合中元素的互异性和外延公理易得。
-
-[^2]: 因为外延公理只说明了集合相等的条件，并不对集合本身存在作出保证。
-
-[^3]: 这里为了在已有的知识上作出证明选择了复杂的证明方法，其实这类“合取的结合律”在一阶逻辑系统中已经被作为保真语义定义写入真值表了。
-
-[^4]: 对于知道二进制选择序列的朋友还有一种比较形象的解释：设 $A={a_1,a_2,\dots,a_n}$。对每个 $a_i$，在构造子集时都有“选入”与“不选入”两种可能。一个子集 $B\subseteq A$ 恰由这 $n$ 个独立的选择唯一决定；反过来，任何一组这样的选择也唯一确定一个子集。因此，$A$ 的子集与长度为 $n$ 的二进制选择序列一一对应。由于每个位置有 2 种选择，共有 $2^n$ 种选择方式，所以 $A$ 的幂集 $\mathcal P(A)$ 共有 $2^n$ 个元素。
-
-[^5]: 这里 $|A|$ 表示集合 $A$ 的元素个数，称为集合 $A$ 的基数（cardinality）。例如 $|\varnothing|=0,\quad |\lbrace a,b,c\rbrace|=3$ 。因此 $|\mathcal P(A)|=2^n$ 表示幂集 $\mathcal P(A)$ 中恰有 $2^n$ 个元素。我们会在之后的章节详细介绍基数，此处仅作符号注记的简介。
-
-[^6]: “存在 $y\in A$ 使得 $x\in y$” 与  “存在 $y$ 使得 $y\in A$ 且 $x\in y$” 的含义相同，都能写作 $\lbrace x\mid \exists\,y\in A,\ x\in y\rbrace$。
-
-[^7]: 事实上， $\mathcal P(A)$ 由 $A$ 的所有子集组成，而这些子集中的元素全部来自 $A$。因此，把 $\mathcal P(A)$ 的所有元素“拆开”再合并起来，恰好重新得到集合 $A$。
-
-[^8]: “对任意 $y\in A$ 都有 $x\in y$” 与  “对任意 $y$，如果 $y\in A$ 则 $x\in y$” 的含义相同，都能写作 $\lbrace x\in a\mid \forall y\in A,\ x\in y\rbrace$。
-
-[^9]: 在数理逻辑中，这种现象称为 [真空真](https://en.wikipedia.org/wiki/Vacuous_truth)**（vacuous truth）**。
-
-[^10]: 上述定义是一种递归定义。其基本思想是：先定义较简单的对象，再利用已经定义好的对象定义较复杂的对象。例如，我们先定义有序对，然后利用有序对定义三元组；再利用三元组定义四元组；依此类推，定义任意有限元组。关于递归定义的进一步讨论，我们将在后续章节中介绍。
-
-[^11]: 一般的，我们把 $z$ 这种由定义保证存在的元素称作见证元（witness）。
-
-[^12]: 简单地说，**严格关系**就是把"允许相等"去掉以后得到的关系。
-
-[^13]: 直观上来说，由于任意两个元素都能够比较，我们总可以不断比较两个元素，把较小的那个保留下来，再与第三个元素比较，如此继续下去。经过有限次比较后，就会得到一个不大于其余所有元素的元素，它就是这个集合的最小元。之后我们学习数学归纳法后可以这样证明：对集合中元素的个数进行归纳。一个元素时结论显然成立；若结论对含 $n$ 个元素的线序集成立，则对于含 $n+1$ 个元素的线序集，任取一个元素，将其余 $n$ 个元素的最小元与它比较，即可得到整个集合的最小元。
-
-[^14]: 不对其存在性作保证。
-
 ## 2.3 映射
 
 在中学数学中，我们已经接触过**映射**（mapping）或**函数**（function）的概念。一般来说，一个映射会把集合 $A$ 中的每一个元素，都对应到集合 $B$ 中**唯一**的一个元素。    
@@ -2287,7 +2264,7 @@ $X^n = \underbrace{X\times X\times\cdots\times X}_{n\text{ 个}}$
 
 总而言之，函数的结合律说明：多个映射复合时，不必考虑加括号；而在函数的复合中没有交换律，因此不能随意交换映射复合的先后顺序。    
 
-**定义 2.3.2** 设 $f:A\to B$ 为映射，则 $f=f\cdot ID_A,\quad f=ID_B\cdot f$。
+**定理 2.3.2** 恒等映射的单位元性质：设 $f:A\to B$ 为映射，则 $f=f\cdot ID_A,\quad f=ID_B\cdot f$。
 
 前面我们讲过集合在关系下的像。因为映射也是关系，我们也可以讨论集合在映射下的像。设 $f:A\to B$ 为映射， $X\subseteq A$，则 $X$ 在 $f$ 下的像为 $f[X]=\lbrace f(x)\mid x\in X\rbrace=\lbrace y\mid \text{ 存在 } x\in A\ \text{ 使得 }\ (x,y)\in f,\ x\in X\rbrace$。    
 
@@ -2297,7 +2274,7 @@ $X^n = \underbrace{X\times X\times\cdots\times X}_{n\text{ 个}}$
 - $f(x)$：一个元素的像；
 - $f[X]$：一个集合中所有元素的像组成的集合。
 
-**定理 2.3.2** 设 $f:A\to B$ 为映射， $X,Y$ 为 $A$ 的两个子集合，则    
+**定理 2.3.3** 设 $f:A\to B$ 为映射， $X,Y$ 为 $A$ 的两个子集合，则    
 (1) 如果 $X\subseteq Y$，则 $f[X]\subseteq f[Y]$。    
 (2) $f[X\cup Y]=f[X]\cup f[Y]$。    
 (3) $f[X\cap Y]\subseteq f[X]\cap f[Y]$。    
@@ -2310,14 +2287,14 @@ $X^n = \underbrace{X\times X\times\cdots\times X}_{n\text{ 个}}$
 原因是：如果某个元素 $b$ 同时属于 $f[X]$ 和 $f[Y]$，说明存在： $x_1\in X,\quad x_2\in Y$，使得 $f(x_1)=b,\quad f(x_2)=b$。    
 但是由于映射不要求不同元素对应不同元素，可能有： $x_1\neq x_2$。因此不能保证存在同一个元素同时属于 $X$ 和 $Y$，所以只能得到： $f[X\cap Y]\subseteq f[X]\cap f[Y]$。    
 
-设 $f:A\to B$ 为映射，$Y\subseteq B$，$Y$ 在 $f$ 下的原像（亦称逆像） $f^{-1}[Y]$ 为 $f^{-1}[Y]=\lbrace x\mid 存在 y\in Y\ 使得\ (x,y)\in f\rbrace=\lbrace x\mid f(x)\in Y\rbrace$。实际上，$Y$ 在 $f$ 下的原像就是 $Y$ 在 $f^{-1}$ 下的像。必须注意， $f^{-1}$ 未必是映射。        
+设 $f:A\to B$ 为映射，$Y\subseteq B$，$Y$ 在 $f$ 下的原像（亦称逆像） $f^{-1}[Y]=\lbrace x\in A\mid f(x)\in Y\rbrace$。实际上，$Y$ 在 $f$ 下的原像就是 $Y$ 在 $f^{-1}$ 下的像。必须注意， $f^{-1}$ 未必是映射。        
 
 定义映射 $f:\mathbb Z\to\mathbb Z$ 为 $f=\lbrace(x,x^2)\mid x\in\mathbb Z\rbrace$，则 $f[\lbrace0,1,4\rbrace]=\lbrace0,1,16\rbrace$， $f[\lbrace-1,0,1\rbrace]=\lbrace0,1\rbrace$， $f^{-1}[\lbrace0,1,4\rbrace]=\lbrace-2,-1,0,1,2\rbrace$， $f^{-1}[\lbrace-1,0,1\rbrace]=\lbrace0,1,-1\rbrace$， $f^{-1}[\lbrace0,1\rbrace]=\lbrace0,1,-1\rbrace$。    
 
 💡 **注意**     
 像与原像分别对应映射在定义域和值域上的两种集合运算：    
 对于 $X\subseteq A$，像 $f[X]$ 是由 $X$ 中元素经过映射 $f$ 后得到的值组成的集合： $f[X]=\lbrace f(x)\mid x\in X\rbrace$。    
-而对于 $Y\subseteq B$，原像 $f^{-1}[Y]$ 是由所有被 $f$ 映射到 $Y$ 中的元素组成的集合： $f^{-1}[Y]=\lbrace x\mid f(x)\in Y\rbrace$。    
+而对于 $Y\subseteq B$，原像 $f^{-1}[Y]$ 是由所有被 $f$ 映射到 $Y$ 中的元素组成的集合： $f^{-1}[Y]=\lbrace x\in A\mid f(x)\in Y\rbrace$。    
 
 二者的区别在于：    
 - 求像时，是给定定义域中的集合，考察它在映射下产生的结果；
@@ -2327,7 +2304,7 @@ $X^n = \underbrace{X\times X\times\cdots\times X}_{n\text{ 个}}$
 这里的 $f^{-1}$ 只是表示**原像运算中的符号**，不表示一定存在[反函数](https://zh.wikipedia.org/zh-hans/%E5%8F%8D%E5%87%BD%E6%95%B8)。只有当 $f$ 是双射时，$f^{-1}$ 才同时可以表示反函数；一般情况下，虽然 $f^{-1}[Y]$ 总可以定义，但 $f^{-1}$ 本身未必是映射。    
 例如上面的： $f(x)=x^2$ 在 $\mathbb Z$ 上不是单射，因为： $f(1)=f(-1)=1$。因此不存在反函数，但仍然可以求原像： $f^{-1}[\lbrace1\rbrace]=\lbrace-1,1\rbrace$。
 
-**定理 2.3.3** 设 $f:A\to B$ 为映射， $X,Y\subseteq B$，则    
+**定理 2.3.4** 设 $f:A\to B$ 为映射， $X,Y\subseteq B$，则    
 (1) 如果 $X\subseteq Y$，则 $f^{-1}[X]\subseteq f^{-1}[Y]$。    
 (2) $f^{-1}[X\cup Y]=f^{-1}[X]\cup f^{-1}[Y]$。    
 (3) $f^{-1}[X\cap Y]=f^{-1}[X]\cap f^{-1}[Y]$。    
@@ -2335,11 +2312,11 @@ $X^n = \underbrace{X\times X\times\cdots\times X}_{n\text{ 个}}$
 
 **证明**    
 (1) 和 (2) 直接由定理 2.2.2 得到，此处仅证明 (3) 。    
-对任意 $x$， $x\in f^{-1}[X\cap Y]$ 当且仅当 $f(x)\in X\cap Y$ 当且仅当 $f(x)\in X$ 且 $f(x)\in Y$ 当且仅当 $x\in f^{-1}[X]$ 且 $x\in f^{-1}[Y]$ 当且仅当 $x\in f^{-1}[X]\cap f^{-1}[Y]$。故 $f^{-1}[X\cap Y]=f^{-1}[X]\cap f^{-1}[Y]$。    
+对任意 $x\in A$， $x\in f^{-1}[X\cap Y]$ 当且仅当 $f(x)\in X\cap Y$ 当且仅当 $f(x)\in X$ 且 $f(x)\in Y$ 当且仅当 $x\in f^{-1}[X]$ 且 $x\in f^{-1}[Y]$ 当且仅当 $x\in f^{-1}[X]\cap f^{-1}[Y]$。故 $f^{-1}[X\cap Y]=f^{-1}[X]\cap f^{-1}[Y]$。    
 (4) 的证明由读者完成。     
 
 💡 **注意**     
-注意，这个定理与前面的定理 2.3.2 有明显区别。    
+注意，这个定理与前面的定理 2.3.3 有明显区别。    
 对于像，一般只有 $f[X\cap Y]\subseteq f[X]\cap f[Y]$，不一定成立等号；而对于原像，则有 $f^{-1}[X\cap Y]=f^{-1}[X]\cap f^{-1}[Y]$，以及 $f^{-1}[X\setminus Y]=f^{-1}[X]\setminus f^{-1}[Y]$。原因在于： $x\in f^{-1}[Y]$ 的定义就是 $f(x)\in Y$。    
 因此，关于集合 $Y$ 的“属于”“并”“交”“差”等条件，都可以直接转化为关于 $f(x)$ 的条件，再转化为关于 $x$ 的条件，所以原像能够保持这些集合运算的等号关系。    
 特别地，第三条的证明实际上只是不断利用 $x\in f^{-1}[Y]\Longleftrightarrow f(x)\in Y$ 这一等价关系，以及集合交的定义： $f(x)\in X\cap Y\Longleftrightarrow f(x)\in X$ 且 $f(x)\in Y$。    
@@ -2395,3 +2372,33 @@ $X^n = \underbrace{X\times X\times\cdots\times X}_{n\text{ 个}}$
 #### **2.6.4 基数**
 
 #### **2.6.5 基数算术**
+
+
+
+[^1]: 相等，由集合中元素的互异性和外延公理易得。
+
+[^2]: 因为外延公理只说明了集合相等的条件，并不对集合本身存在作出保证。
+
+[^3]: 这里为了在已有的知识上作出证明选择了复杂的证明方法，其实这类“合取的结合律”在一阶逻辑系统中已经被作为保真语义定义写入真值表了。
+
+[^4]: 对于知道二进制选择序列的朋友还有一种比较形象的解释：设 $A={a_1,a_2,\dots,a_n}$。对每个 $a_i$，在构造子集时都有“选入”与“不选入”两种可能。一个子集 $B\subseteq A$ 恰由这 $n$ 个独立的选择唯一决定；反过来，任何一组这样的选择也唯一确定一个子集。因此，$A$ 的子集与长度为 $n$ 的二进制选择序列一一对应。由于每个位置有 2 种选择，共有 $2^n$ 种选择方式，所以 $A$ 的幂集 $\mathcal P(A)$ 共有 $2^n$ 个元素。
+
+[^5]: 这里 $|A|$ 表示集合 $A$ 的元素个数，称为集合 $A$ 的基数（cardinality）。例如 $|\varnothing|=0,\quad |\lbrace a,b,c\rbrace|=3$ 。因此 $|\mathcal P(A)|=2^n$ 表示幂集 $\mathcal P(A)$ 中恰有 $2^n$ 个元素。我们会在之后的章节详细介绍基数，此处仅作符号注记的简介。
+
+[^6]: “存在 $y\in A$ 使得 $x\in y$” 与  “存在 $y$ 使得 $y\in A$ 且 $x\in y$” 的含义相同，都能写作 $\lbrace x\mid \exists\,y\in A,\ x\in y\rbrace$。
+
+[^7]: 事实上， $\mathcal P(A)$ 由 $A$ 的所有子集组成，而这些子集中的元素全部来自 $A$。因此，把 $\mathcal P(A)$ 的所有元素“拆开”再合并起来，恰好重新得到集合 $A$。
+
+[^8]: “对任意 $y\in A$ 都有 $x\in y$” 与  “对任意 $y$，如果 $y\in A$ 则 $x\in y$” 的含义相同，都能写作 $\lbrace x\in a\mid \forall y\in A,\ x\in y\rbrace$。
+
+[^9]: 在数理逻辑中，这种现象称为 [真空真](https://en.wikipedia.org/wiki/Vacuous_truth)**（vacuous truth）**。
+
+[^10]: 上述定义是一种递归定义。其基本思想是：先定义较简单的对象，再利用已经定义好的对象定义较复杂的对象。例如，我们先定义有序对，然后利用有序对定义三元组；再利用三元组定义四元组；依此类推，定义任意有限元组。关于递归定义的进一步讨论，我们将在后续章节中介绍。
+
+[^11]: 一般的，我们把 $z$ 这种由定义保证存在的元素称作见证元（witness）。
+
+[^12]: 简单地说，**严格关系**就是把"允许相等"去掉以后得到的关系。
+
+[^13]: 直观上来说，由于任意两个元素都能够比较，我们总可以不断比较两个元素，把较小的那个保留下来，再与第三个元素比较，如此继续下去。经过有限次比较后，就会得到一个不大于其余所有元素的元素，它就是这个集合的最小元。之后我们学习数学归纳法后可以这样证明：对集合中元素的个数进行归纳。一个元素时结论显然成立；若结论对含 $n$ 个元素的线序集成立，则对于含 $n+1$ 个元素的线序集，任取一个元素，将其余 $n$ 个元素的最小元与它比较，即可得到整个集合的最小元。
+
+[^14]: 不对其存在性作保证。
