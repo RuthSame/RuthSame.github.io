@@ -819,8 +819,8 @@ $\mathcal P(\varnothing)=\lbrace\varnothing\rbrace,\mathcal P(\lbrace\varnothing
 **定理 2.1.8** 设 $A,B$ 为任意集合。    
 (1) $A\subseteq B\Longrightarrow\mathcal P(A)\subseteq\mathcal P(B)$。    
 (2) $\mathcal P(A)\subseteq\mathcal P(B) \Longrightarrow A\subseteq B$。    
-(3) $\mathcal P(A)=\mathcal P(B)\Longleftrightarrow A=B$。
-(4) $\mathcal P(A)\in\mathcal P(B)\Longrightarrow A\in B$。
+(3) $\mathcal P(A)=\mathcal P(B)\Longleftrightarrow A=B$。    
+(4) $\mathcal P(A)\in\mathcal P(B)\Longrightarrow A\in B$。    
 (5) $\mathcal P(A)\cap\mathcal P(B)=\mathcal P(A\cap B)$。    
 (6) $\mathcal P(A)\cup\mathcal P(B)\subseteq\mathcal P(A\cup B)$。    
 
