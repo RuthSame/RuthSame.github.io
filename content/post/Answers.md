@@ -16,18 +16,41 @@ date: 2026-10-01
 lastmod: 2026-10-01
 ---
 
-# 第一章
+ 第一章
 
 **习题 1.2.1** 用归谬法证明“存在无穷多个素数”（欧几里得定理 Euclid's theorem）    
+**预备事实**　在本题中，我们暂时将以下初等算术性质作为已知事实使用：     
+设 $a$ 为正整数， $b$ 为整数，则：     
+1. 若 $b\leq 0$，则 $ab\leq 0$；
+2. 若 $b\geq 1$，则 $ab\geq a$。
+
 **证明**    
-要证明“存在无穷多个素数”，  
-假设其否定：只有有限多个素数 $p_1, p_2, \ldots, p_n$ 。    
-考虑数 $N = (p_1 \times p_2 \times \cdots \times p_n) + 1$ 即这些素数的乘积再加 1 （我们也可以写作 $N = \prod_{i=1}^{n} p_i + 1$ ) ,    
-显然 $N$ 不被任何已知素数整除：      
-    若 $N$ 为素数，则多了一个新素数；      
-    若 $N$ 为合数，则其质因子也不在 $p_1, \ldots, p_n$​ 之中。   
-无论哪种情况，都与“素数有限”这一假设矛盾。      
-因此，假设中含矛盾，原命题成立。    
+
+要证明「存在无穷多个素数」，我们不妨假设其否定，即只有有限多个素数 $p_1,p_2,\ldots,p_n$。     
+考虑数 $N=p_1p_2\cdots p_n+1$，对于任意一个 $p_i$，由于 $p_i$ 是乘积 $p_1p_2\cdots p_n$ 的因数，存在一个正整数 $k$，使得 $p_1p_2\cdots p_n=p_i k$。假设 $p_i$ 也是 $N$ 的因数，则存在一个正整数 $m$，使得 $N=p_i m$，则由 $N=p_1p_2\cdots p_n+1$，可得 $1=N-p_1p_2\cdots p_n=p_i(m-k)$。    
+
+由于 $p_i$ 是素数，所以 $p_i>1$。由于 $m$ 和 $k$ 都是整数，因此根据整数减法的性质[^1]可知它们的差 $m-k$ 也是整数。而 $m-k$ 是整数，根据本题的预备事实则有：    
+- 若 $m-k\leq 0$，则 $p_i(m-k)\leq 0$；
+- 若 $m-k\geq 1$，则 $p_i(m-k)\geq p_i>1$。
+
+这两种情况下都有 $p_i(m-k)\neq 1$。因此， $p_i(m-k)$ 不可能等于 $1$，这与前面的等式矛盾。    
+
+所以， $p_i$ 不是 $N$ 的因数。为了简化后续表述，我们将「 $a$ 是 $b$ 的因数」记作 $a\mid b$，读作「 $a$ 整除 $b$ 」。由于 $p_i$ 是任意选取的，因此 $N$ 不被 $p_1,p_2,\ldots,p_n$ 中的任何一个整除。    
+
+若 $N$ 为素数，那么 $N$ 就是一个不在原列表中的新素数，与「只有有限多个素数」的假设矛盾。    
+
+若 $N$ 为合数，根据合数的定义，存在一个正整数 $a$，使得 $a$ 是 $N$ 的正因数，且 $a\neq 1$、 $a\neq N$。用刚才引入的符号表示，即 $a\mid N$，且 $a\neq 1$、 $a\neq N$。根据因数的定义，存在一个正整数 $b$，使得 $N=ab$。由于 $a$ 是正整数且 $a\neq 1$，所以 $a>1$；又因为 $a\neq N$，结合 $N=ab$ 可知 $b\neq 1$。由于 $b$ 是正整数，因此 $b>1$。于是 $N=ab$ 且 $b>1$，从而 $a1$；由于 $a$ 是正整数且 $a\neq 1$，所以 $a>1$。又因为 $a\neq N$，所以 $b\neq 1$，即 $b>1$。因此 $N=ab$ 且 $b>1$，从而 $a<N$。所以， $N$ 存在一个大于 $1$ 且小于 $N$ 的正因数。    
+
+接下来，在 $N$ 的所有大于 $1$ 的正因数中，取最小的一个，记为 $q$。于是 $q\mid N$，且 $q>1$。
+
+若 $q$ 不是素数，则根据素数的定义， $q$ 存在一个既不等于 $1$、也不等于 $q$ 的正因数 $d$。即 $d\mid q$，且 $1<d<q$。    
+
+
+由于 $q\mid N$，存在正整数 $m$，使得 $N=qm$；又由于 $d\mid q$，存在正整数 $k$，使得 $q=dk$。于是 $N=qm=(dk)m=d(km)$。由于 $km$ 是正整数，所以 $d\mid N$。这说明 $N$ 存在一个大于 $1$ 且小于 $q$ 的正因数，与 $q$ 是 $N$ 的最小大于 $1$ 的正因数矛盾。因此， $q$ 是素数。    
+
+另一方面，前面已经证明， $N$ 不被原列表中的任何一个素数整除。由于 $q\mid N$，所以 $q$ 不可能等于 $p_1,p_2,\ldots,p_n$ 中的任何一个。因此， $q$ 是一个不在原列表中的素数，与「只有有限多个素数」的假设矛盾。
+
+综上，无论哪种情况，都与“素数有限”这一假设矛盾。因此，原命题成立，即存在无穷多个素数。     
  ∎    
 
 **习题 1.2.2** 用反证法证明“证明 $\sqrt{2}$​ 是无理数”    
@@ -181,9 +204,9 @@ $$
 
 这与简化游戏 $G'$ 中黑板上已有集合为 $T$ 时的允许行动集合完全相同。因此，原游戏在第一步写下 $1$ 后的剩余博弈，与 $G'$ 的博弈具有相同的合法行动及规则，只是双方的行动顺序和身份相反。
 
-再考虑原游戏中先手 $A$ 的第一步写下一个大于 $1$ 的数的情形。由于 $1$ 是任何正整数的因子，$A$ 写下这个数后，$1$ 就不能再写。因此，此后双方都只能在 $2$ 到 $2000$ 中选择数字，且合法行动规则与简化游戏 $G'$ 完全相同。
+再考虑原游戏中先手 $A$ 的第一步写下一个大于 $1$ 的数的情形。由于 $1$ 是任何正整数的因子， $A$ 写下这个数后， $1$ 就不能再写。因此，此后双方都只能在 $2$ 到 $2000$ 中选择数字，且合法行动规则与简化游戏 $G'$ 完全相同。
 
-现在讨论简化游戏 $G'$ 的胜负。由于数字不能重复，每次行动都会消耗一个数字，游戏至多进行有限步；不能行动者输，因此游戏不会出现和局。由有限完全信息博弈的逆向归纳，$G'$ 的先手或后手必有一方具有必胜策略。
+现在讨论简化游戏 $G'$ 的胜负。由于数字不能重复，每次行动都会消耗一个数字，游戏至多进行有限步；不能行动者输，因此游戏不会出现和局。由有限完全信息博弈的逆向归纳， $G'$ 的先手或后手必有一方具有必胜策略。
 
 - 若 $A'$（简化游戏的先手）有必胜策略，则原游戏中的 $A$ 第一步写下任意一个大于 $1$ 的数。此后 $1$ 被禁止，双方的合法行动及行动顺序均与 $G'$ 相同。因此， $A$ 可以照搬 $A'$ 的必胜策略，保证获胜。
 
@@ -207,7 +230,7 @@ $$
 
 (1)  $A \cap A = A$ （交集的幂等律）    
 **证明**     
-考虑任意 $x \in A$，根据交集的定义， $A \cap A =\lbrace x \mid x \in A \text { 且 } x \in A \rbrace$。由分离公理可知 $\lbrace x \mid x \in A \text { 且 } x \in A \rbrace$ 是一个集合。不妨设 $B = \lbrace x \mid x \in A \text { 且 } x \in A \rbrace$。根据合取去取规则， $(x \in A \text { 且 } x \in A) \Rightarrow x \in A$；而根据合取引入规则 $x \in A \Rightarrow (x \in A \text { 且 } x \in A)$，因此 $(x \in A \text { 且 } x \in A) \Longleftrightarrow x \in A$[^1]，从而 $B = \lbrace x \mid x \in A \rbrace$。根据分离公理可知，对于任意 $x \in A$ 都有 $x \in B$，且对于任意 $x \in B$ 都有 $x \in A$。从而，根据子集的定义有 $A \subseteq B$ 且 $B \subseteq A$。由外延公理可得 $B=A$，也即 $A \cap A = A$。        
+考虑任意 $x \in A$，根据交集的定义， $A \cap A =\lbrace x \mid x \in A \text { 且 } x \in A \rbrace$。由分离公理可知 $\lbrace x \mid x \in A \text { 且 } x \in A \rbrace$ 是一个集合。不妨设 $B = \lbrace x \mid x \in A \text { 且 } x \in A \rbrace$。根据合取去取规则， $(x \in A \text { 且 } x \in A) \Rightarrow x \in A$；而根据合取引入规则 $x \in A \Rightarrow (x \in A \text { 且 } x \in A)$，因此 $(x \in A \text { 且 } x \in A) \Longleftrightarrow x \in A$[^2]，从而 $B = \lbrace x \mid x \in A \rbrace$。根据分离公理可知，对于任意 $x \in A$ 都有 $x \in B$，且对于任意 $x \in B$ 都有 $x \in A$。从而，根据子集的定义有 $A \subseteq B$ 且 $B \subseteq A$。由外延公理可得 $B=A$，也即 $A \cap A = A$。        
  ■
 
 (2)  $A \cap B = B \cap A$ （交集的交换律）    
@@ -235,7 +258,7 @@ $$
 **证明**    
 根据外延公理，要证 $A \cap \varnothing = \varnothing$，需证 $A \cap \varnothing \subseteq \varnothing$ 且 $\varnothing \subseteq A \cap \varnothing$。    
 先证 $A \cap \varnothing \subseteq \varnothing$。 考虑任意 $x \in A \cap \varnothing$，根据分离公理和交集的定义可知 $A \cap \varnothing = \lbrace x \mid x \in A \text { 且 } x \in \varnothing \rbrace$ 是一个集合。根据合取消除规则和子集的定义可知 $\lbrace x \mid x \in A \text { 且 } x \in \varnothing \rbrace \subseteq \lbrace x \mid x \in \varnothing \rbrace$，即 $A \cap \varnothing \subseteq \varnothing$。    
-再证 $\varnothing \subseteq A \cap \varnothing$。因为空集没有元素，不存在 $x\in\varnothing$ 使得 $x\notin A\cap\varnothing$，故 $\varnothing \subseteq A\cap\varnothing$。[^2]     
+再证 $\varnothing \subseteq A \cap \varnothing$。因为空集没有元素，不存在 $x\in\varnothing$ 使得 $x\notin A\cap\varnothing$，故 $\varnothing \subseteq A\cap\varnothing$。[^3]     
 综上所述， $A \cap \varnothing = \varnothing$。    
  ■    
 
@@ -276,7 +299,7 @@ $\mathcal P(B)\subseteq\mathcal P(A)$，于是 $\mathcal P(A)=\mathcal P(B)$。
 
 (6) $\mathcal P(A)\cup\mathcal P(B)\subseteq\mathcal P(A\cup B)$。    
 **证明**    
-考虑任意 $x\in\mathcal P(A)\cup\mathcal P(B)$，有并集公理可知 $x\in\mathcal P(A)$ 或 $x\in\mathcal P(B)$。从而由幂集的定义可知， $x\subseteq A$ 或 $x\subseteq B$。又因为通过并集的定义可知 $A\subseteq A\cup B$ 且 $B\subseteq A\cup B$，故无论哪种情况都有 $x\subseteq A\cup B$。于是 $x\in\mathcal P(A\cup B)$。因此 $\mathcal P(A)\cup\mathcal P(B) \subseteq \mathcal P(A\cup B)$。[^3]
+考虑任意 $x\in\mathcal P(A)\cup\mathcal P(B)$，有并集公理可知 $x\in\mathcal P(A)$ 或 $x\in\mathcal P(B)$。从而由幂集的定义可知， $x\subseteq A$ 或 $x\subseteq B$。又因为通过并集的定义可知 $A\subseteq A\cup B$ 且 $B\subseteq A\cup B$，故无论哪种情况都有 $x\subseteq A\cup B$。于是 $x\in\mathcal P(A\cup B)$。因此 $\mathcal P(A)\cup\mathcal P(B) \subseteq \mathcal P(A\cup B)$。[^4]
 
 **习题 2.2.1** 证明： $(x,y,z)=(s,t,u)$ 当且仅当 $x=s,y=t,z=u$。    
 **证明**    
@@ -309,7 +332,7 @@ $B=\varnothing$ 的情形完全类似。
 下面假设 $A\neq\varnothing,  B\neq\varnothing$，我们证明 $A=B$。
 先证 $A\subseteq B$     
 考虑任意 $a\in A$，由于 $B\neq\varnothing$，存在 $b\in B$，于是 $(a,b)\in A\times B$。    
-由题设 $A\times B=B\times A$ 故 $(a,b)\in B\times A$ 根据笛卡儿积的定义， $a\in B, b\in A$。因此任意 $a\in A$ 都属于 $B$，$故 A\subseteq B$。    
+由题设 $A\times B=B\times A$ 故 $(a,b)\in B\times A$ 根据笛卡儿积的定义， $a\in B, b\in A$。因此任意 $a\in A$ 都属于 $B$， $故 A\subseteq B$。    
 再证 $B\subseteq A$    
 考虑任意 $b\in B$，由于 $A\neq\varnothing$，存在 $a\in A$，于是 $(a,b)\in A\times B$。    
 由题设， $(a,b)\in B\times A$。因此 $b\in A$，故 $B\subseteq A$。    
@@ -502,7 +525,7 @@ $y\in R[A]$ 且 $y\in R[B]$，因此 $y\in R[A]\cap R[B]$。故 $R[A\cap B] \sub
 **习题 2.2.12** 设 $R$ 为集合 $A$ 上的偏序， $B\subseteq A$。    
 (1) $R^{-1}$ 也是 $A$ 上的偏序；    
 **证明**    
-显然，需要证明 $R^{-1}$ 具有自反性、反对称性[^6]和传递性。    
+显然，需要证明 $R^{-1}$ 具有自反性、反对称性[^7]和传递性。    
 **(i) 自反性**   
 任取 $x\in A$。由于 $R$ 是偏序，因此 $xRx$。而逆关系只是交换有序对的两个分量，对于有序对 $(x,x)$ 而言，交换前后并没有变化，因此仍有 $xR^{-1}x$。故 $R^{-1}$ 具有自反性。    
 
@@ -510,7 +533,7 @@ $y\in R[A]$ 且 $y\in R[B]$，因此 $y\in R[A]\cap R[B]$。故 $R[A\cap B] \sub
 设 $xR^{-1}y,\quad yR^{-1}x$。根据逆关系的定义， $yRx,\quad xRy$。由于 $R$ 具有反对称性，因此必然有 $x=y$。故 $R^{-1}$ 具有反对称性。    
 
 **(iii) 传递性**    
-设 $xR^{-1}y,\quad yR^{-1}z$。根据逆关系的定义， $yRx,\quad zRy$。由于 $R$ 具有传递性， $zRx$。再由逆关系的定义，$xR^{-1}z$。故 $R^{-1}$ 具有传递性。    
+设 $xR^{-1}y,\quad yR^{-1}z$。根据逆关系的定义， $yRx,\quad zRy$。由于 $R$ 具有传递性， $zRx$。再由逆关系的定义， $xR^{-1}z$。故 $R^{-1}$ 具有传递性。    
 
 综上， $R^{-1}$ 是 $A$ 上的偏序。    
  ■        
@@ -528,13 +551,13 @@ $y\in R[A]$ 且 $y\in R[B]$，因此 $y\in R[A]\cap R[B]$。故 $R[A\cap B] \sub
 **(iii) 传递性**    
 设 $x(R\upharpoonright_B)y,\quad y(R\upharpoonright_B)z$。根据限制关系的定义， $xRy,\quad yRz$。由于 $R$ 具有传递性， $xRz$。又因为 $x,z\in B$，故 $(x,z)\in B\times B$。因此 $(x,z)\in R\cap(B\times B)=R\upharpoonright_B$，即 $x(R\upharpoonright_B)z$。故 $R\upharpoonright_B$ 具有传递性。    
 
-综上，$R\upharpoonright_B$ 是 $B$ 上的偏序。    
+综上， $R\upharpoonright_B$ 是 $B$ 上的偏序。    
  ■        
 
 **引理 2.2.4**（偏序与严格偏序的关系）    
 (1) 设 $R$ 为集合 $A$ 上的偏序。定义 $A$ 上的关系 $R'=R\setminus ID_A$，即对任意 $x,y\in A$， $(x,y)\in R' \Longleftrightarrow (xRy\text{ 且 }x\neq y)$。则 $R'$ 为 $A$ 上的严格偏序。    
 **证明**    
-显然，需要证明 $R'$ 具有**反自反性**[^4]、**禁对称性**[^5]和**传递性**。    
+显然，需要证明 $R'$ 具有**反自反性**[^5]、**禁对称性**[^6]和**传递性**。    
 **(i) 反自反性**    
 任取 $x\in A$。根据 $R'$ 的定义，若有 $xR'x$，则必须同时满足 $xRx$ 且 $x\neq x$。由于恒有 $x=x$，故不可能满足 $x\neq x$。因此 $(x,x)\notin R'$，即 $\neg(xR'x)$。所以 $R'$ 具有反自反性。    
 
@@ -575,16 +598,20 @@ $y\in R[A]$ 且 $y\in R[B]$，因此 $y\in R[A]\cap R[B]$。故 $R[A\cap B] \sub
 综上， $R'$ 是 $A$ 上的偏序。    
  ■       
 
-[^1]: 这种形如 (A 且 A)⟺A 的规则被称作析取运算的幂等律，下同。
+[^1]: 这里使用了整数对减法的封闭性：任意两个整数的差仍然是整数。换言之，整数集合在减法运算下是封闭的，未来我们会讲解并证明这一点。
 
-[^2]: 容易扩展地得出，再前述公理体系下的集合论中，空集是任意集合的子集。
+[^2]: 这种形如 (A 且 A)⟺A 的规则被称作析取运算的幂等律，下同。
 
-[^3]: 需要注意“先取并集再取幂集”和“先取幂集再取并集”的差别。
+[^3]: 容易扩展地得出，再前述公理体系下的集合论中，空集是任意集合的子集。
 
-[^4]: 若一个关系 $R$ 满足：对于任意 $x$，都有 $x\not R x$，则称 $R$ **具有反自反性**（irreflexive）。
+[^4]: 需要注意“先取并集再取幂集”和“先取幂集再取并集”的差别。
 
-[^5]: 若一个关系 $R$ 满足：对于任意 $x,y$，只要 $xRy$，就有 $yRx$ 不成立，则称 $R$ **具有禁对称性**（asymmetry）。
+[^5]: 若一个关系 $R$ 满足：对于任意 $x$，都有 $x\not R x$，则称 $R$ **具有反自反性**（irreflexive）。
 
-[^6]: 若一个关系 $R$ 满足：对于任意 $x,y$，若 $xRy$ 且 $yRx$，则 $x=y$，则称 $R$ **具有反对称性**（antisymmetry）。
+[^6]: 若一个关系 $R$ 满足：对于任意 $x,y$，只要 $xRy$，就有 $yRx$ 不成立，则称 $R$ **具有禁对称性**（asymmetry）。
 
-[^7]: 注意，$R\upharpoonright_B$ 是定义在集合 $B$ 上的关系，因此证明自反性时只需任取 $x\in B$，而不必取 $x\in A$。
+[^7]: 若一个关系 $R$ 满足：对于任意 $x,y$，若 $xRy$ 且 $yRx$，则 $x=y$，则称 $R$ **具有反对称性**（antisymmetry）。
+
+[^8]: 注意， $R\upharpoonright_B$ 是定义在集合 $B$ 上的关系，因此证明自反性时只需任取 $x\in B$，而不必取 $x\in A$。
+
+
