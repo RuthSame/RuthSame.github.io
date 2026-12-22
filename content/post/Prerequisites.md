@@ -26,6 +26,6 @@ Popularization of mathematical logic
 [预备知识总序](https://ruthsame.github.io/post/preface/)
 [本项目计划](https://ruthsame.github.io/post/fristplan/)
 [第零章：简史](https://ruthsame.github.io/post/fristplan/)
-[第一章：元数学和数理逻辑的预备知识](https://ruthsame.github/brief)
+[第一章：元数学和数理逻辑的预备知识](https://ruthsame.github.io/post/metamathematics/)
 [第二章：集合论](https://ruthsame.github.io/post/set)
 [习题的参考答案](https://ruthsame.github.io/post/answers)
