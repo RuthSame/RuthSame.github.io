@@ -22,15 +22,19 @@ lastmod: 2026-10-01
 **预备事实**　在本题中，我们暂时将以下初等算术性质作为已知事实使用：     
 设 $a$ 为正整数， $b$ 为整数，则：     
 1. 若 $b\leq 0$，则 $ab\leq 0$；
-2. 若 $b\geq 1$，则 $ab\geq a$。（正整数对乘法的封闭性）     
+2. 若 $b\geq 1$，则 $ab\geq a$。     
+
 整数对乘法的封闭性：任意两个整数的积仍然是整数。（换言之，整数集合在乘法运算下是封闭的，未来我们会讲解并证明这一点。）    
 整数对加法的封闭性：任意两个整数的和仍然是整数。（换言之，整数集合在加法运算下是封闭的，未来我们会讲解并证明这一点。）    
 整数对减法的封闭性：任意两个整数的差仍然是整数。（换言之，整数集合在减法运算下是封闭的，未来我们会讲解并证明这一点。）    
-实际上，这些性质的严格证明依赖于自然数及其运算体系的建立，我们将在后续章节中详细讨论。   
+正整数乘法的保序性：若 $a≥b＞0$，且 $c＞0$，则 $ac≥bc$。(未来我们会讲解并证明这一点。)        
+
+  实际上，这些性质的严格证明依赖于自然数及其运算体系的建立，我们将在后续章节中详细讨论。  
 
 **证明**    
 要证明「存在无穷多个素数」，我们不妨假设其否定，即只有有限多个素数 $p_1,p_2,\ldots,p_n$。     
-考虑数 $N=p_1p_2\cdots p_n+1$（由于 $1$ 和各个 $p_j$ 均为正整数，根据整数对乘法和加法的封闭性， $N$ 也是正整数）。由于 $2$ 是素数，因此原列表至少包含一个素数，也就是 $2$；又因为列表中的每个素数都是大于 $1$ 的正整数，所以 $p_1p_2\cdots p_n>1$，从而 $N>1$。    
+考虑数 $N=p_1p_2\cdots p_n+1$（由于 $1$ 和各个 $p_j$ 均为正整数，根据整数对乘法和加法的封闭性， $N$ 也是正整数）。由于 $2$ 是素数，因此原列表至少包含一个素数，也就是 $2$；又因为列表中的每个素数都是大于 $1$ 的正整数，所以每个 $p_i≥2$。由正整数乘法的保序性，有限次应用可得 $p_1p_2\cdots p_n≥2^n＞1$，
+从而 $N＞1$。  
 
 对于任意一个 $p_i$，设 $k$ 为乘积 $p_1p_2\cdots p_n$ 中除 $p_i$ 外其余因子的乘积。由于各个 $p_j$ 均为正整数，因此 $k$ 也是正整数（正整数对乘法的封闭性），并且 $p_1p_2\cdots p_n=p_i k$。    
 假设 $p_i$ 也是 $N$ 的因数，则存在一个正整数 $m$，使得 $N=p_i m$。由 $N=p_1p_2\cdots p_n+1$，可得 $1=N-p_1p_2\cdots p_n=p_i(m-k)$。      
@@ -59,7 +63,7 @@ lastmod: 2026-10-01
 综上，无论哪种情况，都与“素数有限”这一假设矛盾。因此，原命题成立，即存在无穷多个素数。     
  ∎    
 
-**习题 1.2.2** 用反证法证明“证明 $\sqrt{2}$​ 是无理数”    
+**习题 1.2.2** 用反证法证明“ $\sqrt{2}$​ 是无理数”    
 **证明**  
 假设 $\sqrt{2}$​ 是有理数。  
 则存在两个互质的正整数 $p, q$，使得 $\sqrt{2} = \frac{p}{q}$ ，    
@@ -77,26 +81,51 @@ lastmod: 2026-10-01
 
 **习题 1.2.3** 证明“一个整数能被 6 整除，当且仅当它能被 2 和 3 同时整除。”    
 **证明**    
-即要证明：    
-$6 \mid n \Leftrightarrow\ (2 \mid n) \land (3 \mid n)$。
+即要证明： $6\mid n\Leftrightarrow(2\mid n)\land(3\mid n)。$我们分别证明这两个方向：    
 
-我们分两步证明这两个方向。
-（1）若 6∣n，则 2∣n 且 3∣n。       
-因为 $6 = 2 \times 3$，若 $6\mid n$，      
-则存在整数 $k$，使得 $n = 6k = (2 \times 3)k = 2(3k)$。    
-于是 $n$ 能被 $2$ 整除；同理， $n = 3(2k)$，因此 $n$ 也能被 3 整除。   
-因此 $2\mid n$ 且 $3\mid n$ 同时成立。   
-（2）若 2∣n 且 3∣n，则 6∣n。    
-若 $2\mid n$，则存在整数 $a$，使 $n = 2a$；    
-又因 $3\mid n$，存在整数 $b$，使 $n = 3b$。    
-于是 $2a = 3b$。因为 $2$ 与 $3$ 互质，根据整除的性质， 可得存在整数 $k$，使 $a=3k$， $b=2k$。      
-代回 $n=2a=2(3k)=6k$。   
-因此 $6\mid n$。  
+（→）若 $6\mid n$，则 $2\mid n$ 且 $3\mid n$。    
 
-结论：    
-我们已经分别证明了      $6\mid n \Rightarrow (2\mid n \land 3\mid n)， \quad\text{以及}\quad (2\mid n \land 3\mid n) \Rightarrow 6\mid n$    
-因此：    
-$6 \mid n \Leftrightarrow\ (2 \mid n) \land (3 \mid n)$        
+因为 $6=2\times3$，若 $6\mid n$，则存在整数 $k$，使得 $n=6k=(2\times3)k=2(3k)$。
+由于 $3k$ 是整数，因此 $n$ 能被 $2$ 整除。    
+同理， $n=3(2k)$，由于 $2k$ 是整数，因此 $n$ 也能被 $3$ 整除。    
+所以 $2\mid n$ 且 $3\mid n$。    
+
+（←）若 $2\mid n$ 且 $3\mid n$，则 $6\mid n$。    
+
+若 $2\mid n$，则存在整数 $a$，使得 $n=2a$；又因 $3\mid n$，存在整数 $b$，使得 $n=3b$。    
+于是 $2a=3b$。    
+
+因此，
+
+$$
+\begin{aligned}
+a&=3a-2a\\
+ &=3a-3b\\
+ &=3(a-b)，
+\end{aligned}
+$$
+
+并且
+
+$$
+\begin{aligned}
+b&=3b-2b\\
+ &=2a-2b\\
+ &=2(a-b)。
+\end{aligned}
+$$
+
+令 $k=a-b$。由于 $a$、$b$ 均为整数，整数在减法下封闭，因此 $k$ 也是整数。
+
+于是 $a=3k$，代回 $n=2a$，得到
+
+$$
+n=2(3k)=6k。
+$$
+
+因此 $6\mid n$。
+
+综上，我们分别证明了 $6\mid n\Rightarrow(2\mid n\land3\mid n)$，以及 $(2\mid n\land3\mid n)\Rightarrow6\mid n$。所以 $6\mid n\Leftrightarrow(2\mid n)\land(3\mid n)$。         
  ∎
 
 **习题 1.2.4** 用构造性证明法证明“存在不是质数的自然数”    
@@ -123,10 +152,6 @@ $6 \mid n \Leftrightarrow\ (2 \mid n) \land (3 \mid n)$
 **习题 1.2.5** A、B 两人进行这样一个数学游戏：在黑板上轮流写下 1 到 2000 中的任意一个整数（含边界， A 先写），但不能写下任何黑板上已存在的数的因子。当一方不能写出数字时该方则输。问：谁有必胜策略？如何用非构造性证明法证明？
 **证明**    
 
-A、B 两人进行这样一个数学游戏：在黑板上轮流写下 1 到 2000 中的任意一个整数（含边界，A 先写），但不能写下任何黑板上已存在的数的因子。当一方不能写出数字时，该方则输。问：谁有必胜策略？如何用非构造性证明法证明？
-
-**证明**
-
 我们不直接写出具体的必胜策略，而是通过构造一个简化游戏，证明 A 必有必胜策略。
 
 首先注意，任何已经写在黑板上的数字都不能再次写入，因为一个数是它自身的因子。此外，只要黑板上已经写下一个正整数，1 就不能再写入，因为 1 是任何正整数的因子。
@@ -148,7 +173,8 @@ $$
 
 因此，原游戏先手写下 1 后的剩余博弈，与简化游戏 $G'$ 完全相同，只是行动双方的先后手身份发生了交换。
 
-另一方面，若原游戏的先手 A 首先写下一个大于 1 的整数，则由于 1 是该整数的因子，后手 B 也不能再写下 1。此后双方都只能写下 2 到 2000 之间的整数，原游戏与简化游戏的规则及行动顺序完全相同。因此，A 可以直接采用简化游戏先手 $A'$ 的必胜策略。
+
+另一方面，若原游戏的先手 A 首先写下一个大于 1 的整数，则由于 1 是该整数的因子，后手 B 也不能再写下 1。此后双方都只能写下 2 到 2000 之间的整数，原游戏与简化游戏的规则及行动顺序完全相同。因此，若 A 选择的第一步与简化游戏先手 A' 的策略所规定的第一步一致，则此后 A 可以继续采用 A' 的必胜策略。    
 
 现在讨论简化游戏 $G'$ 的胜负。
 
@@ -156,9 +182,9 @@ $$
 
 分两种情况讨论：
 
-- **情形一：** 若简化游戏的先手 $A'$ 有必胜策略，则原游戏中的 A 首先写下一个大于 1 的整数，并按照 $A'$ 的必胜策略继续行动。由于此后双方都不能写下 1，原游戏与简化游戏的行动完全对应。因此，A 必胜。
+- **情形一：** 若简化游戏的先手 $A'$ 有必胜策略，则原游戏中的 $A$ 首先写下 $A'$ 的必胜策略在初始局面中所规定的那个数。由于该数属于 $2$ 到 $2000$ 的范围，因此这一步在原游戏中也是合法的。此后， $1$ 已不能再写下，双方的合法行动及行动顺序均与简化游戏相同。因此，A 可以继续按照 A' 的必胜策略行动，保证获胜。由于此后双方都不能写下 $1$，原游戏与简化游戏的行动完全对应。因此， $A$ 必胜。
 
-- **情形二：** 若简化游戏的后手 $B'$ 有必胜策略，则原游戏中的 A 首先写下 1。此后，原游戏的剩余局面与简化游戏的初始局面完全相同，但轮到原游戏的后手 B 行动。因此，B 相当于简化游戏的先手 $A'$，而 A 相当于简化游戏的后手 $B'$。于是，A 可以采用 $B'$ 的必胜策略应对 B 的每一步行动，从而保证获胜。
+- **情形二：** 若简化游戏的后手 $B'$ 有必胜策略，则原游戏中的 $A$ 首先写下 $1$。此后，原游戏的剩余局面与简化游戏的初始局面完全相同，但轮到原游戏的后手 B 行动。因此，B 相当于简化游戏的先手 $A'$，而 A 相当于简化游戏的后手 $B'$。于是， $A$ 可以采用 $B'$ 的必胜策略应对 $B$ 的每一步行动，从而保证获胜。
 
 两种情况都表明，原游戏的先手 A 有必胜策略。因此，原游戏的先手必胜。
 
@@ -188,9 +214,7 @@ $$
 
 定义简化游戏 $G'$：游戏规则与原游戏相同，但允许写的数的范围改为 $2$ 到 $2000$，先手记为 $A'$，后手记为 $B'$。
 
-先考虑原游戏中先手 $A$ 的第一步写下 $1$ 的情形。此时黑板上已有集合 $\lbrace 1\rbrace$。由于 $1$ 的正因子只有 $1$ 自身，接下来允许写的数为
-
-$\lbrace 2,3,\dots,2000\rbrace$。     
+先考虑原游戏中先手 $A$ 的第一步写下 $1$ 的情形。此时黑板上已有集合 $\lbrace 1\rbrace$。由于 $1$ 的正因子只有 $1$ 自身，接下来允许写的数为 $\lbrace 2,3,\dots,2000\rbrace$。         
 
 此后，设黑板上已有集合 $S=\lbrace 1\rbrace\cup T$，其中 $T\subseteq\lbrace 2,\dots,2000\rbrace$。根据规则，允许写的数为
 
@@ -202,7 +226,7 @@ $$
 \setminus\left(\mathrm{Div}(1)\cup  
 \bigcup_{x\in T}\mathrm{Div}(x)\right)\  
 ={}&\lbrace 2,\dots,2000\rbrace  
-\setminus\bigcup_{x\in T}\mathrm{Div}(x).  
+\setminus\bigcup_{x\in T}\mathrm{Div}(x)  
 \end{aligned}  
 $$
 
@@ -212,7 +236,7 @@ $$
 
 现在讨论简化游戏 $G'$ 的胜负。由于数字不能重复，每次行动都会消耗一个数字，游戏至多进行有限步；不能行动者输，因此游戏不会出现和局。由有限完全信息博弈的逆向归纳， $G'$ 的先手或后手必有一方具有必胜策略。
 
-- 若 $A'$（简化游戏的先手）有必胜策略，则原游戏中的 $A$ 第一步写下任意一个大于 $1$ 的数。此后 $1$ 被禁止，双方的合法行动及行动顺序均与 $G'$ 相同。因此， $A$ 可以照搬 $A'$ 的必胜策略，保证获胜。
+- 若 $A'$（简化游戏的先手）有必胜策略，则原游戏中的 $A$ 第一步写下 $A'$ 的必胜策略在初始局面中所规定的数。由于该数属于 $2$ 到 $2000$ 的范围，因此这一步在原游戏中也是合法的。此后， $1$ 已不能再写下，双方的合法行动及行动顺序均与简化游戏相同。因此， $A$ 可以照搬 $A'$ 的必胜策略，保证获胜。
 
 - 若 $B'$（简化游戏的后手）有必胜策略，则原游戏中的 $A$ 首先写下 $1$。此后双方的合法行动及规则与 $G'$ 相同，但行动顺序相反。轮到原游戏中的 $B$ 行动时，其处境相当于 $G'$ 中的先手 $A'$；原游戏中的 $A$ 则相当于 $G'$ 中的后手 $B'$。因此， $A$ 可以采用 $B'$ 的后手必胜策略，回应 $B$ 的每一步合法行动，从而保证获胜。
 
@@ -328,7 +352,7 @@ $A\times B=  \lbrace  (1,2),(1,3),(1,4),(1,5),  (2,2),(2,3),(2,4),(2,5),  (3,2),
 
 **习题 2.2.4** 设 $A\times B = B\times A$。证明： $A=\varnothing \quad\text{或}\quad B=\varnothing \quad\text{或}\quad A=B$。    
 **证明**    
-若 $A=\varnothing$，则根据笛卡儿积的定义， $A\times B = \lbrace (a,b)\mid a\in A,\ b\in B\rbrace$ 由于空集没有元素，因此不存在 $a\in A$，从而不存在满足 $a\in A, b\in B$ 的有序对 $(a,b)$。
+若 $A=\varnothing$，则根据笛卡儿积的定义， $A\times B = \lbrace (a,b)\mid a\in A,\ b\in B\rbrace$。由于空集没有元素，因此不存在 $a\in A$，从而不存在满足 $a\in A, b\in B$ 的有序对 $(a,b)$。
 故 $A\times B=\varnothing$。同理， $B\times A = \lbrace (b,a)\mid b\in B,\ a\in A\rbrace  = \varnothing$ 于是 $A\times B = \varnothing = B\times A$ 因此结论成立。     
 
 $B=\varnothing$ 的情形完全类似。    
@@ -336,7 +360,7 @@ $B=\varnothing$ 的情形完全类似。
 下面假设 $A\neq\varnothing,  B\neq\varnothing$，我们证明 $A=B$。
 先证 $A\subseteq B$     
 考虑任意 $a\in A$，由于 $B\neq\varnothing$，存在 $b\in B$，于是 $(a,b)\in A\times B$。    
-由题设 $A\times B=B\times A$ 故 $(a,b)\in B\times A$ 根据笛卡儿积的定义， $a\in B, b\in A$。因此任意 $a\in A$ 都属于 $B$， $故 A\subseteq B$。    
+由题设 $A\times B=B\times A$ 故 $(a,b)\in B\times A$。根据笛卡儿积的定义， $a\in B, b\in A$。因此任意 $a\in A$ 都属于 $B$， 故 $A\subseteq B$。    
 再证 $B\subseteq A$    
 考虑任意 $b\in B$，由于 $A\neq\varnothing$，存在 $a\in A$，于是 $(a,b)\in A\times B$。    
 由题设， $(a,b)\in B\times A$。因此 $b\in A$，故 $B\subseteq A$。    
@@ -348,19 +372,24 @@ $B=\varnothing$ 的情形完全类似。
 **习题 2.2.5** 证明：当 $R$ 为一个关系时， $\mathrm{dom}(R)$ 和 $\mathrm{ran}(R)$ 均为集合。    
 **证明**    
 先证 $\mathrm{dom}(R)$ 为集合。    
-由定义， $\mathrm{dom}(R) = \lbrace x\mid \exists y,\ (x,y)\in R\rbrace$。由于 $R$ 是关系，因此 $R$ 的每个元素都是有序对。    
-设 $(x,y)\in R$。根据有序对的定义， $(x,y)=\lbrace \lbrace x\rbrace ,\lbrace x,y\rbrace \rbrace$。于是 $\lbrace x\rbrace \in (x,y)$，从而 $x\in\bigcup\bigcup (x,y)$。    
-又因为 $(x,y)\in R$，故 $x\in\bigcup\bigcup\bigcup R$。    
-因此 $\mathrm{dom}(R) = \lbrace x\in\bigcup\bigcup\bigcup R \mid \exists y,\ (x,y)\in R\rbrace$。由于 $R$ 为集合，根据广义并公理， $\bigcup R$ 是集合，再次应用广义并公理， $\bigcup\bigcup R$ 是集合，第三次应用广义并公理， $\bigcup\bigcup\bigcup R$ 仍是集合。
-于是根据分离公理， $\lbrace x\in\bigcup\bigcup\bigcup R \mid \exists y,\ (x,y)\in R\rbrace$ 是集合。故 $\mathrm{dom}(R)$ 是集合。    
+
+由定义可知， $\mathrm{dom}(R)=\lbrace x\mid\exists y,\ (x,y)\in R\rbrace$。    
+由于 $R$ 是关系，因此 $R$ 的每个元素都是有序对。设 $(x,y)\in R$。根据有序对的定义， $(x,y)=\lbrace\lbrace x\rbrace,\lbrace x,y\rbrace\rbrace$。    
+于是 $\lbrace x\rbrace\in(x,y)$，从而 $x\in\bigcup(x,y)$。又因为 $(x,y)\in R$，所以 $(x,y)\in\bigcup R$，进而 $x\in\bigcup\bigcup R$。
+
+因此， $\mathrm{dom}(R)=\lbrace x\in\bigcup\bigcup R\mid\exists y,\ (x,y)\in R\rbrace$。    
+
+由于 $R$ 为集合，根据广义并公理，$\bigcup R$ 是集合；再次应用广义并公理，$\bigcup\bigcup R$ 也是集合。于是根据分离公理， $\lbrace x\in\bigcup\bigcup R\mid\exists y,\ (x,y)\in R\rbrace$ 是集合。故 $\mathrm{dom}(R)$ 是集合。    
 
 再证 $\mathrm{ran}(R)$ 为集合。    
-由定义， $\mathrm{ran}(R) = \lbrace y\mid \exists x,\ (x,y)\in R\rbrace$。    
-若 $(x,y)\in R$，则 $\lbrace x,y\rbrace \in(x,y)$，从而 $y\in\bigcup\bigcup(x,y)$。于是 $y\in\bigcup\bigcup\bigcup R$。    
-故 $\mathrm{ran}(R) = \lbrace y\in\bigcup\bigcup\bigcup R \mid \exists x,\ (x,y)\in R\rbrace$。    
-前面已经说明 $\bigcup\bigcup\bigcup R$ 是集合。因此根据分离公理， $\mathrm{ran}(R)$ 也是集合。    
+由定义可知， $\mathrm{ran}(R)=\lbrace y\mid\exists x,\ (x,y)\in R\rbrace$。    
+若 $(x,y)\in R$，则 $\lbrace x,y\rbrace\in(x,y)$，从而 $y\in\bigcup(x,y)$。又因为 $(x,y)\in R$，所以 $(x,y)\in\bigcup R$，进而 $y\in\bigcup\bigcup R$。    
 
-综上， $\mathrm{dom}(R)$ 和 $\mathrm{ran}(R)$ 均为集合。    
+故 $\mathrm{ran}(R)=\lbrace y\in\bigcup\bigcup R\mid\exists x,\ (x,y)\in R\rbrace$。    
+
+前面已经说明 $\bigcup\bigcup R$ 是集合。因此根据分离公理，$\mathrm{ran}(R)$ 也是集合。    
+
+综上，$\mathrm{dom}(R)$ 和 $\mathrm{ran}(R)$ 均为集合。    
  ■        
 
 **引理 2.2.2** 设 $R$ 为关系。     
@@ -420,11 +449,15 @@ $B=\varnothing$ 的情形完全类似。
 **解**    
 设 $R_1=\lbrace (1,2)\rbrace , \qquad R_2=\lbrace (2,3)\rbrace$。    
 
-先求 $R_2\cdot R_1$。由于 $R_12,\qquad 2R_23$，根据复合关系的定义， $1(R_2\cdot R_1)3$。故 $R_2\cdot R_1=\lbrace (1,3)\rbrace$。    
+先求 $R_2\cdot R_1$。由于 $1R_12,\qquad 2R_23$，根据复合关系的定义， $1(R_2\cdot R_1)3$。故 $R_2\cdot R_1=\lbrace (1,3)\rbrace$。    
 
-再求 $R_1\cdot R_2$。若 $(x,y)\in R_1\cdot R_2$，则根据复合关系的定义，必须存在元素 $z$，使得 $xR_2z,\qquad zR_1y$。但 $R_2=\lbrace (2,3)\rbrace$，故只能 $x=2,\quad z=3$。    
+再求 $R_1\cdot R_2$。若 $(x,y)\in R_1\cdot R_2$，则根据复合关系的定义，必须存在元素 $z$，使得 $xR_2z,\qquad zR_1y$。    
+但 $R_2=\lbrace (2,3)\rbrace$，故只能有 $x=2$、$z=3$。另一方面，$R_1=\lbrace (1,2)\rbrace$，因此 $3R_1y$ 对任何 $y$ 都不成立。故不存在满足条件的中间元素 $z$，于是 $R_1\cdot R_2=\varnothing$。
 
-另一方面， $R1={(1,2)},R_1=\lbrace (1,2)\rbrace$。要求 $3R_1y$ 显然不成立。因此不存在满足条件的中间元素 $z$。故 $R_1\cdot R_2=\varnothing$。于是 $R_2\cdot R_1=\lbrace (1,3)\rbrace  \neq \varnothing=R_1\cdot R_2$。因此，关系复合一般不满足交换律。    
+因此， $R_2\cdot R_1=\lbrace (1,3)\rbrace\neq\varnothing=R_1\cdot R_2$。    
+
+所以，关系复合一般不满足交换律。    
+
 
 **习题 2.2.7** 证明： $\mathrm{dom}(R_2\cdot R_1) \subseteq \mathrm{dom}(R_1)$， $\mathrm{ran}(R_2\cdot R_1) \subseteq \mathrm{ran}(R_2)$，并举例说明上述包含关系未必是相等关系。    
 **证明**    
@@ -435,8 +468,22 @@ $B=\varnothing$ 的情形完全类似。
 考虑任意 $y\in\mathrm{ran}(R_2\cdot R_1)$，根据值域的定义，存在 $x$ 使得 $x(R_2\cdot R_1)y$。根据复合关系的定义，存在 $z$ 使得 $xR_1z \quad\text{且}\quad zR_2y$。由 $zR_2y$ 可知，存在元素 $z$ 使得 $(z,y)\in R_2$。根据值域的定义， $y\in\mathrm{ran}(R_2)$，故 $\mathrm{ran}(R_2\cdot R_1) \subseteq \mathrm{ran}(R_2)$。
 
 **例子**    
-设 $R_1=\lbrace (1,2),(3,4)\rbrace , \qquad R_2=\lbrace (2,5)\rbrace$，则 $R_2\cdot R_1 = \lbrace (1,5)\rbrace$。于是 $\mathrm{dom}(R_2\cdot R_1) = \lbrace 1\rbrace$，而 $\mathrm{dom}(R_1) = \lbrace 1,3\rbrace$。因此 $\mathrm{dom}(R_2\cdot R_1) \subsetneq \mathrm{dom}(R_1)$。另一方面， $\mathrm{ran}(R_2\cdot R_1) = \lbrace 5\rbrace$ 
-而 $\mathrm{ran}(R_2) = \lbrace 5\rbrace$，此处恰好相等。若改取 $R_2=\lbrace (2,5),(6,7)\rbrace$，则 $R_2\cdot R_1 = \lbrace (1,5)\rbrace$。于是 $\mathrm{ran}(R_2\cdot R_1) = \lbrace 5\rbrace$，而 $\mathrm{ran}(R_2) = \lbrace 5,7\rbrace$，故 $\mathrm{ran}(R_2\cdot R_1) \subsetneq \mathrm{ran}(R_2)$。    
+先取 $R_1=\lbrace (1,2),(3,4)\rbrace,\qquad R_2=\lbrace (2,5)\rbrace$。    
+根据复合关系的定义，只有 $R_1$ 中的有序对 $(1,2)$ 能与 $R_2$ 中的有序对 $(2,5)$ 复合，因此 $R_2\cdot R_1=\lbrace (1,5)\rbrace$。    
+于是， $\mathrm{dom}(R_2\cdot R_1)=\lbrace 1\rbrace,\qquad\mathrm{dom}(R_1)=\lbrace 1,3\rbrace$。    
+
+因此， $\mathrm{dom}(R_2\cdot R_1)\subsetneq\mathrm{dom}(R_1)$。    
+
+另一方面， $\mathrm{ran}(R_2\cdot R_1)=\lbrace 5\rbrace,\qquad\mathrm{ran}(R_2)=\lbrace 5\rbrace$。    
+
+此时，值域的包含关系恰好是等号。    
+
+为了说明值域的包含关系也可能是严格的，我们保持 $R_1$ 不变，在原来的 $R_2$ 中增加一个有序对 $(6,7)$，即取 $R_2=\lbrace (2,5),(6,7)\rbrace$。    
+由于 $R_1$ 的值域为 $\lbrace 2,4\rbrace$，新增的有序对 $(6,7)$ 无法参与关系复合，因此仍有 $R_2\cdot R_1=\lbrace (1,5)\rbrace$。    
+
+于是，$\mathrm{ran}(R_2\cdot R_1)=\lbrace 5\rbrace,\qquad\mathrm{ran}(R_2)=\lbrace 5,7\rbrace$。    
+
+故 $\mathrm{ran}(R_2\cdot R_1)\subsetneq\mathrm{ran}(R_2)$。    
 
 综上，上述两个包含关系一般都不能改写为等号。    
  ■        
@@ -542,14 +589,14 @@ $y\in R[A]$ 且 $y\in R[B]$，因此 $y\in R[A]\cap R[B]$。故 $R[A\cap B] \sub
 综上， $R^{-1}$ 是 $A$ 上的偏序。    
  ■        
 
-(2) $R\!\upharpoonright_B$​ 是 $B$ 上的偏序。其中， $R\!\upharpoonright_B$ 表示关系 $R$ 在集合 $B$ 上的限制，即 $R\!\upharpoonright_B = R\cap(B\times B)$。[^7]    
+(2) $R\!\upharpoonright_B$​ 是 $B$ 上的偏序。其中， $R\!\upharpoonright_B$ 表示关系 $R$ 在集合 $B$ 上的限制，即 $R\!\upharpoonright_B = R\cap(B\times B)$。[^8]    
 **证明**    
 显然需要证明 $R\upharpoonright_B$ 具有自反性、反对称性和传递性。
 
 **(i) 自反性**    
 任取 $x\in B$。由于 $R$ 是偏序， $xRx$。又因为 $(x,x)\in B\times B$，故 $(x,x)\in R\cap(B\times B)=R\upharpoonright_B$。因此 $x(R\upharpoonright_B)x$。故 $R\upharpoonright_B$ 具有自反性。    
 
-**(iii) 反对称性**    
+**(ii) 反对称性**    
 设 $x(R\upharpoonright_B)y,\quad y(R\upharpoonright_B)x$。根据限制关系的定义， $xRy,\quad yRx$。由于 $R$ 具有反对称性， $x=y$。故 $R\upharpoonright_B$ 具有反对称性。    
 
 **(iii) 传递性**    
@@ -604,7 +651,7 @@ $y\in R[A]$ 且 $y\in R[B]$，因此 $y\in R[A]\cap R[B]$。故 $R[A\cap B] \sub
 
 [^1]: 这一点当我们学到了势的三歧性后可以详细论证。
 
-[^2]: 这种形如 (A 且 A)⟺A 的规则被称作析取运算的幂等律，下同。
+[^2]: 这种形如 (A 且 A)⟺A 的规则被称作合取运算的幂等律，下同。
 
 [^3]: 容易扩展地得出，再前述公理体系下的集合论中，空集是任意集合的子集。
 
