@@ -2253,7 +2253,7 @@ $X^n = \underbrace{X\times X\times\cdots\times X}_{n\text{ 个}}$
 - **变换（transformation）**
 - **算子（operator）**
 
-等术语，大多都可以理解为某种意义下的映射，只是强调的侧重点不同。因此，本章节我们将利用前面学习的**二元关系**来严格定义映射。    
+等术语，大多都可以理解为某种意义下的映射。不过，函数与映射在现代数学中通常指同一类数学对象。变换、算子等术语也常用来指具有特定性质或作用方式的映射；而「对应」的含义则更宽泛，不一定满足映射的唯一性条件。
 
 #### **2.3.1 映射的定义**
 
@@ -2274,7 +2274,7 @@ $X^n = \underbrace{X\times X\times\cdots\times X}_{n\text{ 个}}$
 设 $f$ 为映射，且 $\mathrm{dom}(f)=A$，我们也常说：    
 > **映射 $f$ 定义在集合 $A$ 上。**
 
-这里的"定义在 $A$ 上"，实际上就是指： $A = \mathrm{dom}(f)$。    
+这里的"定义在 $A$ 上"，实际上就是指： $A = \mathrm{dom}(f)$。需要注意的是，「定义在 $A$ 上」只说明映射的定义域为 $A$，并不单独确定其陪域。要完整说明一个映射的定义域和陪域，应使用 $f:A\to B$ 这样的记号。        
 
 💡 **注意**     
 定义中的两个条件分别保证了映射最基本的两个性质。
@@ -2328,14 +2328,15 @@ $X^n = \underbrace{X\times X\times\cdots\times X}_{n\text{ 个}}$
 设 $f:A\to B$， $g:B\to C$ 为映射。则 $g\cdot f$ 是 $A$ 到 $C$ 的映射，并且对任意 $a\in A$，有 $(g\cdot f)(a)=g(f(a))$。     
 
 **证明**    
-(1) 对任意 $a\in A$，有 $(a,f(a))\in f$， $(f(a),g(f(a)))\in g$。于是 $(a,g(f(a)))\in g\cdot f$。    
+(1) 对任意 $a\in A$，有 $(a,f(a))\in f$， $(f(a),g(f(a)))\in g$。于是 $(a,g(f(a)))\in g\cdot f$。因此，$A\subseteq\operatorname{dom}(g\cdot f)$。又因为 $g\cdot f\subseteq A\times C$，所以 $\operatorname{dom}(g\cdot f)\subseteq A$。综上， $\operatorname{dom}(g\cdot f)=A$。    
 (2) 对任意 $a\in A$ 及 $c,c'\in C$，如果 $(a,c)$， $(a,c')\in g\cdot f$，根据复合关系的定义，存在 $b,b'\in B$ 使得 $(a,b)\in f$， $(a,b')\in f$ 且 $(b,c)\in g$， $(b',c')\in g$。因为 $f$ 是映射，故有 $b=b'$；又因为 $g$ 也是映射，故 $c=c'$。    
-因此， $g\cdot f$ 是 $A$ 到 $C$ 的映射。且对任意 $a\in A$，有 $(g\cdot f)(a)=g(f(a))$。    
+
+因此， $g\cdot f$ 的定义域为 $A$，且对于每个 $a\in A$，存在唯一的 $c\in C$ 使得 $(a,c)\in g\cdot f$。所以 $g\cdot f$ 是 $A$ 到 $C$ 的映射。并且对任意 $a\in A$，有 $(g\cdot f)(a)=g(f(a))$。       
 
 💡 **注意**     
 这个定理说明：**两个映射的复合仍然是映射**。    
 证明实际上对应映射定义中的两个条件：    
-- （1）证明对于每个 $a\in A$，都存在一个对应值，即 $g\cdot f$ 的定义域是 $A$；
+- （1）证明对于每个 $a\in A$，都存在一个对应值；结合 $g\cdot f\subseteq A\times C$，可知其定义域恰好是 $A$。      
 - （2）证明这个对应值是唯一的，因此 $g\cdot f$ 满足映射的唯一性条件。
 
 最后得到的公式 $(g\cdot f)(a)=g(f(a))$ 就是我们熟悉的**函数复合公式**。它说明：先利用映射 $f$ 将元素 $a$ 映射到 $B$ 中的元素 $f(a)$，再利用映射 $g$ 将 $f(a)$ 映射到 $C$ 中的元素 $g(f(a))$。因此，复合映射 $g\cdot f$ 在元素 $a$ 处的值就是 $g(f(a))$。    
@@ -2348,9 +2349,16 @@ $X^n = \underbrace{X\times X\times\cdots\times X}_{n\text{ 个}}$
 
 总而言之，函数的结合律说明：多个映射复合时，不必考虑加括号；而在函数的复合中没有交换律，因此不能随意交换映射复合的先后顺序。    
 
-**定理 2.3.2** 恒等映射的单位元性质：设 $f:A\to B$ 为映射，则 $f=f\cdot ID_A,\quad f=ID_B\cdot f$。
+**定理 2.3.2** （映射相容）称映射 $f,g$ 相容，如果对任意 $x\in\operatorname{dom}(f)\cap\operatorname{dom}(g)$ 都有 $f(x)=g(x)$。也即：设 $f:A\to B$ 为映射，则 $f=f\cdot ID_A,\quad f=ID_B\cdot f$。    
 
-前面我们讲过集合在关系下的像。因为映射也是关系，我们也可以讨论集合在映射下的像。设 $f:A\to B$ 为映射， $X\subseteq A$，则 $X$ 在 $f$ 下的像为 $f[X]=\lbrace f(x)\mid x\in X\rbrace=\lbrace y\mid \text{ 存在 } x\in A\ \text{ 使得 }\ (x,y)\in f,\ x\in X\rbrace$。    
+要证**定理 2.3.2**，即证  $f\cup g$ 是映射，当且仅当 $f$ 和 $g$ 相容。 （映射并的判定）          
+
+**证明**    
+必要性：如果 $f\cup g$ 是映射，那么对于任意 $x\in\operatorname{dom}(f)\cap\operatorname{dom}(g)$，由于 $(x,f(x)),(x,g(x))\in f\cup g$，根据映射的唯一性可知 $f(x)=g(x)$。因此 $f,g$ 相容。    
+
+充分性：如果 $f,g$ 相容，那么对于任意 $x\in\operatorname{dom}(f)\cup\operatorname{dom}(g)$，至少有一个映射在 $x$ 处有定义，因此 $f\cup g$ 满足存在性条件。又因为 $f,g$ 分别都是映射，且在共同定义域上取值相同，所以 $f\cup g$ 满足唯一性条件。因此 $f\cup g$ 是映射。    
+
+前面我们讲过集合在关系下的像。因为映射也是关系，我们也可以讨论集合在映射下的像。设 $f:A\to B$ 为映射， $X\subseteq A$，则 $X$ 在 $f$ 下的像为 $f[X]=\lbrace f(x)\mid x\in X\rbrace=\lbrace y\mid \text{ 存在 } x\in A\ \text{ 使得 }\ (x,y)\in f,\ x\in X\rbrace$。        
 
 💡 **注意**     
 前面对于一般关系 $R$，定义了集合 $A$ 在关系 $R$ 下的像： $R[A]=\lbrace y\mid 存在 x\in A,\ (x,y)\in R\rbrace$。由于映射本质上也是一种特殊关系，因此映射也可以使用同样的定义。    
@@ -2364,8 +2372,8 @@ $X^n = \underbrace{X\times X\times\cdots\times X}_{n\text{ 个}}$
 (3) $f[X\cap Y]\subseteq f[X]\cap f[Y]$。    
 
 **证明**      
-见定理 2.2.2。    
-
+由于映射也是一种特殊的二元关系，且映射下的集合像与一般关系下的集合像定义一致，因此由定理 2.2.2 可直接得到。    
+   
 💡**注意**     
 注意第三条只有包含关系，而不一定相等。
 原因是：如果某个元素 $b$ 同时属于 $f[X]$ 和 $f[Y]$，说明存在： $x_1\in X,\quad x_2\in Y$，使得 $f(x_1)=b,\quad f(x_2)=b$。    
@@ -2392,7 +2400,7 @@ $X^n = \underbrace{X\times X\times\cdots\times X}_{n\text{ 个}}$
 (1) 如果 $X\subseteq Y$，则 $f^{-1}[X]\subseteq f^{-1}[Y]$。    
 (2) $f^{-1}[X\cup Y]=f^{-1}[X]\cup f^{-1}[Y]$。    
 (3) $f^{-1}[X\cap Y]=f^{-1}[X]\cap f^{-1}[Y]$。    
-(4) $f^{-1}[X\setminus Y]=f^{-1}[X]\setminus f^{-1}[Y]$。    
+(4) $f^{-1}[X\setminus Y]=f^{-1}[X]\setminus f^{-1}[Y]$。  [^15]  
 
 **证明**    
 (1) 和 (2) 直接由定理 2.2.2 得到，此处仅证明 (3) 。    
@@ -2485,3 +2493,5 @@ $X^n = \underbrace{X\times X\times\cdots\times X}_{n\text{ 个}}$
 [^13]: 直观上来说，由于任意两个元素都能够比较，我们总可以不断比较两个元素，把较小的那个保留下来，再与第三个元素比较，如此继续下去。经过有限次比较后，就会得到一个不大于其余所有元素的元素，它就是这个集合的最小元。之后我们学习数学归纳法后可以这样证明：对集合中元素的个数进行归纳。一个元素时结论显然成立；若结论对含 $n$ 个元素的线序集成立，则对于含 $n+1$ 个元素的线序集，任取一个元素，将其余 $n$ 个元素的最小元与它比较，即可得到整个集合的最小元。
 
 [^14]: 不对其存在性作保证。
+
+[^15]: 提示：任取 $x\in A$，考察 $x\in f^{-1}[X\setminus Y]$ 等价于什么，再利用差集的定义。
