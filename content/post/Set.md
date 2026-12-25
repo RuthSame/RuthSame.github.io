@@ -2349,14 +2349,35 @@ $X^n = \underbrace{X\times X\times\cdots\times X}_{n\text{ 个}}$
 
 总而言之，函数的结合律说明：多个映射复合时，不必考虑加括号；而在函数的复合中没有交换律，因此不能随意交换映射复合的先后顺序。    
 
-**定理 2.3.2** （映射相容）称映射 $f,g$ 相容，如果对任意 $x\in\operatorname{dom}(f)\cap\operatorname{dom}(g)$ 都有 $f(x)=g(x)$。也即：设 $f:A\to B$ 为映射，则 $f=f\cdot ID_A,\quad f=ID_B\cdot f$。    
+**定理 2.3.2** （恒等映射的单位元性质）    
+设 $f:A\to B$ 为映射，则    
+$$
+f=f\cdot ID_A,\qquad f=ID_B\cdot f.
+$$
 
-要证**定理 2.3.2**，即证  $f\cup g$ 是映射，当且仅当 $f$ 和 $g$ 相容。 （映射并的判定）          
+**证明**    
+根据映射复合的定义，对于任意 $a\in A$，有    
+$$
+(f\cdot ID_A)(a)=f(ID_A(a))=f(a).
+$$
+因此， $f\cdot ID_A=f$。    
+同理，对于任意 $a\in A$，有    
+$$
+(ID_B\cdot f)(a)=ID_B(f(a))=f(a).
+$$
+因此， $ID_B\cdot f=f$。    
+综上，    
+$$
+f=f\cdot ID_A,\qquad f=ID_B\cdot f.
+$$
+
+**定理 2.3.3** （映射并的判定）    
+设 $f,g$ 为映射，则 $f\cup g$ 是映射，当且仅当 $f$ 和 $g$ 相容。
 
 **证明**    
 必要性：如果 $f\cup g$ 是映射，那么对于任意 $x\in\operatorname{dom}(f)\cap\operatorname{dom}(g)$，由于 $(x,f(x)),(x,g(x))\in f\cup g$，根据映射的唯一性可知 $f(x)=g(x)$。因此 $f,g$ 相容。    
 
-充分性：如果 $f,g$ 相容，那么对于任意 $x\in\operatorname{dom}(f)\cup\operatorname{dom}(g)$，至少有一个映射在 $x$ 处有定义，因此 $f\cup g$ 满足存在性条件。又因为 $f,g$ 分别都是映射，且在共同定义域上取值相同，所以 $f\cup g$ 满足唯一性条件。因此 $f\cup g$ 是映射。    
+充分性：如果 $f,g$ 相容，那么对于任意 $x\in\operatorname{dom}(f)\cup\operatorname{dom}(g)$，至少有一个映射在 $x$ 处有定义，因此 $f\cup g$ 满足存在性条件。又因为 $f,g$ 分别都是映射，且在共同定义域上取值相同，所以 $f\cup g$ 满足唯一性条件。因此 $f\cup g$ 是映射。
 
 前面我们讲过集合在关系下的像。因为映射也是关系，我们也可以讨论集合在映射下的像。设 $f:A\to B$ 为映射， $X\subseteq A$，则 $X$ 在 $f$ 下的像为 $f[X]=\lbrace f(x)\mid x\in X\rbrace=\lbrace y\mid \text{ 存在 } x\in A\ \text{ 使得 }\ (x,y)\in f,\ x\in X\rbrace$。        
 
@@ -2366,7 +2387,7 @@ $X^n = \underbrace{X\times X\times\cdots\times X}_{n\text{ 个}}$
 - $f(x)$：一个元素的像；
 - $f[X]$：一个集合中所有元素的像组成的集合。
 
-**定理 2.3.3** 设 $f:A\to B$ 为映射， $X,Y$ 为 $A$ 的两个子集合，则    
+**定理 2.3.4** 设 $f:A\to B$ 为映射， $X,Y$ 为 $A$ 的两个子集合，则    
 (1) 如果 $X\subseteq Y$，则 $f[X]\subseteq f[Y]$。    
 (2) $f[X\cup Y]=f[X]\cup f[Y]$。    
 (3) $f[X\cap Y]\subseteq f[X]\cap f[Y]$。    
@@ -2396,7 +2417,7 @@ $X^n = \underbrace{X\times X\times\cdots\times X}_{n\text{ 个}}$
 这里的 $f^{-1}$ 只是表示**原像运算中的符号**，不表示一定存在[反函数](https://zh.wikipedia.org/zh-hans/%E5%8F%8D%E5%87%BD%E6%95%B8)。只有当 $f$ 是双射时，$f^{-1}$ 才同时可以表示反函数；一般情况下，虽然 $f^{-1}[Y]$ 总可以定义，但 $f^{-1}$ 本身未必是映射。    
 例如上面的： $f(x)=x^2$ 在 $\mathbb Z$ 上不是单射，因为： $f(1)=f(-1)=1$。因此不存在反函数，但仍然可以求原像： $f^{-1}[\lbrace1\rbrace]=\lbrace-1,1\rbrace$。
 
-**定理 2.3.4** 设 $f:A\to B$ 为映射， $X,Y\subseteq B$，则    
+**定理 2.3.5** 设 $f:A\to B$ 为映射， $X,Y\subseteq B$，则    
 (1) 如果 $X\subseteq Y$，则 $f^{-1}[X]\subseteq f^{-1}[Y]$。    
 (2) $f^{-1}[X\cup Y]=f^{-1}[X]\cup f^{-1}[Y]$。    
 (3) $f^{-1}[X\cap Y]=f^{-1}[X]\cap f^{-1}[Y]$。    
@@ -2408,7 +2429,7 @@ $X^n = \underbrace{X\times X\times\cdots\times X}_{n\text{ 个}}$
 (4) 的证明由读者完成。     
 
 💡 **注意**     
-注意，这个定理与前面的定理 2.3.3 有明显区别。    
+注意，这个定理与前面的定理 2.3.4 有明显区别。    
 对于像，一般只有 $f[X\cap Y]\subseteq f[X]\cap f[Y]$，不一定成立等号；而对于原像，则有 $f^{-1}[X\cap Y]=f^{-1}[X]\cap f^{-1}[Y]$，以及 $f^{-1}[X\setminus Y]=f^{-1}[X]\setminus f^{-1}[Y]$。原因在于： $x\in f^{-1}[Y]$ 的定义就是 $f(x)\in Y$。    
 因此，关于集合 $Y$ 的“属于”“并”“交”“差”等条件，都可以直接转化为关于 $f(x)$ 的条件，再转化为关于 $x$ 的条件，所以原像能够保持这些集合运算的等号关系。    
 特别地，第三条的证明实际上只是不断利用 $x\in f^{-1}[Y]\Longleftrightarrow f(x)\in Y$ 这一等价关系，以及集合交的定义： $f(x)\in X\cap Y\Longleftrightarrow f(x)\in X$ 且 $f(x)\in Y$。    
