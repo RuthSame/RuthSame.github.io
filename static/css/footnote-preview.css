@@ -1,0 +1,42 @@
+/* Footnote preview: progressive enhancement for Goldmark footnotes. */
+.footnote-preview {
+  position: fixed;
+  z-index: 10000;
+  box-sizing: border-box;
+  max-width: calc(100vw - 24px);
+  max-height: min( min(320px, 45vh), calc(100vh - 24px) );
+  overflow: auto;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--red-3, #e7b7b7);
+  border-radius: 0.5rem;
+  background: var(--card-bg, #fff);
+  color: var(--text-color, #333);
+  box-shadow: 0 5px 22px rgb(0 0 0 / 16%);
+  font-size: 0.9rem;
+  line-height: 1.7;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.footnote-preview p {
+  margin: 0;
+}
+
+.footnote-preview p + p {
+  margin-top: 0.5em;
+}
+
+.footnote-preview .footnote-backref {
+  display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .footnote-preview {
+    animation: footnote-preview-in 100ms ease-out;
+  }
+
+  @keyframes footnote-preview-in {
+    from { opacity: 0; transform: translateY(3px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
