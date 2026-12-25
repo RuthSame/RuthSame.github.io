@@ -1,0 +1,182 @@
+name: Footnote preview browser tests
+
+on:
+  push:
+    branches:
+      - feature/footnote-preview
+    paths:
+      - 'static/js/footnote-preview.js'
+      - 'static/css/footnote-preview.css'
+      - 'config/_default/params.yml'
+      - '.github/workflows/footnote-preview.yml'
+  pull_request:
+    branches:
+      - main
+    paths:
+      - 'static/js/footnote-preview.js'
+      - 'static/css/footnote-preview.css'
+      - 'config/_default/params.yml'
+      - '.github/workflows/footnote-preview.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  footnote-browser-check:
+    runs-on: ubuntu-latest
+    env:
+      HUGO_VERSION: 0.169.0
+      DART_SASS_VERSION: 1.106.1
+    steps:
+      - name: Install Hugo Extended
+        run: |
+          wget -O "${{ runner.temp }}/hugo.deb" "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.deb"
+          sudo dpkg -i "${{ runner.temp }}/hugo.deb"
+
+      - name: Install Dart Sass
+        run: |
+          curl -fsSL "https://github.com/sass/dart-sass/releases/download/${DART_SASS_VERSION}/dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz" -o "${{ runner.temp }}/dart-sass.tar.gz"
+          tar -xzf "${{ runner.temp }}/dart-sass.tar.gz" -C "${{ runner.temp }}"
+          echo "${{ runner.temp }}/dart-sass" >> "$GITHUB_PATH"
+
+      - name: Checkout with theme submodules
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          submodules: recursive
+
+      - name: Install Node and Playwright
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      - name: Install Chromium
+        run: |
+          npm install --no-save --no-package-lock playwright
+          npx playwright install --with-deps chromium
+
+      - name: Create isolated footnote fixture
+        run: |
+          mkdir -p content/post
+          cat > content/post/__footnote_preview_ci.md <<'EOF'
+          +++
+          title = "Footnote preview CI fixture"
+          date = 2026-12-25T00:00:00+08:00
+          draft = false
+          url = "/__footnote_preview_ci/"
+          +++
+
+          This is a sentence with a footnote.[^first]
+
+          [^first]: This is the **preview text** for the first footnote, with a [reference link](https://example.com).
+          EOF
+
+      - name: Build Hugo site
+        env:
+          HUGO_CACHEDIR: ${{ runner.temp }}/hugo_cache
+          HUGO_ENVIRONMENT: production
+        run: hugo --buildFuture --minify --baseURL "http://127.0.0.1:4174/"
+
+      - name: Start local preview server
+        run: |
+          python3 -m http.server 4174 --directory public > "${{ runner.temp }}/footnote-http.log" 2>&1 &
+          echo $! > "${{ runner.temp }}/footnote-http.pid"
+          for i in {1..30}; do
+            if curl -fsS http://127.0.0.1:4174/__footnote_preview_ci/ >/dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat "${{ runner.temp }}/footnote-http.log"
+          exit 1
+
+      - name: Test footnote preview interactions
+        run: |
+          node <<'EOF'
+          const { chromium } = require('playwright');
+
+          (async () => {
+            const browser = await chromium.launch({ headless: true });
+            const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
+            const errors = [];
+            page.on('pageerror', error => errors.push(error.message));
+
+            const response = await page.goto('http://127.0.0.1:4174/__footnote_preview_ci/', { waitUntil: 'networkidle' });
+            if (!response || !response.ok()) throw new Error('Footnote fixture page did not load');
+
+            const ref = page.locator('a.footnote-ref[href^="#fn:"]').first();
+            await ref.waitFor();
+            const targetId = await ref.getAttribute('href');
+            if (!targetId) throw new Error('Footnote reference has no target');
+
+            await ref.hover();
+            const tooltip = page.locator('.footnote-preview');
+            await tooltip.waitFor();
+            if (!(await tooltip.innerText()).includes('preview text')) {
+              throw new Error('Hover preview does not contain the footnote text');
+            }
+            if (!(await tooltip.locator('strong').count())) {
+              throw new Error('Footnote emphasis markup was not preserved');
+            }
+
+            await page.mouse.move(1100, 800);
+            await page.waitForTimeout(200);
+            if (await page.locator('.footnote-preview').count()) {
+              throw new Error('Preview did not close after pointer left');
+            }
+
+            await ref.focus();
+            await tooltip.waitFor();
+            if (!(await tooltip.innerText()).includes('preview text')) {
+              throw new Error('Keyboard focus preview did not show footnote text');
+            }
+
+            await page.keyboard.press('Escape');
+            if (await page.locator('.footnote-preview').count()) {
+              throw new Error('Escape did not close the preview');
+            }
+
+            await page.locator('.footnote-preview').count();
+            await ref.click();
+            if (!page.url().includes(targetId)) {
+              throw new Error('Clicking footnote reference did not navigate to the note');
+            }
+
+            // Touch: first tap previews without navigation; second tap follows the link.
+            await page.goto('http://127.0.0.1:4174/__footnote_preview_ci/', { waitUntil: 'networkidle' });
+            await page.setViewportSize({ width: 390, height: 844 });
+            await page.evaluate(() => {
+              Object.defineProperty(window, 'matchMedia', {
+                configurable: true,
+                value: query => ({
+                  matches: query === '(hover: none)',
+                  media: query,
+                  addListener() {},
+                  removeListener() {},
+                  addEventListener() {},
+                  removeEventListener() {},
+                  dispatchEvent() { return false; }
+                })
+              });
+            });
+            const touchRef = page.locator('a.footnote-ref[href^="#fn:"]').first();
+            await touchRef.dispatchEvent('click');
+            if (!(await page.locator('.footnote-preview').count())) {
+              throw new Error('First touch tap did not open preview');
+            }
+            if (page.url().includes(targetId)) {
+              throw new Error('First touch tap navigated instead of previewing');
+            }
+            await touchRef.dispatchEvent('click');
+            if (!page.url().includes(targetId)) {
+              throw new Error('Second touch tap did not navigate to the footnote');
+            }
+
+            if (errors.length) throw new Error('Browser errors: ' + errors.join('; '));
+            await browser.close();
+            console.log('Footnote preview browser checks passed.');
+          })().catch(error => { console.error(error); process.exit(1); });
+          EOF
+
+      - name: Remove temporary fixture
+        if: always()
+        run: rm -f content/post/__footnote_preview_ci.md
