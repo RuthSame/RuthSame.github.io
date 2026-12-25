@@ -7,14 +7,12 @@ on:
     paths:
       - 'layouts/shortcodes/prosody.html'
       - 'static/prosody/**'
-      - '.github/workflows/prosody-preview.yml'
   pull_request:
     branches:
       - main
     paths:
       - 'layouts/shortcodes/prosody.html'
       - 'static/prosody/**'
-      - '.github/workflows/prosody-preview.yml'
   workflow_dispatch:
 
 permissions:
