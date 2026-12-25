@@ -1,6 +1,6 @@
 ---
 title: 数理逻辑简史
-description: 第一章
+description: 第零章
 math: true
 categories:
   - 逻辑学
@@ -11,8 +11,8 @@ tags:
   - 基础知识
   - 预备知识
 
-date: 2026-11-06
-lastmod: 2026-11-06
+date: 2026-11-04
+lastmod: 2026-11-04
 ---
 
 ## 什么是数理逻辑
