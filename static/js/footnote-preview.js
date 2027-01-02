@@ -6,8 +6,6 @@
   let nextId = 0;
   let closeTimer = null;
 
-  const isTouch = () => window.matchMedia("(hover: none)").matches;
-
   function closePreview() {
     window.clearTimeout(closeTimer);
     if (preview) preview.remove();
@@ -99,18 +97,9 @@
     if (getFootnoteLink(event.target)) scheduleClose();
   });
 
+  // Do not intercept clicks: native fragment navigation must work on
+  // desktop and touch devices, in both directions (reference and backref).
   document.addEventListener("click", event => {
-    const link = getFootnoteLink(event.target);
-    if (link && isTouch()) {
-      if (trigger !== link || !preview) {
-        event.preventDefault();
-        showPreview(link);
-        return;
-      }
-      // Second tap follows the original footnote link.
-      closePreview();
-      return;
-    }
     if (!preview?.contains(event.target)) closePreview();
   });
 
