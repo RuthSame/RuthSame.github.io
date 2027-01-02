@@ -141,35 +141,33 @@ jobs:
               throw new Error('Clicking footnote reference did not navigate to the note');
             }
 
-            // Touch: first tap previews without navigation; second tap follows the link.
-            await page.goto('http://127.0.0.1:4174/__footnote_preview_ci/', { waitUntil: 'networkidle' });
-            await page.setViewportSize({ width: 390, height: 844 });
-            await page.evaluate(() => {
-              Object.defineProperty(window, 'matchMedia', {
-                configurable: true,
-                value: query => ({
-                  matches: query === '(hover: none)',
-                  media: query,
-                  addListener() {},
-                  removeListener() {},
-                  addEventListener() {},
-                  removeEventListener() {},
-                  dispatchEvent() { return false; }
-                })
-              });
+            // Touch devices must retain native navigation on the first tap.
+            const touchPage = await browser.newPage({
+              viewport: { width: 390, height: 844 },
+              isMobile: true,
+              hasTouch: true
             });
-            const touchRef = page.locator('a.footnote-ref[href^="#fn:"]').first();
-            await touchRef.dispatchEvent('click');
-            if (!(await page.locator('.footnote-preview').count())) {
-              throw new Error('First touch tap did not open preview');
+            const touchResponse = await touchPage.goto(
+              'http://127.0.0.1:4174/__footnote_preview_ci/',
+              { waitUntil: 'networkidle' }
+            );
+            if (!touchResponse || !touchResponse.ok()) {
+              throw new Error('Touch fixture page did not load');
             }
-            if (page.url().includes(targetId)) {
-              throw new Error('First touch tap navigated instead of previewing');
+            const touchRef = touchPage.locator('a.footnote-ref[href^="#fn:"]').first();
+            const touchTarget = await touchRef.getAttribute('href');
+            await touchRef.tap();
+            if (!touchPage.url().includes(touchTarget)) {
+              throw new Error('First touch tap did not navigate to the footnote');
             }
-            await touchRef.dispatchEvent('click');
-            if (!page.url().includes(targetId)) {
-              throw new Error('Second touch tap did not navigate to the footnote');
+            const backref = touchPage.locator('a.footnote-backref, a[href^="#fnref:"]').first();
+            const backTarget = await backref.getAttribute('href');
+            if (!backTarget) throw new Error('Footnote backlink has no target');
+            await backref.tap();
+            if (!touchPage.url().includes(backTarget)) {
+              throw new Error('Touch tap on backlink did not return to the reference');
             }
+            await touchPage.close();
 
             if (errors.length) throw new Error('Browser errors: ' + errors.join('; '));
             await browser.close();
